@@ -79,7 +79,7 @@ jobs:
     #   - on a `labeled` event, `candidate` is the label that was just added,
     #     so re-labelling an old issue with something else does not re-trigger;
     #   - and the issue was filed by the Bibble Envoy bot, which is what
-    #     Steward files candidates through, or by Ben by hand. The app's login
+    #     the news watcher files candidates through, or by the maintainer by hand. The app's login
     #     on an issue is `bibble-envoy[bot]`, suffix included. Anyone else
     #     opening a `candidate` issue gets no agent time. Add logins to this
     #     list only deliberately: assignment spends Copilot licence quota and
