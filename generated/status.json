@@ -1,23 +1,23 @@
 {
   "totals": {
-    "events": 656,
-    "backlog": 136,
-    "sources": 1248,
-    "models": 251,
+    "events": 674,
+    "backlog": 140,
+    "sources": 1312,
+    "models": 256,
     "surfaces": 33,
-    "confirmed": 468,
-    "supported": 188
+    "confirmed": 477,
+    "supported": 197
   },
   "kinds": {
     "announcement": 53,
-    "availability": 588,
+    "availability": 606,
     "milestone": 9,
     "policy": 6
   },
   "backlog_states": {
     "blocked": 2,
-    "open": 89,
-    "promoted": 41,
+    "open": 91,
+    "promoted": 43,
     "rejected": 4
   },
   "warnings": [
@@ -84,6 +84,11 @@
     {
       "code": "backlog_without_surface",
       "subject": "sweep-2026-11-18-to-11-19",
+      "message": "open item names no surface, so it cannot suppress a lag answer"
+    },
+    {
+      "code": "backlog_without_surface",
+      "subject": "sweep-2026-11-20-to-12-04",
       "message": "open item names no surface, so it cannot suppress a lag answer"
     },
     {
@@ -517,6 +522,11 @@
       "message": "no vendor release event, so lag cannot be derived"
     },
     {
+      "code": "no_vendor_baseline",
+      "subject": "mai-image-2-5-flash",
+      "message": "no vendor release event, so lag cannot be derived"
+    },
+    {
       "code": "no_vendor_baseline_extended",
       "subject": "cohere-parse-v5",
       "message": "no vendor release event, so lag cannot be derived"
@@ -588,9 +598,9 @@
     }
   ],
   "warning_counts": {
-    "backlog_without_surface": 13,
+    "backlog_without_surface": 14,
     "missing_archive": 77,
-    "no_vendor_baseline": 9,
+    "no_vendor_baseline": 10,
     "no_vendor_baseline_extended": 13,
     "pre_release_access": 1
   },
@@ -608,7 +618,6 @@
       "grok-4-20-reasoning",
       "mai-code-1-flash",
       "mai-cyber-1-flash",
-      "mai-image-2-5-flash",
       "mai-thinking-1",
       "mai-transcribe-1-5",
       "mai-voice-2"
@@ -658,10 +667,12 @@
       "mai-image-2-7",
       "mai-image-2-7-flash",
       "mai-image-2e",
+      "mai-realtime-1",
       "mai-thinking-1",
       "mai-transcribe-1",
       "mai-transcribe-1-5",
       "mai-transcribe-2",
+      "mai-transcribe-2-5",
       "mai-transcribe-2-streaming",
       "mai-voice-1",
       "mai-voice-2",
@@ -788,11 +799,11 @@
     ]
   },
   "lag_certainty": {
-    "exact": 431,
-    "not_recorded": 1692,
-    "range": 51,
-    "rollout_start": 214,
-    "unknown_no_baseline": 444,
-    "unknown_open_research": 180
+    "exact": 433,
+    "not_recorded": 1724,
+    "range": 59,
+    "rollout_start": 222,
+    "unknown_no_baseline": 442,
+    "unknown_open_research": 192
   }
 }

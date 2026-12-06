@@ -304,6 +304,10 @@ model_lines:
     display_name: "MAI Cyber"
     vendor: Microsoft
     series: mai
+  - id: mai-realtime
+    display_name: "MAI Realtime"
+    vendor: Microsoft
+    series: mai
   - id: grok-voice
     display_name: "Grok Voice"
     vendor: xAI
@@ -600,6 +604,13 @@ models:
     generation: gpt-audio
     aliases: ["GPT-Live 1", "gpt-live-1"]
     note: "OpenAI's full-duplex voice model, recorded as the vendor's flagship for the voice modality. OpenAI says it was first introduced in ChatGPT before reaching the API; that ChatGPT arrival is undated in the sources read so far."
+  - id: gpt-live-1-1
+    display_name: "GPT-Live-1.1"
+    vendor: OpenAI
+    modality: voice
+    generation: gpt-audio
+    aliases: ["gpt-live-1.1"]
+    note: "OpenAI's update to its full-duplex voice model for the Live API, released on 19 November 2026 with improved pronunciation, accent consistency and transcription in multilingual voice conversations. No supersedes link is recorded because the sources read do not state one."
   - id: gpt-5
     display_name: "GPT-5"
     vendor: OpenAI
@@ -1101,6 +1112,13 @@ models:
     modality: voice
     generation: gemini-3
     note: "The high-reasoning variant of Gemini 3.8 Live, released alongside it."
+  - id: gemini-4-live
+    display_name: "Gemini 4 Live"
+    vendor: Google
+    modality: voice
+    generation: gemini-4
+    aliases: ["gemini-4-live"]
+    note: "Google's real-time voice model on the Gemini Live API, in preview for developers from 2 December 2026; Google says it cuts time to first audio by over 3x compared with Gemini 3.8 Live but states no supersedes relation, so none is recorded."
   - id: gemini-4-argon
     display_name: "Gemini 4 Argon"
     vendor: Google
@@ -1119,6 +1137,12 @@ models:
     generation: gemini-4
     aliases: ["gemini-4-hydrogen"]
     note: "Google's third Gemini 4 model, built for fast, efficient agentic execution and offered on every tier including free; generally available in the Gemini API from 12 November 2026. GitHub calls it Google's latest Flash model and names it as the alternative to Gemini 3.8 Flash; no supersedes link is recorded because Google does not state one."
+  - id: gemini-4-neon
+    display_name: "Gemini 4 Neon"
+    vendor: Google
+    generation: gemini-4
+    aliases: ["gemini-4-neon"]
+    note: "Google's fourth Gemini 4 model recorded here; generally available in the Gemini API from 18 November 2026 on the paid tier, priced at $3.00 per million input tokens and $15.00 per million output tokens with a 1 million-token context window. No supersedes link is recorded because Google does not state one."
   - id: nano-banana-2-1
     display_name: "Nano Banana 2.1"
     vendor: Google
@@ -1818,6 +1842,20 @@ models:
     vendor: Microsoft
     modality: audio
     model_line: mai-transcribe
+  - id: mai-transcribe-2-5
+    display_name: "MAI-Transcribe-2.5"
+    vendor: Microsoft
+    modality: audio
+    model_line: mai-transcribe
+    aliases: ["MAI Transcribe 2.5", "MAI-Transcribe-2.5"]
+    note: "Microsoft's speech-to-text model from Microsoft AI, in public preview from 3 December 2026; Microsoft says it outperforms MAI-Transcribe-2 but states no replacement, so no supersedes link is recorded."
+  - id: mai-realtime-1
+    display_name: "MAI Realtime 1"
+    vendor: Microsoft
+    modality: voice
+    model_line: mai-realtime
+    aliases: ["MAI Realtime 1", "MAI-Realtime-1"]
+    note: "Microsoft's first speech-to-speech model, announced at Ignite on 17 November 2026 for trial in MAI Labs and a limited-access preview in Microsoft Foundry."
   - id: mai-image-2-6
     display_name: "MAI-Image-2.6"
     vendor: Microsoft
