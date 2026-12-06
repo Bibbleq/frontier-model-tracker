@@ -17,8 +17,8 @@
       "path": "data/events.json",
       "media_type": "application/json",
       "description": "The whole dataset: metadata, canonical events and the validation backlog",
-      "bytes": 1887214,
-      "sha256": "11dea0c6e7e1d03713fb94f07ec394f528db93872428a6b27c49b7c759ef7ac8"
+      "bytes": 1887098,
+      "sha256": "3824fc446dceee0dd50d6eed7f9e31cd3a48d19ff2776ca5682dadf62c8495ca"
     },
     {
       "path": "data/status.json",
@@ -38,8 +38,8 @@
       "path": "data/validation-backlog.csv",
       "media_type": "text/csv",
       "description": "Open research questions with states and targets, not confirmed history",
-      "bytes": 202094,
-      "sha256": "9b46f81d117858c91df441af39b129d72d04e3ac5d8b1ffefe0e1284bcfe7a4d"
+      "bytes": 201978,
+      "sha256": "80dcacd2dc2a1c6c83ff38978318bab260741052a55306ad5a6e404b01f4d97d"
     },
     {
       "path": "data/lag.csv",
