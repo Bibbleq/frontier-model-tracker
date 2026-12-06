@@ -503,8 +503,8 @@ cohere-embed-v4,Cohere Embed 4,Cohere,github_copilot,any_exposure,cohere-embed-v
 cohere-embed-v4,Cohere Embed 4,Cohere,github_copilot,selectable_or_default,cohere-embed-v4-2025-04-15,2025-04-15,ga,,,,,,,,not_recorded,
 cohere-embed-v4,Cohere Embed 4,Cohere,foundry,any_exposure,cohere-embed-v4-2025-04-15,2025-04-15,ga,foundry-cohere-embed-v4-2025-04-15,2025-04-15,azure-ai-foundry,catalogue,ga,0,0,exact,supported
 cohere-embed-v4,Cohere Embed 4,Cohere,foundry,selectable_or_default,cohere-embed-v4-2025-04-15,2025-04-15,ga,,,,,,,,not_recorded,
-cohere-embed-v5,Cohere Embed 5,Cohere,microsoft,any_exposure,cohere-embed-v5-2026-09-30,2026-09-30,ga,foundry-cohere-embed-v5-2026-09-30,2026-09-30,microsoft-foundry,catalogue,ga,0,0,exact,confirmed
-cohere-embed-v5,Cohere Embed 5,Cohere,microsoft,selectable_or_default,cohere-embed-v5-2026-09-30,2026-09-30,ga,,,,,,,,unknown_open_research,
+cohere-embed-v5,Cohere Embed 5,Cohere,microsoft,any_exposure,cohere-embed-v5-2026-09-30,2026-09-30,ga,foundry-cohere-embed-v5-2026-09-30,2026-09-30,microsoft-foundry,catalogue,public_preview,0,0,exact,confirmed
+cohere-embed-v5,Cohere Embed 5,Cohere,microsoft,selectable_or_default,cohere-embed-v5-2026-09-30,2026-09-30,ga,,,,,,,,not_recorded,
 cohere-embed-v5,Cohere Embed 5,Cohere,copilot,any_exposure,cohere-embed-v5-2026-09-30,2026-09-30,ga,,,,,,,,not_recorded,
 cohere-embed-v5,Cohere Embed 5,Cohere,copilot,selectable_or_default,cohere-embed-v5-2026-09-30,2026-09-30,ga,,,,,,,,not_recorded,
 cohere-embed-v5,Cohere Embed 5,Cohere,m365,any_exposure,cohere-embed-v5-2026-09-30,2026-09-30,ga,,,,,,,,not_recorded,
@@ -513,8 +513,8 @@ cohere-embed-v5,Cohere Embed 5,Cohere,studio,any_exposure,cohere-embed-v5-2026-0
 cohere-embed-v5,Cohere Embed 5,Cohere,studio,selectable_or_default,cohere-embed-v5-2026-09-30,2026-09-30,ga,,,,,,,,not_recorded,
 cohere-embed-v5,Cohere Embed 5,Cohere,github_copilot,any_exposure,cohere-embed-v5-2026-09-30,2026-09-30,ga,,,,,,,,not_recorded,
 cohere-embed-v5,Cohere Embed 5,Cohere,github_copilot,selectable_or_default,cohere-embed-v5-2026-09-30,2026-09-30,ga,,,,,,,,not_recorded,
-cohere-embed-v5,Cohere Embed 5,Cohere,foundry,any_exposure,cohere-embed-v5-2026-09-30,2026-09-30,ga,foundry-cohere-embed-v5-2026-09-30,2026-09-30,microsoft-foundry,catalogue,ga,0,0,exact,confirmed
-cohere-embed-v5,Cohere Embed 5,Cohere,foundry,selectable_or_default,cohere-embed-v5-2026-09-30,2026-09-30,ga,,,,,,,,unknown_open_research,
+cohere-embed-v5,Cohere Embed 5,Cohere,foundry,any_exposure,cohere-embed-v5-2026-09-30,2026-09-30,ga,foundry-cohere-embed-v5-2026-09-30,2026-09-30,microsoft-foundry,catalogue,public_preview,0,0,exact,confirmed
+cohere-embed-v5,Cohere Embed 5,Cohere,foundry,selectable_or_default,cohere-embed-v5-2026-09-30,2026-09-30,ga,,,,,,,,not_recorded,
 cohere-embed-v5-fast,Cohere Embed 5 Fast,Cohere,microsoft,any_exposure,,,,,,,,,,,unknown_no_baseline,
 cohere-embed-v5-fast,Cohere Embed 5 Fast,Cohere,microsoft,selectable_or_default,,,,,,,,,,,unknown_no_baseline,
 cohere-embed-v5-fast,Cohere Embed 5 Fast,Cohere,copilot,any_exposure,,,,,,,,,,,unknown_no_baseline,
@@ -599,8 +599,8 @@ cohere-rerank-v4-pro,Cohere Rerank 4 Pro,Cohere,github_copilot,any_exposure,,,,,
 cohere-rerank-v4-pro,Cohere Rerank 4 Pro,Cohere,github_copilot,selectable_or_default,,,,,,,,,,,unknown_no_baseline,
 cohere-rerank-v4-pro,Cohere Rerank 4 Pro,Cohere,foundry,any_exposure,,,,,,,,,,,unknown_no_baseline,
 cohere-rerank-v4-pro,Cohere Rerank 4 Pro,Cohere,foundry,selectable_or_default,,,,,,,,,,,unknown_no_baseline,
-cohere-rerank-v5,Cohere Rerank 5,Cohere,microsoft,any_exposure,cohere-rerank-v5-2026-10-21,2026-10-21,ga,foundry-cohere-rerank-v5-2026-10-21,2026-10-21,microsoft-foundry,catalogue,ga,0,0,exact,confirmed
-cohere-rerank-v5,Cohere Rerank 5,Cohere,microsoft,selectable_or_default,cohere-rerank-v5-2026-10-21,2026-10-21,ga,,,,,,,,unknown_open_research,
+cohere-rerank-v5,Cohere Rerank 5,Cohere,microsoft,any_exposure,cohere-rerank-v5-2026-10-21,2026-10-21,ga,foundry-cohere-rerank-v5-2026-10-21,2026-10-21,microsoft-foundry,catalogue,public_preview,0,0,exact,confirmed
+cohere-rerank-v5,Cohere Rerank 5,Cohere,microsoft,selectable_or_default,cohere-rerank-v5-2026-10-21,2026-10-21,ga,,,,,,,,not_recorded,
 cohere-rerank-v5,Cohere Rerank 5,Cohere,copilot,any_exposure,cohere-rerank-v5-2026-10-21,2026-10-21,ga,,,,,,,,not_recorded,
 cohere-rerank-v5,Cohere Rerank 5,Cohere,copilot,selectable_or_default,cohere-rerank-v5-2026-10-21,2026-10-21,ga,,,,,,,,not_recorded,
 cohere-rerank-v5,Cohere Rerank 5,Cohere,m365,any_exposure,cohere-rerank-v5-2026-10-21,2026-10-21,ga,,,,,,,,not_recorded,
@@ -609,8 +609,8 @@ cohere-rerank-v5,Cohere Rerank 5,Cohere,studio,any_exposure,cohere-rerank-v5-202
 cohere-rerank-v5,Cohere Rerank 5,Cohere,studio,selectable_or_default,cohere-rerank-v5-2026-10-21,2026-10-21,ga,,,,,,,,not_recorded,
 cohere-rerank-v5,Cohere Rerank 5,Cohere,github_copilot,any_exposure,cohere-rerank-v5-2026-10-21,2026-10-21,ga,,,,,,,,not_recorded,
 cohere-rerank-v5,Cohere Rerank 5,Cohere,github_copilot,selectable_or_default,cohere-rerank-v5-2026-10-21,2026-10-21,ga,,,,,,,,not_recorded,
-cohere-rerank-v5,Cohere Rerank 5,Cohere,foundry,any_exposure,cohere-rerank-v5-2026-10-21,2026-10-21,ga,foundry-cohere-rerank-v5-2026-10-21,2026-10-21,microsoft-foundry,catalogue,ga,0,0,exact,confirmed
-cohere-rerank-v5,Cohere Rerank 5,Cohere,foundry,selectable_or_default,cohere-rerank-v5-2026-10-21,2026-10-21,ga,,,,,,,,unknown_open_research,
+cohere-rerank-v5,Cohere Rerank 5,Cohere,foundry,any_exposure,cohere-rerank-v5-2026-10-21,2026-10-21,ga,foundry-cohere-rerank-v5-2026-10-21,2026-10-21,microsoft-foundry,catalogue,public_preview,0,0,exact,confirmed
+cohere-rerank-v5,Cohere Rerank 5,Cohere,foundry,selectable_or_default,cohere-rerank-v5-2026-10-21,2026-10-21,ga,,,,,,,,not_recorded,
 cohere-rerank-v5-fast,Cohere Rerank 5 Fast,Cohere,microsoft,any_exposure,,,,,,,,,,,unknown_no_baseline,
 cohere-rerank-v5-fast,Cohere Rerank 5 Fast,Cohere,microsoft,selectable_or_default,,,,,,,,,,,unknown_no_baseline,
 cohere-rerank-v5-fast,Cohere Rerank 5 Fast,Cohere,copilot,any_exposure,,,,,,,,,,,unknown_no_baseline,
@@ -2567,6 +2567,18 @@ microsoft-decision-1-1,Microsoft-Decision-1.1,Microsoft,github_copilot,any_expos
 microsoft-decision-1-1,Microsoft-Decision-1.1,Microsoft,github_copilot,selectable_or_default,microsoft-decision-1-1-2026-11-17,2026-11-17,ga,,,,,,,,not_recorded,
 microsoft-decision-1-1,Microsoft-Decision-1.1,Microsoft,foundry,any_exposure,microsoft-decision-1-1-2026-11-17,2026-11-17,ga,,,,,,,,not_recorded,
 microsoft-decision-1-1,Microsoft-Decision-1.1,Microsoft,foundry,selectable_or_default,microsoft-decision-1-1-2026-11-17,2026-11-17,ga,,,,,,,,not_recorded,
+microsoft-retriever-1,Microsoft Retriever 1,Microsoft,microsoft,any_exposure,microsoft-retriever-1-2026-11-17,2026-11-17,public_preview,,,,,,,,not_recorded,
+microsoft-retriever-1,Microsoft Retriever 1,Microsoft,microsoft,selectable_or_default,microsoft-retriever-1-2026-11-17,2026-11-17,public_preview,,,,,,,,not_recorded,
+microsoft-retriever-1,Microsoft Retriever 1,Microsoft,copilot,any_exposure,microsoft-retriever-1-2026-11-17,2026-11-17,public_preview,,,,,,,,not_recorded,
+microsoft-retriever-1,Microsoft Retriever 1,Microsoft,copilot,selectable_or_default,microsoft-retriever-1-2026-11-17,2026-11-17,public_preview,,,,,,,,not_recorded,
+microsoft-retriever-1,Microsoft Retriever 1,Microsoft,m365,any_exposure,microsoft-retriever-1-2026-11-17,2026-11-17,public_preview,,,,,,,,not_recorded,
+microsoft-retriever-1,Microsoft Retriever 1,Microsoft,m365,selectable_or_default,microsoft-retriever-1-2026-11-17,2026-11-17,public_preview,,,,,,,,not_recorded,
+microsoft-retriever-1,Microsoft Retriever 1,Microsoft,studio,any_exposure,microsoft-retriever-1-2026-11-17,2026-11-17,public_preview,,,,,,,,not_recorded,
+microsoft-retriever-1,Microsoft Retriever 1,Microsoft,studio,selectable_or_default,microsoft-retriever-1-2026-11-17,2026-11-17,public_preview,,,,,,,,not_recorded,
+microsoft-retriever-1,Microsoft Retriever 1,Microsoft,github_copilot,any_exposure,microsoft-retriever-1-2026-11-17,2026-11-17,public_preview,,,,,,,,not_recorded,
+microsoft-retriever-1,Microsoft Retriever 1,Microsoft,github_copilot,selectable_or_default,microsoft-retriever-1-2026-11-17,2026-11-17,public_preview,,,,,,,,not_recorded,
+microsoft-retriever-1,Microsoft Retriever 1,Microsoft,foundry,any_exposure,microsoft-retriever-1-2026-11-17,2026-11-17,public_preview,,,,,,,,not_recorded,
+microsoft-retriever-1,Microsoft Retriever 1,Microsoft,foundry,selectable_or_default,microsoft-retriever-1-2026-11-17,2026-11-17,public_preview,,,,,,,,not_recorded,
 minimax-h3-max,MiniMax H3 Max,fal,microsoft,any_exposure,fal-h3-max-2026-08-27,2026-08-27,ga,foundry-minimax-h3-max-2026-11-05,2026-11-05,microsoft-foundry,catalogue,public_preview,70,70,rollout_start,confirmed
 minimax-h3-max,MiniMax H3 Max,fal,microsoft,selectable_or_default,fal-h3-max-2026-08-27,2026-08-27,ga,,,,,,,,not_recorded,
 minimax-h3-max,MiniMax H3 Max,fal,copilot,any_exposure,fal-h3-max-2026-08-27,2026-08-27,ga,,,,,,,,not_recorded,

@@ -209,10 +209,10 @@ cohere-rerank-v4,Cohere Rerank 4,Cohere,text,extended,,,,,Rerank 4.0,,,2,,
 cohere-rerank-v4-pro,Cohere Rerank 4 Pro,Cohere,text,extended,,,,,Cohere-rerank-v4.0-pro | rerank-v4.0-pro,,,0,cohere-rerank-v4,pro
 cohere-rerank-v4-fast,Cohere Rerank 4 Fast,Cohere,text,extended,,,,,Cohere-rerank-v4.0-fast | rerank-v4.0-fast,,,0,cohere-rerank-v4,fast
 cohere-command-r-plus,Cohere Command R+,Cohere,text,extended,,,,,Command R+ | Cohere-command-r-plus | Cohere-command-r-plus-08-2024,,,3,,
-cohere-embed-v5,Cohere Embed 5,Cohere,text,extended,,,,,Embed V5,,,2,,
+cohere-embed-v5,Cohere Embed 5,Cohere,text,extended,,,,,Embed V5,,,3,,
 cohere-embed-v5-pro,Cohere Embed 5 Pro,Cohere,text,extended,,,,,embed-v5.0-pro | Cohere-Embed-V5-Pro,,,0,cohere-embed-v5,pro
 cohere-embed-v5-fast,Cohere Embed 5 Fast,Cohere,text,extended,,,,,embed-v5.0-fast | Cohere-Embed-V5-Fast,,,0,cohere-embed-v5,fast
-cohere-rerank-v5,Cohere Rerank 5,Cohere,text,extended,,,,,Rerank V5,,,2,,
+cohere-rerank-v5,Cohere Rerank 5,Cohere,text,extended,,,,,Rerank V5,,,3,,
 cohere-rerank-v5-pro,Cohere Rerank 5 Pro,Cohere,text,extended,,,,,rerank-v5.0-pro | Cohere-rerank-v5-pro,,,0,cohere-rerank-v5,pro
 cohere-rerank-v5-fast,Cohere Rerank 5 Fast,Cohere,text,extended,,,,,rerank-v5.0-fast | Cohere-rerank-v5-fast,,,0,cohere-rerank-v5,fast
 cohere-command-a,Cohere Command A,Cohere,text,extended,,,,,cohere-command-a | Cohere-command-a | command-a-03-2025,,,2,,
@@ -243,6 +243,7 @@ mai-cyber-1-flash,MAI-Cyber-1-Flash,Microsoft,text,frontier,mai,,mai-cyber,,,,,0
 mai-transcribe-2,MAI-Transcribe-2,Microsoft,audio,frontier,mai,,mai-transcribe,,,,,1,,
 mai-transcribe-2-5,MAI-Transcribe-2.5,Microsoft,audio,frontier,mai,,mai-transcribe,,MAI Transcribe 2.5 | MAI-Transcribe-2.5,,,1,,
 mai-realtime-1,MAI Realtime 1,Microsoft,voice,frontier,mai,,mai-realtime,,MAI Realtime 1 | MAI-Realtime-1,,,1,,
+microsoft-retriever-1,Microsoft Retriever 1,Microsoft,text,extended,,,,,microsoft-retriever-1 | Microsoft-Retriever-1,,,1,,
 mai-image-2-6,MAI-Image-2.6,Microsoft,image,frontier,mai,,mai-image,,MAI-Image-2.6,,,2,,
 mai-image-2-6-flash,MAI-Image-2.6-Flash,Microsoft,image,frontier,mai,,mai-image,,MAI-Image-2.6-Flash,,,2,,
 microsoft-decision-1,Microsoft-Decision-1,Microsoft,text,extended,,,,,Microsoft Decision 1 | Microsoft-Decision-1,,,1,,

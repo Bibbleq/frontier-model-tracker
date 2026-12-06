@@ -16979,7 +16979,7 @@ events:
     surface_id: "microsoft-foundry"
     model_ids: ["cohere-embed-v5"]
     model_claim: "specific"
-    lifecycle: "ga"
+    lifecycle: "public_preview"
     exposure: "catalogue"
     confidence: "supported"
     confidence_detail:
@@ -16988,7 +16988,7 @@ events:
       exposure: "confirmed"
       lifecycle: "supported"
     evidence_note: "Microsoft announced Cohere Embed V5 Pro and Embed V5 Fast in Microsoft Foundry on 30 September 2026, the day Cohere released Embed 5, as multimodal embedding models that share one embedding space and support more than 100 languages and a range of Matryoshka vector sizes. Cohere prices Pro at $0.12 and Fast at $0.08 per million tokens on its own API."
-    caveat: "Microsoft's post carries no stage word; Cohere's own statement that Embed 5 is 'generally available today' on the Foundry route among others is the only stage evidence, which is why lifecycle is supported. The Learn catalogue page read on 26 October still lists Cohere-rerank-v4.0 rows and no Embed V5 row, so no Microsoft documentation corroborates the listing. Recorded under extended scope as a catalogue entry on the cohere-parse-v5 reasoning, with one registry id for the Pro and Fast variants. Cohere's release and the Foundry arrival are the same day, recorded as cohere-embed-v5-2026-09-30, so the lag is zero days. techcommunity.microsoft.com answers this environment's direct requests with 403, so the post was read through r.jina.ai."
+    caveat: "The stage recorded is Microsoft's catalogue word, public preview: the Foundry catalogue pages for Cohere-Embed-V5-Pro and -Fast read 'Lifecycle: Preview' on 28 October 2026 and the Foundry Models API listed Preview at the 27 October checkpoint. Microsoft's post carries no stage word, and Cohere's own post says Embed 5 is 'generally available today' on Microsoft Foundry among other routes; both are shown, with the vendor's wording as the contrary reading, and the catalogue's stage is the one recorded for the Microsoft surface. The move to general availability is recorded separately as foundry-cohere-embed-v5-ga-2026-12-02. Lifecycle stays supported rather than confirmed because the stage rests on catalogue listings and no Microsoft statement of it. The Learn catalogue page read on 26 October still lists Cohere-rerank-v4.0 rows and no Embed V5 row, so no Microsoft documentation corroborates the listing. Recorded under extended scope as a catalogue entry on the cohere-parse-v5 reasoning, with one registry id for the Pro and Fast variants. Cohere's release and the Foundry arrival are the same day, recorded as cohere-embed-v5-2026-09-30, so the lag is zero days. techcommunity.microsoft.com answers this environment's direct requests with 403, so the post was read through r.jina.ai."
     relations:
       - type: "announced_by"
         target: "cohere-embed-v5-2026-09-30"
@@ -17022,8 +17022,18 @@ events:
         published_at: "2026-09-30"
         source_type: "announcement"
         quote: "Embed 5 is generally available today on the Cohere API and Model Vault, Microsoft Foundry, and Amazon SageMaker."
+        supports: ["exposure"]
+        note: "The page's JSON-LD datePublished is 2026-09-30T09:51:00Z. The stage is attested by Cohere, not by Microsoft: it is the vendor's wording, shown as the contrary reading to the Microsoft catalogue's Preview recorded on this event. No archived_url: no Wayback lookup was run for this page in this batch."
+      - publisher: "CtrlAltBen Frontier Model Tracker"
+        title: "Seed checkpoint, Foundry Models API, eastus2, 2026-10-27T19:30:00Z"
+        url: "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/9e97f6274e6c6d6ada5f71530865c85a46b634cf/checkpoints/arm/eastus2/2026-10-27T19-30-00Z.json"
+        primary: false
+        retrieved_at: "2026-10-28"
+        published_at: "2026-10-27"
+        source_type: "other"
+        quote: "\"watched\":{\"name\":\"Cohere-Embed-V5-Pro\",\"version\":\"1\",\"format\":\"Cohere\",\"lifecycle_status\":\"Preview\",\"lifecycle_portal\":\"Preview\""
         supports: ["lifecycle"]
-        note: "The page's JSON-LD datePublished is 2026-09-30T09:51:00Z. The stage is attested by Cohere, not by Microsoft. No archived_url: no Wayback lookup was run for this page in this batch."
+        note: "The seed of the catalogue watcher, cited at its commit-pinned URL; the same entry appears in other regions' checkpoints. Its first_seen is the watcher's first run, not an arrival date. API lifecycle_status is the Foundry Models API word; lifecycle_portal is the portal word."
   - id: "foundry-sonnet4-5-retirement-announced-2026-09-30"
     kind: "announcement"
     date:
@@ -18493,7 +18503,7 @@ events:
     surface_id: "microsoft-foundry"
     model_ids: ["cohere-rerank-v5"]
     model_claim: "specific"
-    lifecycle: "ga"
+    lifecycle: "public_preview"
     exposure: "catalogue"
     confidence: "supported"
     confidence_detail:
@@ -18502,7 +18512,7 @@ events:
       exposure: "confirmed"
       lifecycle: "supported"
     evidence_note: "Microsoft announced Cohere Rerank v5 available in Microsoft Foundry on 21 October 2026, the day Cohere released Rerank 5, in Fast and Pro versions with a new Context Focus capability that returns the most relevant passages within reranked documents. Cohere prices Pro at $0.05 and Fast at $0.02 per million tokens on its own API."
-    caveat: "Microsoft's post carries no stage word; Cohere's own statement that Rerank 5 Pro and Fast are 'generally available' through Microsoft Foundry among other routes is the only stage evidence, which is why lifecycle is supported. The Learn catalogue page read on 26 October lists Cohere-rerank-v4.0-pro and Cohere-rerank-v4.0-fast and no Rerank V5 row, so no Microsoft documentation corroborates the listing. Recorded under extended scope as a catalogue entry on the cohere-parse-v5 reasoning, with one registry id for the Pro and Fast variants. Cohere's release and the Foundry arrival are the same day, recorded as cohere-rerank-v5-2026-10-21, so the lag is zero days. techcommunity.microsoft.com answers this environment's direct requests with 403, so the post was read through r.jina.ai."
+    caveat: "The stage recorded is Microsoft's catalogue word, public preview: the Foundry catalogue page for Cohere-rerank-v5-pro reads 'Lifecycle: Preview' on 28 October 2026 and the Foundry Models API listed Preview at the 27 October checkpoint. Microsoft's post carries no stage word, and Cohere's own post says Rerank 5 Pro and Fast are 'generally available' through Microsoft Foundry among other routes; both are shown, with the vendor's wording as the contrary reading, and the catalogue's stage is the one recorded for the Microsoft surface. The move to general availability is recorded separately as foundry-cohere-rerank-v5-ga-2026-12-02. Lifecycle stays supported rather than confirmed because the stage rests on catalogue listings and no Microsoft statement of it. The Learn catalogue page read on 26 October lists Cohere-rerank-v4.0-pro and Cohere-rerank-v4.0-fast and no Rerank V5 row, so no Microsoft documentation corroborates the listing. Recorded under extended scope as a catalogue entry on the cohere-parse-v5 reasoning, with one registry id for the Pro and Fast variants. Cohere's release and the Foundry arrival are the same day, recorded as cohere-rerank-v5-2026-10-21, so the lag is zero days. techcommunity.microsoft.com answers this environment's direct requests with 403, so the post was read through r.jina.ai."
     relations:
       - type: "announced_by"
         target: "cohere-rerank-v5-2026-10-21"
@@ -18535,8 +18545,18 @@ events:
         published_at: "2026-10-21"
         source_type: "announcement"
         quote: "Rerank 5 Pro and Rerank 5 Fast are generally available through the Cohere API, Model Vault, Microsoft Foundry (Fast, Pro), and Amazon SageMaker (Fast, Pro), and to all North users."
+        supports: ["exposure"]
+        note: "The page's JSON-LD datePublished is 2026-10-21T15:00:00Z. The stage is attested by Cohere, not by Microsoft: it is the vendor's wording, shown as the contrary reading to the Microsoft catalogue's Preview recorded on this event. No archived_url: no Wayback lookup was run for this page in this batch."
+      - publisher: "CtrlAltBen Frontier Model Tracker"
+        title: "Seed checkpoint, Foundry Models API, eastus2, 2026-10-27T19:30:00Z"
+        url: "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/9e97f6274e6c6d6ada5f71530865c85a46b634cf/checkpoints/arm/eastus2/2026-10-27T19-30-00Z.json"
+        primary: false
+        retrieved_at: "2026-10-28"
+        published_at: "2026-10-27"
+        source_type: "other"
+        quote: "\"watched\":{\"name\":\"Cohere-rerank-v5-pro\",\"version\":\"1\",\"format\":\"Cohere\",\"lifecycle_status\":\"Preview\",\"lifecycle_portal\":\"Preview\""
         supports: ["lifecycle"]
-        note: "The page's JSON-LD datePublished is 2026-10-21T15:00:00Z. The stage is attested by Cohere, not by Microsoft. No archived_url: no Wayback lookup was run for this page in this batch."
+        note: "The seed of the catalogue watcher, cited at its commit-pinned URL; the same entry appears in other regions' checkpoints. Its first_seen is the watcher's first run, not an arrival date. API lifecycle_status is the Foundry Models API word; lifecycle_portal is the portal word."
   - id: "foundry-gpt-image-1-retired-2026-10"
     kind: "availability"
     date:
@@ -20624,6 +20644,59 @@ events:
         quote: "MAI Realtime 1, our first speech-to-speech model, is built for naturally flowing conversations for real-world enterprise applications starting at $0.01 per audio minute"
         supports: ["model"]
         note: "The sentence continues with a footnote marker, omitted from the quote."
+  - id: "microsoft-retriever-1-2026-11-17"
+    kind: "availability"
+    date:
+      start: "2026-11-17"
+      precision: "day"
+    surface_id: "microsoft-ai"
+    model_ids: ["microsoft-retriever-1"]
+    model_claim: "specific"
+    lifecycle: "public_preview"
+    exposure: "not_applicable"
+    confidence: "confirmed"
+    evidence_note: "Microsoft introduced Microsoft Retriever 1, an agentic search model trained by Microsoft, in preview in Foundry IQ on 17 November 2026, with no provisioning or reindexing."
+    caveat: "Recorded on the microsoft-ai vendor surface. The model is reachable only inside Foundry IQ (Azure AI Search), by setting the query type to agentic or by adding it to a knowledge base's model list, in the 2026-11-01-preview API version. It is not in the Foundry model catalogue or in Learn's retirement schedule and cannot be deployed or selected as a model, so this is not catalogue availability. Learn's usage table shows the Azure portal and the Foundry portal as not supported at the time of reading. The stage word is 'preview' in Microsoft's post and Learn and 'public preview' in the Foundry developer blog; the developer blog is the source for the word public. The Foundry blog post carries no stage word beyond preview and no Wayback capture exists for it."
+    sources:
+      - publisher: "Microsoft Community Hub"
+        title: "Microsoft Retriever 1 brings sub-second agentic retrieval to Foundry IQ"
+        url: "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/microsoft-retriever-1-brings-sub-second-agentic-retrieval-to-foundry-iq/4573431"
+        primary: true
+        retrieved_at: "2026-12-06"
+        published_at: "2026-11-17"
+        source_type: "announcement"
+        quote: "Today, we’re introducing Microsoft Retriever 1 an agentic search model trained by Microsoft and available in Foundry IQ."
+        supports: ["date", "model"]
+        note: "Read directly with a browser user agent on 6 December 2026. The date is the post's embedded postTime, 2026-11-17T13:30:00.123-08:00 (Pacific time). The sentence is copied as the page has it, without a comma after 'Retriever 1'. No archived_url: the read-only CDX lookup of 6 December 2026 returned no capture of this page."
+      - publisher: "Microsoft Community Hub"
+        title: "Microsoft Retriever 1 brings sub-second agentic retrieval to Foundry IQ"
+        url: "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/microsoft-retriever-1-brings-sub-second-agentic-retrieval-to-foundry-iq/4573431"
+        primary: true
+        retrieved_at: "2026-12-06"
+        published_at: "2026-11-17"
+        source_type: "announcement"
+        quote: "It’s available in preview today, with no provisioning or reindexing."
+        supports: ["lifecycle"]
+      - publisher: "Microsoft"
+        title: "What's new in Microsoft Foundry | Ignite 2026"
+        url: "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/"
+        primary: true
+        retrieved_at: "2026-12-06"
+        published_at: "2026-11-24"
+        source_type: "announcement"
+        archived_url: "https://web.archive.org/web/20261125083726/https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/"
+        quote: "Microsoft-Retriever-1 (public preview): A specialized model takes over query planning and repeated searches on your existing index, with no reindexing required."
+        supports: ["lifecycle"]
+        note: "The page's article:published_time is 2026-11-24T16:00:51+00:00. The Wayback capture of 25 November 2026 (08:37 UTC) carries the same sentence."
+      - publisher: "Microsoft Learn"
+        title: "Use Microsoft Retriever 1 for agentic retrieval"
+        url: "https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-how-to-use-microsoft-retriever"
+        primary: true
+        retrieved_at: "2026-12-06"
+        source_type: "documentation"
+        quote: "microsoft-retriever-1 is a specialized retrieval model hosted in Foundry IQ (Azure AI Search)."
+        supports: ["model", "exposure"]
+        note: "Read live on 6 December 2026 (updated_at 2026-11-26T04:15:00Z). The page also says Microsoft Retriever 1 is in Preview. No archived_url: the read-only CDX lookup of 6 December 2026 returned no capture of this page."
   - id: "openai-gpt6-2-astra-sol-2026-11-17"
     kind: "availability"
     date:
@@ -21258,6 +21331,144 @@ events:
         quote: "\"lifecycle_portal\": \"Retired\","
         supports: ["lifecycle"]
         note: "A lifecycle_changed observation for claude-sonnet-4-5@20250929 with window_start 2026-11-30T19:30:00Z and window_end 2026-12-01T01:30:00Z; the one changed field is lifecycle_portal, Deprecated before and Retired after, with lifecycle_status Deprecating in both and deprecation_inference 2026-12-01T00:00:00Z. The same change appears in 8 other regions' files, 9 in all. Cited at its commit-pinned URL."
+  - id: "foundry-cohere-embed-v5-ga-2026-12-02"
+    kind: "availability"
+    date:
+      start: "2026-12-02"
+      end: "2026-12-03"
+      precision: "day"
+      basis: "observed"
+    surface_id: "microsoft-foundry"
+    model_ids: ["cohere-embed-v5"]
+    model_claim: "specific"
+    lifecycle: "ga"
+    exposure: "catalogue"
+    confidence: "supported"
+    confidence_detail:
+      date: "supported"
+      lifecycle: "supported"
+    evidence_note: "The Foundry Models API showed the Cohere Embed V5 variants as API lifecycleStatus Preview / portal Preview, then GenerallyAvailable / Generally Available: first in westcentralus between 2026-12-02T13:30:00Z and 19:30:00Z, then in 21 more regions between 2026-12-02T19:30:00Z and 2026-12-03T01:30:00Z; the retirement dates moved in the same change from 2027-01-23 to 2027-08-10. The lifecycle mapping pairs GenerallyAvailable with Generally Available and dataset ga."
+    caveat: "Bounded by catalogue observation: the run times delimit when the API stage changed, not a Microsoft-published GA date. The observation is one subscription's listing and does not establish access in every region or tenant. No Microsoft or Cohere post announces the move, and Learn's retirement schedule, read on 6 December, still words the variants Preview with the earlier retirement dates, so it had not caught up. The variants moved together and are recorded on the family id cohere-embed-v5, as the arrival event is. Cohere's own post of 30 September said Embed 5 was generally available on Microsoft Foundry; the arrival event foundry-cohere-embed-v5-2026-09-30 records Microsoft's catalogue word, public preview, and this event records the move to general availability."
+    sources:
+      - publisher: "CtrlAltBen Frontier Model Tracker"
+        title: "Catalogue observation, Foundry Models API, westcentralus, 2026-12-02T19:30:00Z"
+        url: "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/2312518b17200ad904df5a4be00f1e63199c6c1f/observations/arm/westcentralus/2026/12/2026-12-02T19-30-00Z.json"
+        primary: false
+        retrieved_at: "2026-12-06"
+        published_at: "2026-12-02"
+        source_type: "other"
+        quote: "\"model_key\": \"Cohere-Embed-V5-Pro@1\","
+        supports: ["date", "model"]
+        note: "The first region to change: lifecycle_changed observations for the Cohere Embed V5 variants with window_start 2026-12-02T13:30:00Z and window_end 2026-12-02T19:30:00Z, lifecycle_status Preview before and GenerallyAvailable after. Westcentralus is one subscription's view and does not establish access for every region or tenant. Cited at its commit-pinned URL."
+      - publisher: "CtrlAltBen Frontier Model Tracker"
+        title: "Catalogue observation, Foundry Models API, australiaeast, 2026-12-03T01:30:00Z"
+        url: "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/6821cee1981d67dfaecf22e935cb6ee665769331/observations/arm/australiaeast/2026/12/2026-12-03T01-30-00Z.json"
+        primary: false
+        retrieved_at: "2026-12-06"
+        published_at: "2026-12-03"
+        source_type: "other"
+        quote: "\"model_key\": \"Cohere-Embed-V5-Pro@1\","
+        supports: ["date", "model", "exposure"]
+        note: "One of 21 further regions to change between 2026-12-02T19:30:00Z and 2026-12-03T01:30:00Z (window_start and window_end of the record); australiaeast is one subscription's view and does not establish access for every region or tenant. Cited at its commit-pinned URL."
+      - publisher: "CtrlAltBen Frontier Model Tracker"
+        title: "Catalogue observation, Foundry Models API, australiaeast, 2026-12-03T01:30:00Z"
+        url: "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/6821cee1981d67dfaecf22e935cb6ee665769331/observations/arm/australiaeast/2026/12/2026-12-03T01-30-00Z.json"
+        primary: false
+        retrieved_at: "2026-12-06"
+        published_at: "2026-12-03"
+        source_type: "other"
+        quote: "\"lifecycle_status\": \"GenerallyAvailable\","
+        supports: ["lifecycle"]
+        note: "The after block of the lifecycle_changed record, which also reads lifecycle_portal Generally Available. The project's lifecycle mapping maps GenerallyAvailable to dataset ga. The same change's record for the retirement date reads 2027-01-23 before and 2027-08-10 after. Source type other because the URL is commit-pinned and immutable."
+      - publisher: "CtrlAltBen Frontier Model Tracker"
+        title: "Catalogue observation, Foundry Models API, australiaeast, 2026-12-03T01:30:00Z"
+        url: "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/6821cee1981d67dfaecf22e935cb6ee665769331/observations/arm/australiaeast/2026/12/2026-12-03T01-30-00Z.json"
+        primary: false
+        retrieved_at: "2026-12-06"
+        published_at: "2026-12-03"
+        source_type: "other"
+        quote: "\"lifecycle_status\": \"Preview\","
+        supports: ["lifecycle"]
+        note: "The before block of the lifecycle_changed record, which also reads lifecycle_portal Preview. Source type other because the URL is commit-pinned and immutable."
+      - publisher: "Microsoft Learn"
+        title: "Model retirement schedule - Microsoft Foundry"
+        url: "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+        primary: true
+        retrieved_at: "2026-12-06"
+        source_type: "documentation"
+        archived_url: "https://web.archive.org/web/20261203060848/https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+        quote: "Cohere-Embed-V5-Fast | 1 | Preview | 2027-01-23 | —"
+        supports: ["lifecycle"]
+        note: "Table row, columns model, version, lifecycle, retirement date, replacement; cell separators are rendered as ' | '. The contrary reading: Learn's schedule still words the model Preview with the earlier retirement date on the live page of 6 December 2026 and in the Wayback capture of 3 December 2026 (06:08 UTC), where the table text is identical, so it had not caught up with the catalogue."
+  - id: "foundry-cohere-rerank-v5-ga-2026-12-02"
+    kind: "availability"
+    date:
+      start: "2026-12-02"
+      end: "2026-12-03"
+      precision: "day"
+      basis: "observed"
+    surface_id: "microsoft-foundry"
+    model_ids: ["cohere-rerank-v5"]
+    model_claim: "specific"
+    lifecycle: "ga"
+    exposure: "catalogue"
+    confidence: "supported"
+    confidence_detail:
+      date: "supported"
+      lifecycle: "supported"
+    evidence_note: "The Foundry Models API showed the Cohere Rerank v5 variants as API lifecycleStatus Preview / portal Preview, then GenerallyAvailable / Generally Available: first in westcentralus between 2026-12-02T13:30:00Z and 19:30:00Z, then in 21 more regions between 2026-12-02T19:30:00Z and 2026-12-03T01:30:00Z; the retirement dates moved in the same change from 2027-02-12 to 2027-08-10. The lifecycle mapping pairs GenerallyAvailable with Generally Available and dataset ga."
+    caveat: "Bounded by catalogue observation: the run times delimit when the API stage changed, not a Microsoft-published GA date. The observation is one subscription's listing and does not establish access in every region or tenant. No Microsoft or Cohere post announces the move, and Learn's retirement schedule, read on 6 December, still words the variants Preview with the earlier retirement dates, so it had not caught up. The variants moved together and are recorded on the family id cohere-rerank-v5, as the arrival event is. Cohere's own post of 21 October said Rerank 5 was generally available on Microsoft Foundry; the arrival event foundry-cohere-rerank-v5-2026-10-21 records Microsoft's catalogue word, public preview, and this event records the move to general availability."
+    sources:
+      - publisher: "CtrlAltBen Frontier Model Tracker"
+        title: "Catalogue observation, Foundry Models API, westcentralus, 2026-12-02T19:30:00Z"
+        url: "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/2312518b17200ad904df5a4be00f1e63199c6c1f/observations/arm/westcentralus/2026/12/2026-12-02T19-30-00Z.json"
+        primary: false
+        retrieved_at: "2026-12-06"
+        published_at: "2026-12-02"
+        source_type: "other"
+        quote: "\"model_key\": \"Cohere-rerank-v5-pro@1\","
+        supports: ["date", "model"]
+        note: "The first region to change: lifecycle_changed observations for the Cohere Rerank v5 variants with window_start 2026-12-02T13:30:00Z and window_end 2026-12-02T19:30:00Z, lifecycle_status Preview before and GenerallyAvailable after. Westcentralus is one subscription's view and does not establish access for every region or tenant. Cited at its commit-pinned URL."
+      - publisher: "CtrlAltBen Frontier Model Tracker"
+        title: "Catalogue observation, Foundry Models API, australiaeast, 2026-12-03T01:30:00Z"
+        url: "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/6821cee1981d67dfaecf22e935cb6ee665769331/observations/arm/australiaeast/2026/12/2026-12-03T01-30-00Z.json"
+        primary: false
+        retrieved_at: "2026-12-06"
+        published_at: "2026-12-03"
+        source_type: "other"
+        quote: "\"model_key\": \"Cohere-rerank-v5-pro@1\","
+        supports: ["date", "model", "exposure"]
+        note: "One of 21 further regions to change between 2026-12-02T19:30:00Z and 2026-12-03T01:30:00Z (window_start and window_end of the record); australiaeast is one subscription's view and does not establish access for every region or tenant. Cited at its commit-pinned URL."
+      - publisher: "CtrlAltBen Frontier Model Tracker"
+        title: "Catalogue observation, Foundry Models API, australiaeast, 2026-12-03T01:30:00Z"
+        url: "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/6821cee1981d67dfaecf22e935cb6ee665769331/observations/arm/australiaeast/2026/12/2026-12-03T01-30-00Z.json"
+        primary: false
+        retrieved_at: "2026-12-06"
+        published_at: "2026-12-03"
+        source_type: "other"
+        quote: "\"lifecycle_status\": \"GenerallyAvailable\","
+        supports: ["lifecycle"]
+        note: "The after block of the lifecycle_changed record, which also reads lifecycle_portal Generally Available. The project's lifecycle mapping maps GenerallyAvailable to dataset ga. The same change's record for the retirement date reads 2027-02-12 before and 2027-08-10 after. Source type other because the URL is commit-pinned and immutable."
+      - publisher: "CtrlAltBen Frontier Model Tracker"
+        title: "Catalogue observation, Foundry Models API, australiaeast, 2026-12-03T01:30:00Z"
+        url: "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/6821cee1981d67dfaecf22e935cb6ee665769331/observations/arm/australiaeast/2026/12/2026-12-03T01-30-00Z.json"
+        primary: false
+        retrieved_at: "2026-12-06"
+        published_at: "2026-12-03"
+        source_type: "other"
+        quote: "\"lifecycle_status\": \"Preview\","
+        supports: ["lifecycle"]
+        note: "The before block of the lifecycle_changed record, which also reads lifecycle_portal Preview. Source type other because the URL is commit-pinned and immutable."
+      - publisher: "Microsoft Learn"
+        title: "Model retirement schedule - Microsoft Foundry"
+        url: "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+        primary: true
+        retrieved_at: "2026-12-06"
+        source_type: "documentation"
+        archived_url: "https://web.archive.org/web/20261203060848/https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+        quote: "Cohere-rerank-v5-fast | 1 | Preview | 2027-02-12 | —"
+        supports: ["lifecycle"]
+        note: "Table row, columns model, version, lifecycle, retirement date, replacement; cell separators are rendered as ' | '. The contrary reading: Learn's schedule still words the model Preview with the earlier retirement date on the live page of 6 December 2026 and in the Wayback capture of 3 December 2026 (06:08 UTC), where the table text is identical, so it had not caught up with the catalogue."
   - id: "google-gemini4-live-2026-12-02"
     kind: "availability"
     date:
@@ -22926,10 +23137,13 @@ validation_backlog:
         supports: ["lifecycle"]
         note: "The seed of the catalogue watcher, cited at its commit-pinned URL; the same entry appears in other regions' checkpoints. Its first_seen is the watcher's first run, not an arrival date. API lifecycle_status is the Foundry Models API word; lifecycle_portal is the portal word."
   - id: "foundry-cohere-embed-v5-stage"
-    state: "open"
+    state: "promoted"
     working_claim: "Cohere Embed v5 Pro and Fast's stage in Microsoft Foundry is unresolved: Cohere says generally available, Microsoft's catalogue says Preview."
-    reason: "foundry-cohere-embed-v5-2026-09-30 records ga at supported confidence from Cohere's own stage word. Cohere's blog says 'Embed 5 is generally available today on the Cohere API and Model Vault, Microsoft Foundry, and Amazon SageMaker'. Microsoft's post of 30 September has no stage word. The Foundry catalogue pages for Cohere-Embed-V5-Pro and -Fast read 'Lifecycle: Preview' on 28 October 2026, the Foundry Models API lists Preview at the 27 October checkpoint, and Learn has no row for either. The catalogue names now belong to the two variants Cohere-Embed-V5-Pro and Cohere-Embed-V5-Fast. Both sides are recorded and neither is picked; the existing event is not changed. The Foundry Models API has since moved all four variants from Preview to GenerallyAvailable (portal word Generally Available), first in westcentralus between 2026-12-02T13:30Z and 19:30Z and in 21 more regions between 19:30Z and 2026-12-03T01:30Z, with retirement dates moving to 2027-08-10 (from 2027-01-23 for Embed and 2027-02-12 for Rerank). Learn's schedule still read Preview at its capture of 3 December 2026, and no Microsoft or Cohere post announces the move. The catalogue move to GA in the target has now been observed; whether the earlier arrival events should become public_preview with a dated GA in December is the open decision, and the existing events are not changed."
+    reason: "foundry-cohere-embed-v5-2026-09-30 records ga at supported confidence from Cohere's own stage word. Cohere's blog says 'Embed 5 is generally available today on the Cohere API and Model Vault, Microsoft Foundry, and Amazon SageMaker'. Microsoft's post of 30 September has no stage word. The Foundry catalogue pages for Cohere-Embed-V5-Pro and -Fast read 'Lifecycle: Preview' on 28 October 2026, the Foundry Models API lists Preview at the 27 October checkpoint, and Learn has no row for either. The catalogue names now belong to the two variants Cohere-Embed-V5-Pro and Cohere-Embed-V5-Fast. Both sides are recorded and neither is picked; the existing event is not changed. The Foundry Models API has since moved all four variants from Preview to GenerallyAvailable (portal word Generally Available), first in westcentralus between 2026-12-02T13:30Z and 19:30Z and in 21 more regions between 19:30Z and 2026-12-03T01:30Z, with retirement dates moving to 2027-08-10 (from 2027-01-23 for Embed and 2027-02-12 for Rerank). Learn's schedule still read Preview at its capture of 3 December 2026, and no Microsoft or Cohere post announces the move."
     target: "A Microsoft statement of the stage, or a catalogue move to GA. Already read: Cohere's blog and changelog, Microsoft's post, the catalogue pages and the API checkpoint. Decide whether the vendor's stage word may stand when Microsoft's own catalogue says otherwise."
+    resolution: "Decided on 6 December 2026: on a Microsoft surface the Microsoft catalogue's stage stands over the vendor's wording. The arrival event now records public preview, and the move to general availability observed on 2 to 3 December 2026 is recorded as foundry-cohere-embed-v5-ga-2026-12-02."
+    resolved_on: "2026-12-06"
+    promoted_to: "foundry-cohere-embed-v5-ga-2026-12-02"
     model_ids: ["cohere-embed-v5"]
     surface_ids: ["microsoft-foundry"]
     sources:
@@ -22954,16 +23168,6 @@ validation_backlog:
         supports: ["date", "model", "exposure"]
         note: "Read through r.jina.ai because techcommunity.microsoft.com answers this environment's direct requests with 403. The date is the post's embedded postTime, 2026-09-30T09:59:02.612-07:00 (Pacific time). The rendered page opens with the shell text 'This blog post cannot be found' for the candidate's t5-style URL, but the page's embedded data carries the post body and postTime, which are what was read. Tech Community pages had no Wayback captures at the 26 October CDX lookup, so no archived_url."
       - publisher: "CtrlAltBen Frontier Model Tracker"
-        title: "Seed checkpoint, Foundry Models API, eastus2, 2026-10-27T19:30:00Z"
-        url: "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/9e97f6274e6c6d6ada5f71530865c85a46b634cf/checkpoints/arm/eastus2/2026-10-27T19-30-00Z.json"
-        primary: false
-        retrieved_at: "2026-10-28"
-        published_at: "2026-10-27"
-        source_type: "other"
-        quote: "\"watched\":{\"name\":\"Cohere-Embed-V5-Pro\",\"version\":\"1\",\"format\":\"Cohere\",\"lifecycle_status\":\"Preview\",\"lifecycle_portal\":\"Preview\""
-        supports: ["lifecycle"]
-        note: "The seed of the catalogue watcher, cited at its commit-pinned URL; the same entry appears in other regions' checkpoints. Its first_seen is the watcher's first run, not an arrival date. API lifecycle_status is the Foundry Models API word; lifecycle_portal is the portal word."
-      - publisher: "CtrlAltBen Frontier Model Tracker"
         title: "Catalogue observation, Foundry Models API, australiaeast, 2026-12-03T01:30:00Z"
         url: "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/6821cee1981d67dfaecf22e935cb6ee665769331/observations/arm/australiaeast/2026/12/2026-12-03T01-30-00Z.json"
         primary: false
@@ -22974,10 +23178,13 @@ validation_backlog:
         supports: ["lifecycle"]
         note: "Lifecycle_changed observations for the Cohere Embed V5 variants with window_start 2026-12-02T19:30:00Z and window_end 2026-12-03T01:30:00Z: lifecycle_status Preview before and GenerallyAvailable after, the portal word Generally Available, and the retirement date moving from 2027-01-23 to 2027-08-10. The same change appears in 21 other regions' files, 22 in all, with westcentralus the first, in the window before. Cited at its commit-pinned URL."
   - id: "foundry-cohere-rerank-v5-stage"
-    state: "open"
+    state: "promoted"
     working_claim: "Cohere Rerank v5 Pro and Fast's stage in Microsoft Foundry is unresolved: Cohere says generally available, Microsoft's catalogue says Preview."
-    reason: "foundry-cohere-rerank-v5-2026-10-21 records ga at supported confidence from Cohere's own stage word. Cohere's blog says 'Rerank 5 Pro and Rerank 5 Fast are generally available through the Cohere API, Model Vault, Microsoft Foundry (Fast, Pro), and Amazon SageMaker'. Microsoft's post of 21 October, 'Cohere Rerank V5 is now available in Microsoft Foundry', has no stage word. The catalogue page for Cohere-rerank-v5-pro reads 'Lifecycle: Preview' on 28 October 2026 and the Foundry Models API lists Preview at the 27 October checkpoint. Both sides are recorded and neither is picked; the existing event is not changed. The Foundry Models API has since moved all four variants from Preview to GenerallyAvailable (portal word Generally Available), first in westcentralus between 2026-12-02T13:30Z and 19:30Z and in 21 more regions between 19:30Z and 2026-12-03T01:30Z, with retirement dates moving to 2027-08-10 (from 2027-01-23 for Embed and 2027-02-12 for Rerank). Learn's schedule still read Preview at its capture of 3 December 2026, and no Microsoft or Cohere post announces the move. The catalogue move to GA in the target has now been observed; whether the earlier arrival events should become public_preview with a dated GA in December is the open decision, and the existing events are not changed."
+    reason: "foundry-cohere-rerank-v5-2026-10-21 records ga at supported confidence from Cohere's own stage word. Cohere's blog says 'Rerank 5 Pro and Rerank 5 Fast are generally available through the Cohere API, Model Vault, Microsoft Foundry (Fast, Pro), and Amazon SageMaker'. Microsoft's post of 21 October, 'Cohere Rerank V5 is now available in Microsoft Foundry', has no stage word. The catalogue page for Cohere-rerank-v5-pro reads 'Lifecycle: Preview' on 28 October 2026 and the Foundry Models API lists Preview at the 27 October checkpoint. Both sides are recorded and neither is picked; the existing event is not changed. The Foundry Models API has since moved all four variants from Preview to GenerallyAvailable (portal word Generally Available), first in westcentralus between 2026-12-02T13:30Z and 19:30Z and in 21 more regions between 19:30Z and 2026-12-03T01:30Z, with retirement dates moving to 2027-08-10 (from 2027-01-23 for Embed and 2027-02-12 for Rerank). Learn's schedule still read Preview at its capture of 3 December 2026, and no Microsoft or Cohere post announces the move."
     target: "A Microsoft statement of the stage, or a catalogue move to GA. Already read: Cohere's blog and changelog, Microsoft's post, the catalogue page and the API checkpoint."
+    resolution: "Decided on 6 December 2026: on a Microsoft surface the Microsoft catalogue's stage stands over the vendor's wording. The arrival event now records public preview, and the move to general availability observed on 2 to 3 December 2026 is recorded as foundry-cohere-rerank-v5-ga-2026-12-02."
+    resolved_on: "2026-12-06"
+    promoted_to: "foundry-cohere-rerank-v5-ga-2026-12-02"
     model_ids: ["cohere-rerank-v5"]
     surface_ids: ["microsoft-foundry"]
     sources:
@@ -23001,16 +23208,6 @@ validation_backlog:
         quote: "Today, we’re announcing the availability of Cohere Rerank v5 in Microsoft Foundry, helping developers improve the relevance and efficiency of enterprise search and retrieval-augmented generation (RAG)."
         supports: ["date", "model", "exposure"]
         note: "Read through r.jina.ai because techcommunity.microsoft.com answers this environment's direct requests with 403. The date is the post's embedded postTime, 2026-10-21T09:27:58.407-07:00 (Pacific time). The rendered page opens with the shell text 'This blog post cannot be found' for the candidate's t5-style URL, but the page's embedded data carries the post body and postTime, which are what was read. Tech Community pages had no Wayback captures at the 26 October CDX lookup, so no archived_url."
-      - publisher: "CtrlAltBen Frontier Model Tracker"
-        title: "Seed checkpoint, Foundry Models API, eastus2, 2026-10-27T19:30:00Z"
-        url: "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/9e97f6274e6c6d6ada5f71530865c85a46b634cf/checkpoints/arm/eastus2/2026-10-27T19-30-00Z.json"
-        primary: false
-        retrieved_at: "2026-10-28"
-        published_at: "2026-10-27"
-        source_type: "other"
-        quote: "\"watched\":{\"name\":\"Cohere-rerank-v5-pro\",\"version\":\"1\",\"format\":\"Cohere\",\"lifecycle_status\":\"Preview\",\"lifecycle_portal\":\"Preview\""
-        supports: ["lifecycle"]
-        note: "The seed of the catalogue watcher, cited at its commit-pinned URL; the same entry appears in other regions' checkpoints. Its first_seen is the watcher's first run, not an arrival date. API lifecycle_status is the Foundry Models API word; lifecycle_portal is the portal word."
       - publisher: "CtrlAltBen Frontier Model Tracker"
         title: "Catalogue observation, Foundry Models API, australiaeast, 2026-12-03T01:30:00Z"
         url: "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/6821cee1981d67dfaecf22e935cb6ee665769331/observations/arm/australiaeast/2026/12/2026-12-03T01-30-00Z.json"
@@ -23948,7 +24145,7 @@ validation_backlog:
   - id: "sweep-2026-11-20-to-12-04"
     state: "open"
     working_claim: "The window from 20 November to 4 December 2026 was swept, and 11 November to 4 December was read again; research_cutoff moved to 4 December 2026."
-    reason: "Read for the batch of 6 December 2026: vendor blogs, changelogs and deprecation pages (OpenAI, Anthropic, Google, Microsoft AI, Meta, Mistral, Cohere, xAI, DeepSeek, Black Forest Labs, and a third-party model listing); the Microsoft Foundry and Microsoft Copilot blogs on Community Hub; the Foundry developer blog; the GitHub changelog; Learn's lifecycle schedule and its Wayback captures; and the catalogue watcher's observations of 21 November to 5 December. Recorded in this batch: Gemini 4 Neon (Google, and GitHub Copilot), GPT-6.2 Astra and Sol in Microsoft Foundry, MAI Realtime 1, MAI-Transcribe-2.5, GPT-Live-1.1, Gemini 4 Live, the three GitHub Copilot retirements of 16 November, Claude Fable 5.2 in Copilot Cowork and Copilot Studio, GPT-6.2 in Copilot Studio, Microsoft 365 Copilot and Copilot Cowork, the retirement of MAI-Image-2.5, MAI-Image-2.5-Flash and MAI-Image-2.5-Pro on 24 November and the retirement of Claude Sonnet 4.5 in Microsoft Foundry on 30 November. research_cutoff moved from 2026-11-19 to 2026-12-04. A sweep reads a fixed list of places, so absence of other events in the window is not evidence."
-    target: "The items seen and left for their own candidates: Gemini 4 Live Translate (2 December, no stage word); Microsoft Retriever 1 in Foundry IQ (17 November, preview, a retrieval component and not a catalogue model); FLUX 3.1 Image (3 December); Qwen4-Max, whose blog metadata says 3 August while an archive and OpenRouter say 16 November, and Qwen4-35B-A3B, whose weights repository was created on 3 December; GLM-5.4 (blog of 23 November against day-zero signals of 2 December); MiniMax M4 (3 December); Mistral Multimodal Embed (30 November), Voxtral Transcribe 3 (1 December) and Crash Dynamics (3 December); Claude Opus 4.8 (fast) leaving GitHub Copilot (30 November, no registry id); Anthropic's Claude Opus 4.5 notice (23 November) and its Claude Sonnet 4.5 API retirement (30 November); OpenAI's notices of 1 December; Google's deprecations of 1 December; Copilot Fusion tier additions (17 November); Genie 4 (19 November) and grok-build-0.1 reaching end of life (19 November); the gpt-oss-120b versions 2, 3 and 4 first listed by the Foundry Models API on 3 December with no documentation; Muse Spark 1.3's return to the listing (see foundry-muse-spark-1-3-listing-2026-10); and Microsoft-Decision-1's stage in the Foundry Models API moving from Preview to Deprecating (portal word Deprecated) in 32 regions between the watcher's runs of 01:30 and 07:30 UTC on 21 November, four days after Microsoft-Decision-1.1 became generally available, while Learn's schedule row still reads Preview with retirement on 2027-02-04 and no Microsoft notice of deprecation was found. Corroboration of retirements already recorded was not recorded again: the o-series lifecycle_status changes of 23 to 27 November and MAI-Image-2e leaving the listing on 27 and 28 November. Not looked for at all: Foundry Local, and changes to the models behind Researcher and Analyst."
+    reason: "Read for the batch of 6 December 2026: vendor blogs, changelogs and deprecation pages (OpenAI, Anthropic, Google, Microsoft AI, Meta, Mistral, Cohere, xAI, DeepSeek, Black Forest Labs, and a third-party model listing); the Microsoft Foundry and Microsoft Copilot blogs on Community Hub; the Foundry developer blog; the GitHub changelog; Learn's lifecycle schedule and its Wayback captures; and the catalogue watcher's observations of 21 November to 5 December. Recorded in this batch: Gemini 4 Neon (Google, and GitHub Copilot), GPT-6.2 Astra and Sol in Microsoft Foundry, MAI Realtime 1, MAI-Transcribe-2.5, GPT-Live-1.1, Gemini 4 Live, the three GitHub Copilot retirements of 16 November, Claude Fable 5.2 in Copilot Cowork and Copilot Studio, GPT-6.2 in Copilot Studio, Microsoft 365 Copilot and Copilot Cowork, the retirement of MAI-Image-2.5, MAI-Image-2.5-Flash and MAI-Image-2.5-Pro on 24 November, the retirement of Claude Sonnet 4.5 in Microsoft Foundry on 30 November, Microsoft Retriever 1 in preview in Foundry IQ (17 November), and the Cohere Embed 5 and Rerank 5 moves to general availability in Microsoft Foundry on 2 to 3 December. research_cutoff moved from 2026-11-19 to 2026-12-04. A sweep reads a fixed list of places, so absence of other events in the window is not evidence."
+    target: "The items seen and left for their own candidates: Gemini 4 Live Translate (2 December, no stage word); FLUX 3.1 Image (3 December); Qwen4-Max, whose blog metadata says 3 August while an archive and OpenRouter say 16 November, and Qwen4-35B-A3B, whose weights repository was created on 3 December; GLM-5.4 (blog of 23 November against day-zero signals of 2 December); MiniMax M4 (3 December); Mistral Multimodal Embed (30 November), Voxtral Transcribe 3 (1 December) and Crash Dynamics (3 December); Claude Opus 4.8 (fast) leaving GitHub Copilot (30 November, no registry id); Anthropic's Claude Opus 4.5 notice (23 November) and its Claude Sonnet 4.5 API retirement (30 November); OpenAI's notices of 1 December; Google's deprecations of 1 December; Copilot Fusion tier additions (17 November); Genie 4 (19 November) and grok-build-0.1 reaching end of life (19 November); the gpt-oss-120b versions 2, 3 and 4 first listed by the Foundry Models API on 3 December with no documentation; Muse Spark 1.3's return to the listing (see foundry-muse-spark-1-3-listing-2026-10); and Microsoft-Decision-1's stage in the Foundry Models API moving from Preview to Deprecating (portal word Deprecated) in 32 regions between the watcher's runs of 01:30 and 07:30 UTC on 21 November, four days after Microsoft-Decision-1.1 became generally available, while Learn's schedule row still reads Preview with retirement on 2027-02-04 and no Microsoft notice of deprecation was found. Corroboration of retirements already recorded was not recorded again: the o-series lifecycle_status changes of 23 to 27 November and MAI-Image-2e leaving the listing on 27 and 28 November. Not looked for at all: Foundry Local, and changes to the models behind Researcher and Analyst."
     model_ids: []
     surface_ids: []

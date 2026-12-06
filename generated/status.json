@@ -1,23 +1,23 @@
 {
   "totals": {
-    "events": 674,
+    "events": 677,
     "backlog": 140,
-    "sources": 1312,
-    "models": 256,
+    "sources": 1326,
+    "models": 257,
     "surfaces": 33,
-    "confirmed": 477,
-    "supported": 197
+    "confirmed": 478,
+    "supported": 199
   },
   "kinds": {
     "announcement": 53,
-    "availability": 606,
+    "availability": 609,
     "milestone": 9,
     "policy": 6
   },
   "backlog_states": {
     "blocked": 2,
-    "open": 91,
-    "promoted": 43,
+    "open": 89,
+    "promoted": 45,
     "rejected": 4
   },
   "warnings": [
@@ -408,6 +408,11 @@
     },
     {
       "code": "missing_archive",
+      "subject": "microsoft-retriever-1-2026-11-17",
+      "message": "documentation source has no archived_url and may be edited in place: https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-how-to-use-microsoft-retriever"
+    },
+    {
+      "code": "missing_archive",
       "subject": "minimax-m2-5-2026-02-12",
       "message": "documentation source has no archived_url and may be edited in place: https://platform.minimax.io/docs/release-notes/models"
     },
@@ -599,7 +604,7 @@
   ],
   "warning_counts": {
     "backlog_without_surface": 14,
-    "missing_archive": 77,
+    "missing_archive": 78,
     "no_vendor_baseline": 10,
     "no_vendor_baseline_extended": 13,
     "pre_release_access": 1
@@ -680,6 +685,7 @@
       "mai-voice-2-1-flash",
       "microsoft-decision-1",
       "microsoft-decision-1-1",
+      "microsoft-retriever-1",
       "minimax-h3-max",
       "minimax-h3-max-turbo",
       "minimax-m2-5",
@@ -721,6 +727,7 @@
       "ltx-2-5",
       "microsoft-decision-1",
       "microsoft-decision-1-1",
+      "microsoft-retriever-1",
       "minimax-h3-max",
       "minimax-h3-max-turbo",
       "minimax-m2-5",
@@ -778,6 +785,7 @@
       "ltx-2-5",
       "microsoft-decision-1",
       "microsoft-decision-1-1",
+      "microsoft-retriever-1",
       "minimax-h3-max",
       "minimax-h3-max-turbo",
       "minimax-m2-5",
@@ -800,10 +808,10 @@
   },
   "lag_certainty": {
     "exact": 433,
-    "not_recorded": 1724,
+    "not_recorded": 1740,
     "range": 59,
     "rollout_start": 222,
     "unknown_no_baseline": 442,
-    "unknown_open_research": 192
+    "unknown_open_research": 188
   }
 }

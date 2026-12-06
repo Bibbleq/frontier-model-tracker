@@ -1856,6 +1856,12 @@ models:
     model_line: mai-realtime
     aliases: ["MAI Realtime 1", "MAI-Realtime-1"]
     note: "Microsoft's first speech-to-speech model, announced at Ignite on 17 November 2026 for trial in MAI Labs and a limited-access preview in Microsoft Foundry."
+  - id: microsoft-retriever-1
+    display_name: "Microsoft Retriever 1"
+    vendor: Microsoft
+    scope: extended
+    aliases: ["microsoft-retriever-1", "Microsoft-Retriever-1"]
+    note: "Microsoft's agentic retrieval model, hosted inside Foundry IQ (Azure AI Search) and in preview from 17 November 2026. It is not in the Foundry model catalogue and cannot be deployed or selected as a model; a named model that ships inside a service is recorded under extended scope."
   - id: mai-image-2-6
     display_name: "MAI-Image-2.6"
     vendor: Microsoft

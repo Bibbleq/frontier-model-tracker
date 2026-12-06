@@ -113,14 +113,14 @@ cohere-embed-v3,Cohere Embed v3,Cohere,cohere,Cohere,,ga,not_applicable,false,co
 cohere-embed-v4,Cohere Embed 4,Cohere,cohere,Cohere,,ga,not_applicable,false,cohere-embed-v4-2025-04-15,2025-04-15,day,2026-12-04,,0
 cohere-embed-v4,Cohere Embed 4,Cohere,azure-ai-foundry,Azure AI Foundry,microsoft | foundry,ga,catalogue,false,foundry-cohere-embed-v4-2025-04-15,2025-04-15,day,2026-12-04,,0
 cohere-embed-v5,Cohere Embed 5,Cohere,cohere,Cohere,,ga,not_applicable,false,cohere-embed-v5-2026-09-30,2026-09-30,day,2026-12-04,,0
-cohere-embed-v5,Cohere Embed 5,Cohere,microsoft-foundry,Microsoft Foundry,microsoft | foundry,ga,catalogue,false,foundry-cohere-embed-v5-2026-09-30,2026-09-30,day,2026-12-04,,1
+cohere-embed-v5,Cohere Embed 5,Cohere,microsoft-foundry,Microsoft Foundry,microsoft | foundry,ga,catalogue,false,foundry-cohere-embed-v5-ga-2026-12-02,2026-12-02,day,2026-12-04,,0
 cohere-parse-v5,Cohere Parse v5,Cohere,microsoft-foundry,Microsoft Foundry,microsoft | foundry,public_preview,catalogue,false,foundry-cohere-parse-v5-preview-2026-08-27,2026-08-27,day,2026-12-04,,1
 cohere-rerank-v3,Cohere Rerank 3,Cohere,cohere,Cohere,,ga,not_applicable,false,cohere-rerank-v3-2024-04-11,2024-04-11,day,2026-12-04,,0
 cohere-rerank-v3,Cohere Rerank 3,Cohere,azure-ai-catalog,Azure AI model catalogue,microsoft | foundry,retired,catalogue,true,catalog-cohere-rerank-v3-retired-2025-06-30,2025-06-30,day,2026-12-04,,0
 cohere-rerank-v4,Cohere Rerank 4,Cohere,cohere,Cohere,,ga,not_applicable,false,cohere-rerank-v4-2025-12-11,2025-12-11,day,2026-12-04,,0
 cohere-rerank-v4,Cohere Rerank 4,Cohere,microsoft-foundry,Microsoft Foundry,microsoft | foundry,public_preview,catalogue,false,foundry-cohere-rerank-v4-2025-12-11,2025-12-11,day,2026-12-04,,1
 cohere-rerank-v5,Cohere Rerank 5,Cohere,cohere,Cohere,,ga,not_applicable,false,cohere-rerank-v5-2026-10-21,2026-10-21,day,2026-12-04,,0
-cohere-rerank-v5,Cohere Rerank 5,Cohere,microsoft-foundry,Microsoft Foundry,microsoft | foundry,ga,catalogue,false,foundry-cohere-rerank-v5-2026-10-21,2026-10-21,day,2026-12-04,,1
+cohere-rerank-v5,Cohere Rerank 5,Cohere,microsoft-foundry,Microsoft Foundry,microsoft | foundry,ga,catalogue,false,foundry-cohere-rerank-v5-ga-2026-12-02,2026-12-02,day,2026-12-04,,0
 dall-e-2,DALL-E 2,OpenAI,azure-openai,Azure OpenAI Service,microsoft | foundry,retired,catalogue,true,azure-dall-e-2-retired-2025-01-27,2025-01-27,day,2026-12-04,,0
 dall-e-2,DALL-E 2,OpenAI,openai,OpenAI,,retired,not_applicable,true,openai-dall-e-2-retired-2026-05-12,2026-05-12,day,2026-12-04,,0
 dall-e-3,DALL-E 3,OpenAI,chatgpt,ChatGPT,,ga,not_applicable,false,chatgpt-dall-e-3-2023-10-19,2023-10-19,day,2026-12-04,,0
@@ -437,6 +437,7 @@ mai-voice-2-1,MAI-Voice-2.1,Microsoft,microsoft-ai,Microsoft AI,,ga,not_applicab
 mai-voice-2-1-flash,MAI-Voice-2.1-Flash,Microsoft,microsoft-ai,Microsoft AI,,ga,not_applicable,false,microsoft-mai-voice-2-1-2026-10-01,2026-10-01,day,2026-12-04,,0
 microsoft-decision-1,Microsoft-Decision-1,Microsoft,microsoft-ai,Microsoft AI,,public_preview,not_applicable,false,microsoft-decision-1-2026-10-09,2026-10-09,day,2026-12-04,,0
 microsoft-decision-1-1,Microsoft-Decision-1.1,Microsoft,microsoft-ai,Microsoft AI,,ga,not_applicable,false,microsoft-decision-1-1-2026-11-17,2026-11-17,day,2026-12-04,,0
+microsoft-retriever-1,Microsoft Retriever 1,Microsoft,microsoft-ai,Microsoft AI,,public_preview,not_applicable,false,microsoft-retriever-1-2026-11-17,2026-11-17,day,2026-12-04,,0
 minimax-h3-max,MiniMax H3 Max,fal,fal,fal,,ga,not_applicable,false,fal-h3-max-2026-08-27,2026-08-27,day,2026-12-04,,0
 minimax-h3-max,MiniMax H3 Max,fal,microsoft-foundry,Microsoft Foundry,microsoft | foundry,public_preview,catalogue,false,foundry-minimax-h3-max-2026-11-05,2026-11-05,day,2026-12-04,,0
 minimax-h3-max-turbo,MiniMax H3 Max Turbo,fal,microsoft-foundry,Microsoft Foundry,microsoft | foundry,public_preview,catalogue,false,foundry-minimax-h3-max-2026-11-05,2026-11-05,day,2026-12-04,,0
