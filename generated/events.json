@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "updated": "2026-11-20",
-  "research_cutoff": "2026-11-19",
+  "updated": "2026-12-06",
+  "research_cutoff": "2026-12-04",
   "metadata": {
     "project": "CtrlAltBen Frontier Model Tracker",
     "purpose": "Sourced history of frontier and significant model availability across tracked Microsoft surfaces.",
@@ -25035,7 +25035,7 @@
         "cohere-embed-v5"
       ],
       "model_claim": "specific",
-      "lifecycle": "ga",
+      "lifecycle": "public_preview",
       "exposure": "catalogue",
       "confidence": "supported",
       "confidence_detail": {
@@ -25045,7 +25045,7 @@
         "lifecycle": "supported"
       },
       "evidence_note": "Microsoft announced Cohere Embed V5 Pro and Embed V5 Fast in Microsoft Foundry on 30 September 2026, the day Cohere released Embed 5, as multimodal embedding models that share one embedding space and support more than 100 languages and a range of Matryoshka vector sizes. Cohere prices Pro at $0.12 and Fast at $0.08 per million tokens on its own API.",
-      "caveat": "Microsoft's post carries no stage word; Cohere's own statement that Embed 5 is 'generally available today' on the Foundry route among others is the only stage evidence, which is why lifecycle is supported. The Learn catalogue page read on 26 October still lists Cohere-rerank-v4.0 rows and no Embed V5 row, so no Microsoft documentation corroborates the listing. Recorded under extended scope as a catalogue entry on the cohere-parse-v5 reasoning, with one registry id for the Pro and Fast variants. Cohere's release and the Foundry arrival are the same day, recorded as cohere-embed-v5-2026-09-30, so the lag is zero days. techcommunity.microsoft.com answers this environment's direct requests with 403, so the post was read through r.jina.ai.",
+      "caveat": "The stage recorded is Microsoft's catalogue word, public preview: the Foundry catalogue pages for Cohere-Embed-V5-Pro and -Fast read 'Lifecycle: Preview' on 28 October 2026 and the Foundry Models API listed Preview at the 27 October checkpoint. Microsoft's post carries no stage word, and Cohere's own post says Embed 5 is 'generally available today' on Microsoft Foundry among other routes; both are shown, with the vendor's wording as the contrary reading, and the catalogue's stage is the one recorded for the Microsoft surface. The move to general availability is recorded separately as foundry-cohere-embed-v5-ga-2026-12-02. Lifecycle stays supported rather than confirmed because the stage rests on catalogue listings and no Microsoft statement of it. The Learn catalogue page read on 26 October still lists Cohere-rerank-v4.0 rows and no Embed V5 row, so no Microsoft documentation corroborates the listing. Recorded under extended scope as a catalogue entry on the cohere-parse-v5 reasoning, with one registry id for the Pro and Fast variants. Cohere's release and the Foundry arrival are the same day, recorded as cohere-embed-v5-2026-09-30, so the lag is zero days. techcommunity.microsoft.com answers this environment's direct requests with 403, so the post was read through r.jina.ai.",
       "relations": [
         {
           "type": "announced_by",
@@ -25095,9 +25095,23 @@
           "source_type": "announcement",
           "quote": "Embed 5 is generally available today on the Cohere API and Model Vault, Microsoft Foundry, and Amazon SageMaker.",
           "supports": [
+            "exposure"
+          ],
+          "note": "The page's JSON-LD datePublished is 2026-09-30T09:51:00Z. The stage is attested by Cohere, not by Microsoft: it is the vendor's wording, shown as the contrary reading to the Microsoft catalogue's Preview recorded on this event. No archived_url: no Wayback lookup was run for this page in this batch."
+        },
+        {
+          "publisher": "CtrlAltBen Frontier Model Tracker",
+          "title": "Seed checkpoint, Foundry Models API, eastus2, 2026-10-27T19:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/9e97f6274e6c6d6ada5f71530865c85a46b634cf/checkpoints/arm/eastus2/2026-10-27T19-30-00Z.json",
+          "primary": false,
+          "retrieved_at": "2026-10-28",
+          "published_at": "2026-10-27",
+          "source_type": "other",
+          "quote": "\"watched\":{\"name\":\"Cohere-Embed-V5-Pro\",\"version\":\"1\",\"format\":\"Cohere\",\"lifecycle_status\":\"Preview\",\"lifecycle_portal\":\"Preview\"",
+          "supports": [
             "lifecycle"
           ],
-          "note": "The page's JSON-LD datePublished is 2026-09-30T09:51:00Z. The stage is attested by Cohere, not by Microsoft. No archived_url: no Wayback lookup was run for this page in this batch."
+          "note": "The seed of the catalogue watcher, cited at its commit-pinned URL; the same entry appears in other regions' checkpoints. Its first_seen is the watcher's first run, not an arrival date. API lifecycle_status is the Foundry Models API word; lifecycle_portal is the portal word."
         }
       ]
     },
@@ -27283,7 +27297,7 @@
         "cohere-rerank-v5"
       ],
       "model_claim": "specific",
-      "lifecycle": "ga",
+      "lifecycle": "public_preview",
       "exposure": "catalogue",
       "confidence": "supported",
       "confidence_detail": {
@@ -27293,7 +27307,7 @@
         "lifecycle": "supported"
       },
       "evidence_note": "Microsoft announced Cohere Rerank v5 available in Microsoft Foundry on 21 October 2026, the day Cohere released Rerank 5, in Fast and Pro versions with a new Context Focus capability that returns the most relevant passages within reranked documents. Cohere prices Pro at $0.05 and Fast at $0.02 per million tokens on its own API.",
-      "caveat": "Microsoft's post carries no stage word; Cohere's own statement that Rerank 5 Pro and Fast are 'generally available' through Microsoft Foundry among other routes is the only stage evidence, which is why lifecycle is supported. The Learn catalogue page read on 26 October lists Cohere-rerank-v4.0-pro and Cohere-rerank-v4.0-fast and no Rerank V5 row, so no Microsoft documentation corroborates the listing. Recorded under extended scope as a catalogue entry on the cohere-parse-v5 reasoning, with one registry id for the Pro and Fast variants. Cohere's release and the Foundry arrival are the same day, recorded as cohere-rerank-v5-2026-10-21, so the lag is zero days. techcommunity.microsoft.com answers this environment's direct requests with 403, so the post was read through r.jina.ai.",
+      "caveat": "The stage recorded is Microsoft's catalogue word, public preview: the Foundry catalogue page for Cohere-rerank-v5-pro reads 'Lifecycle: Preview' on 28 October 2026 and the Foundry Models API listed Preview at the 27 October checkpoint. Microsoft's post carries no stage word, and Cohere's own post says Rerank 5 Pro and Fast are 'generally available' through Microsoft Foundry among other routes; both are shown, with the vendor's wording as the contrary reading, and the catalogue's stage is the one recorded for the Microsoft surface. The move to general availability is recorded separately as foundry-cohere-rerank-v5-ga-2026-12-02. Lifecycle stays supported rather than confirmed because the stage rests on catalogue listings and no Microsoft statement of it. The Learn catalogue page read on 26 October lists Cohere-rerank-v4.0-pro and Cohere-rerank-v4.0-fast and no Rerank V5 row, so no Microsoft documentation corroborates the listing. Recorded under extended scope as a catalogue entry on the cohere-parse-v5 reasoning, with one registry id for the Pro and Fast variants. Cohere's release and the Foundry arrival are the same day, recorded as cohere-rerank-v5-2026-10-21, so the lag is zero days. techcommunity.microsoft.com answers this environment's direct requests with 403, so the post was read through r.jina.ai.",
       "relations": [
         {
           "type": "announced_by",
@@ -27342,9 +27356,23 @@
           "source_type": "announcement",
           "quote": "Rerank 5 Pro and Rerank 5 Fast are generally available through the Cohere API, Model Vault, Microsoft Foundry (Fast, Pro), and Amazon SageMaker (Fast, Pro), and to all North users.",
           "supports": [
+            "exposure"
+          ],
+          "note": "The page's JSON-LD datePublished is 2026-10-21T15:00:00Z. The stage is attested by Cohere, not by Microsoft: it is the vendor's wording, shown as the contrary reading to the Microsoft catalogue's Preview recorded on this event. No archived_url: no Wayback lookup was run for this page in this batch."
+        },
+        {
+          "publisher": "CtrlAltBen Frontier Model Tracker",
+          "title": "Seed checkpoint, Foundry Models API, eastus2, 2026-10-27T19:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/9e97f6274e6c6d6ada5f71530865c85a46b634cf/checkpoints/arm/eastus2/2026-10-27T19-30-00Z.json",
+          "primary": false,
+          "retrieved_at": "2026-10-28",
+          "published_at": "2026-10-27",
+          "source_type": "other",
+          "quote": "\"watched\":{\"name\":\"Cohere-rerank-v5-pro\",\"version\":\"1\",\"format\":\"Cohere\",\"lifecycle_status\":\"Preview\",\"lifecycle_portal\":\"Preview\"",
+          "supports": [
             "lifecycle"
           ],
-          "note": "The page's JSON-LD datePublished is 2026-10-21T15:00:00Z. The stage is attested by Cohere, not by Microsoft. No archived_url: no Wayback lookup was run for this page in this batch."
+          "note": "The seed of the catalogue watcher, cited at its commit-pinned URL; the same entry appears in other regions' checkpoints. Its first_seen is the watcher's first run, not an arrival date. API lifecycle_status is the Foundry Models API word; lifecycle_portal is the portal word."
         }
       ]
     },
@@ -28840,6 +28868,130 @@
       ]
     },
     {
+      "id": "cowork-fable5-2-2026-11-11",
+      "kind": "availability",
+      "date": {
+        "start": "2026-11-11",
+        "precision": "day",
+        "rollout_start": true
+      },
+      "surface_id": "m365-cowork",
+      "model_ids": [
+        "claude-fable-5-2"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "ga",
+      "exposure": "selectable",
+      "confidence": "supported",
+      "confidence_detail": {
+        "date": "confirmed",
+        "model": "confirmed",
+        "exposure": "confirmed",
+        "lifecycle": "supported"
+      },
+      "evidence_note": "Microsoft announced Claude Fable 5.2 rolling out to eligible users in Copilot Cowork on 11 November 2026, two days after Anthropic's release, in the announcement that also covers Copilot Studio.",
+      "caveat": "Recorded separately from studio-fable5-2-2026-11-11 because Cowork is a distinct surface with its own model picker; both events cite the same announcement. The announcement says 'now rolling out' and carries no stage word and no preview label, so ga is recorded with lifecycle supported rather than confirmed, the same call as cowork-fable5-1-2026-09-01. The post names Copilot Cowork and Copilot Studio only, not Copilot Chat or the Microsoft 365 apps. Microsoft says 'Availability may vary by region and organization.' and that admins manage access in the Microsoft 365 admin center. Neither the Microsoft 365 Copilot release notes (updated_at 2026-12-02) nor the Copilot Studio what's-new page (updated_at 2026-12-04), read on 6 December 2026, names the model, so no documentation corroborates the stage; it is tracked as copilot-gpt6-2-fable5-2-stage-2026-11. Rollout began that day with no published end.",
+      "relations": [
+        {
+          "type": "announced_by",
+          "target": "anthropic-fable5-2-2026-11-09"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "Available today: Anthropic Claude Fable 5.2 in Microsoft Copilot",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropic-claude-fable-5-2-in-microsoft-copilot/4571829",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-11",
+          "source_type": "announcement",
+          "quote": "Claude Fable 5.2, the latest version of Anthropic’s Fable model, is now rolling out in Copilot Cowork and Copilot Studio.",
+          "supports": [
+            "date",
+            "model",
+            "exposure"
+          ],
+          "note": "Read directly with a browser user agent on 6 December 2026. The byline reads Nov 11, 2026; the date is the post's embedded postTime, 2026-11-11T11:03:35.481-08:00 (Pacific time), and its lastEditTime is 2026-11-11T11:34:04.365-08:00. No archived_url: the read-only CDX lookup of 6 December 2026 returned no capture of this page."
+        },
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "Available today: Anthropic Claude Fable 5.2 in Microsoft Copilot",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropic-claude-fable-5-2-in-microsoft-copilot/4571829",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-11",
+          "source_type": "announcement",
+          "quote": "Fable 5.2 is now rolling out to eligible users in Copilot Cowork and Copilot Studio.",
+          "supports": [
+            "exposure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "studio-fable5-2-2026-11-11",
+      "kind": "availability",
+      "date": {
+        "start": "2026-11-11",
+        "precision": "day",
+        "rollout_start": true
+      },
+      "surface_id": "copilot-studio",
+      "model_ids": [
+        "claude-fable-5-2"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "ga",
+      "exposure": "selectable",
+      "confidence": "supported",
+      "confidence_detail": {
+        "date": "confirmed",
+        "model": "confirmed",
+        "exposure": "confirmed",
+        "lifecycle": "supported"
+      },
+      "evidence_note": "The same announcement names Copilot Studio alongside Copilot Cowork as receiving Claude Fable 5.2 on 11 November 2026, two days after Anthropic's release.",
+      "caveat": "Recorded separately from cowork-fable5-2-2026-11-11 because Copilot Studio is a distinct surface with its own analytical tier; both events cite the same announcement. The announcement says 'now rolling out' and carries no stage word and no preview label, so ga is recorded with lifecycle supported rather than confirmed, the same call as studio-fable5-1-2026-09-01. The post names Copilot Cowork and Copilot Studio only, not Copilot Chat or the Microsoft 365 apps. Microsoft says 'Availability may vary by region and organization.' and that admins manage access in the Microsoft 365 admin center. Neither the Microsoft 365 Copilot release notes (updated_at 2026-12-02) nor the Copilot Studio what's-new page (updated_at 2026-12-04), read on 6 December 2026, names the model, so no documentation corroborates the stage; it is tracked as copilot-gpt6-2-fable5-2-stage-2026-11. Rollout began that day with no published end.",
+      "relations": [
+        {
+          "type": "announced_by",
+          "target": "anthropic-fable5-2-2026-11-09"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "Available today: Anthropic Claude Fable 5.2 in Microsoft Copilot",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropic-claude-fable-5-2-in-microsoft-copilot/4571829",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-11",
+          "source_type": "announcement",
+          "quote": "Claude Fable 5.2, the latest version of Anthropic’s Fable model, is now rolling out in Copilot Cowork and Copilot Studio.",
+          "supports": [
+            "date",
+            "model",
+            "exposure"
+          ],
+          "note": "Read directly with a browser user agent on 6 December 2026. The byline reads Nov 11, 2026; the date is the post's embedded postTime, 2026-11-11T11:03:35.481-08:00 (Pacific time), and its lastEditTime is 2026-11-11T11:34:04.365-08:00. No archived_url: the read-only CDX lookup of 6 December 2026 returned no capture of this page."
+        },
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "Available today: Anthropic Claude Fable 5.2 in Microsoft Copilot",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropic-claude-fable-5-2-in-microsoft-copilot/4571829",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-11",
+          "source_type": "announcement",
+          "quote": "Fable 5.2 is now rolling out to eligible users in Copilot Cowork and Copilot Studio.",
+          "supports": [
+            "exposure"
+          ]
+        }
+      ]
+    },
+    {
       "id": "foundry-mistral-ocr-4-0-ga-2026-11-12",
       "kind": "availability",
       "date": {
@@ -29254,6 +29406,284 @@
       ]
     },
     {
+      "id": "github-claude-opus4-8-retired-2026-11-16",
+      "kind": "availability",
+      "date": {
+        "start": "2026-11-16",
+        "precision": "day"
+      },
+      "surface_id": "github-copilot",
+      "model_ids": [
+        "claude-opus-4-8"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "retired",
+      "exposure": "selectable",
+      "confidence": "confirmed",
+      "evidence_note": "GitHub deprecated Claude Opus 4.8 on 16 November 2026, as it announced on 15 October, with Claude Opus 5.5 as the suggested alternative.",
+      "caveat": "GitHub writes 'deprecated' for removal, which is this dataset's retired stage rather than its deprecated stage (existing customers only). The entry says 'most GitHub Copilot experiences' where the 15 October announcement said 'all'; it names no experience that is excepted, and the only exceptions it states are listed below. Claude Opus 4.8 is still available to individual GitHub Copilot subscribers on annual plans, so the date does not end the model for everyone on this surface. Claude Opus 4.8 (fast), a separate GitHub Copilot entry deprecated on 30 November 2026, is not recorded here because the registry has no id for it. The replacement named at retirement matches the 15 October notice (github-claude-opus4-8-deprecation-announced-2026-10-15).",
+      "relations": [
+        {
+          "type": "announced_by",
+          "target": "github-claude-opus4-8-deprecation-announced-2026-10-15"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "GitHub",
+          "title": "GitHub Copilot models deprecated on November 16, 2026",
+          "url": "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-16",
+          "source_type": "changelog",
+          "archived_url": "https://web.archive.org/web/20261126231531/https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/",
+          "quote": "As of today, November 16, 2026, we have deprecated the following models across most GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).",
+          "supports": [
+            "date",
+            "model",
+            "lifecycle"
+          ],
+          "note": "Table row: 'Claude Opus 4.8 | 2026-11-16 | Claude Opus 5.5'. The entry is typed 'Retired' and carries the page date November 16, 2026. The Wayback capture of 26 November 2026 carries the same text."
+        },
+        {
+          "publisher": "GitHub",
+          "title": "GitHub Copilot models deprecated on November 16, 2026",
+          "url": "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-16",
+          "source_type": "changelog",
+          "archived_url": "https://web.archive.org/web/20261126231531/https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/",
+          "quote": "These deprecations were announced on October 15, 2026.",
+          "supports": [
+            "lifecycle"
+          ]
+        },
+        {
+          "publisher": "GitHub",
+          "title": "GitHub Copilot models deprecated on November 16, 2026",
+          "url": "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-16",
+          "source_type": "changelog",
+          "archived_url": "https://web.archive.org/web/20261126231531/https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/",
+          "quote": "Note that Claude Opus 4.8 is still available to individual GitHub Copilot subscribers on annual plans.",
+          "supports": [
+            "exposure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "github-claude-opus5-retired-2026-11-16",
+      "kind": "availability",
+      "date": {
+        "start": "2026-11-16",
+        "precision": "day"
+      },
+      "surface_id": "github-copilot",
+      "model_ids": [
+        "claude-opus-5"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "retired",
+      "exposure": "selectable",
+      "confidence": "confirmed",
+      "evidence_note": "GitHub deprecated Claude Opus 5 on 16 November 2026, as it announced on 15 October, with Claude Opus 5.5 as the suggested alternative.",
+      "caveat": "GitHub writes 'deprecated' for removal, which is this dataset's retired stage rather than its deprecated stage (existing customers only). The entry says 'most GitHub Copilot experiences' where the 15 October announcement said 'all'; it names no experience that is excepted, and the only exceptions it states are listed below. Claude Opus 5 has been removed from the model picker but remains available for runtime refusal fallback through existing authorized access, and existing enterprise model policies continue to apply, so the removal from the picker is not removal from every path. The replacement named at retirement matches the 15 October notice (github-claude-opus5-deprecation-announced-2026-10-15).",
+      "relations": [
+        {
+          "type": "announced_by",
+          "target": "github-claude-opus5-deprecation-announced-2026-10-15"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "GitHub",
+          "title": "GitHub Copilot models deprecated on November 16, 2026",
+          "url": "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-16",
+          "source_type": "changelog",
+          "archived_url": "https://web.archive.org/web/20261126231531/https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/",
+          "quote": "As of today, November 16, 2026, we have deprecated the following models across most GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).",
+          "supports": [
+            "date",
+            "model",
+            "lifecycle"
+          ],
+          "note": "Table row: 'Claude Opus 5 | 2026-11-16 | Claude Opus 5.5'. The entry is typed 'Retired' and carries the page date November 16, 2026. The Wayback capture of 26 November 2026 carries the same text."
+        },
+        {
+          "publisher": "GitHub",
+          "title": "GitHub Copilot models deprecated on November 16, 2026",
+          "url": "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-16",
+          "source_type": "changelog",
+          "archived_url": "https://web.archive.org/web/20261126231531/https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/",
+          "quote": "These deprecations were announced on October 15, 2026.",
+          "supports": [
+            "lifecycle"
+          ]
+        },
+        {
+          "publisher": "GitHub",
+          "title": "GitHub Copilot models deprecated on November 16, 2026",
+          "url": "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-16",
+          "source_type": "changelog",
+          "archived_url": "https://web.archive.org/web/20261126231531/https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/",
+          "quote": "Claude Opus 5 has been removed from the model picker but remains available for runtime refusal fallback through existing authorized access.",
+          "supports": [
+            "exposure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "github-gpt5-6-terra-retired-2026-11-16",
+      "kind": "availability",
+      "date": {
+        "start": "2026-11-16",
+        "precision": "day"
+      },
+      "surface_id": "github-copilot",
+      "model_ids": [
+        "gpt-5-6-terra"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "retired",
+      "exposure": "selectable",
+      "confidence": "confirmed",
+      "evidence_note": "GitHub deprecated GPT-5.6 Terra on 16 November 2026, as it announced on 15 October, with GPT-6.1 Sol or GPT-6 Luna as the suggested alternative.",
+      "caveat": "GitHub writes 'deprecated' for removal, which is this dataset's retired stage rather than its deprecated stage (existing customers only). The entry says 'most GitHub Copilot experiences' where the 15 October announcement said 'all'; it names no experience that is excepted, and the only exceptions it states are listed below. The entry states no exception for this model. The replacement named at retirement matches the 15 October notice (github-gpt5-6-terra-deprecation-announced-2026-10-15).",
+      "relations": [
+        {
+          "type": "announced_by",
+          "target": "github-gpt5-6-terra-deprecation-announced-2026-10-15"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "GitHub",
+          "title": "GitHub Copilot models deprecated on November 16, 2026",
+          "url": "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-16",
+          "source_type": "changelog",
+          "archived_url": "https://web.archive.org/web/20261126231531/https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/",
+          "quote": "As of today, November 16, 2026, we have deprecated the following models across most GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).",
+          "supports": [
+            "date",
+            "model",
+            "lifecycle"
+          ],
+          "note": "Table row: 'GPT-5.6 Terra | 2026-11-16 | GPT-6.1 Sol or GPT-6 Luna'. The entry is typed 'Retired' and carries the page date November 16, 2026. The Wayback capture of 26 November 2026 carries the same text."
+        },
+        {
+          "publisher": "GitHub",
+          "title": "GitHub Copilot models deprecated on November 16, 2026",
+          "url": "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-16",
+          "source_type": "changelog",
+          "archived_url": "https://web.archive.org/web/20261126231531/https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026/",
+          "quote": "These deprecations were announced on October 15, 2026.",
+          "supports": [
+            "lifecycle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cowork-gpt6-2-2026-11-17",
+      "kind": "availability",
+      "date": {
+        "start": "2026-11-17",
+        "end": "2026-11-20",
+        "precision": "day"
+      },
+      "surface_id": "m365-cowork",
+      "model_ids": [
+        "gpt-6-2-sol",
+        "gpt-6-2-astra"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "ga",
+      "exposure": "selectable",
+      "confidence": "supported",
+      "confidence_detail": {
+        "date": "supported",
+        "model": "confirmed",
+        "exposure": "confirmed",
+        "lifecycle": "supported"
+      },
+      "evidence_note": "Microsoft's Copilot Cowork Ignite post of 17 November 2026 says GPT-6.2 Astra and GPT-6.2 Sol had been added in the past week, and its Copilot-wide announcement of 20 November says both are rolling out worldwide to eligible users in Copilot Cowork, so the date is the window between the two statements.",
+      "caveat": "Two Microsoft statements disagree on the day and both are cited rather than one picked. The Cowork Ignite post of 17 November says 'In the past week alone, we've added GPT-6.2 Astra, GPT-6.2 Sol, and Claude Fable 5.2', which puts both models in Cowork by that day, while the Copilot-wide post of 20 November says both are 'rolling out worldwide to eligible users' in Copilot Cowork. OpenAI released the models on 17 November, so the window opens on the release day and closes on the rollout notice. Neither statement is a published end of a rollout, so rollout_start is not used. Recorded separately from studio-gpt6-2-2026-11-20, m365-gpt6-2-sol-2026-11-20, m365-gpt6-2-astra-2026-11-20 because Cowork is a distinct surface with its own model picker; the 20 November events cite the same announcement as this one's end date. The announcement carries no stage word and no preview label ('rolling out'), so ga is recorded with lifecycle supported rather than confirmed. Microsoft says 'Availability may vary by region and organization.' The stage is tracked as copilot-gpt6-2-fable5-2-stage-2026-11. The Learn Copilot Cowork model documentation was not checked for these models in this batch.",
+      "relations": [
+        {
+          "type": "announced_by",
+          "target": "openai-gpt6-2-astra-sol-2026-11-17"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "What's new in Copilot Cowork at Ignite 2026",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/whats-new-in-copilot-cowork-at-ignite-2026/4572242",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-17",
+          "source_type": "announcement",
+          "quote": "In the past week alone, we've added GPT-6.2 Astra, GPT-6.2 Sol, and Claude Fable 5.2 and Fast mode for Claude Opus and GPT-6.1 Sol models.",
+          "supports": [
+            "date",
+            "model"
+          ],
+          "note": "Read directly with a browser user agent on 6 December 2026. The date is the post's embedded postTime, 2026-11-17T10:15:08.847-08:00 (Pacific time). The sentence does not name Copilot Cowork's picker; it appears under 'The latest frontier models, matched to every step of your work', which opens 'Cowork runs on Copilot's multi-model platform'. No archived_url: the read-only CDX lookup of 6 December 2026 returned no capture of this page."
+        },
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "Available today: OpenAI's GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-20",
+          "source_type": "announcement",
+          "quote": "GPT-6.2 Astra is rolling out worldwide to eligible users in Copilot Cowork and Copilot Studio.",
+          "supports": [
+            "date",
+            "model",
+            "exposure"
+          ],
+          "note": "Read directly with a browser user agent on 6 December 2026. The byline reads Nov 20, 2026; the date is the post's embedded postTime, 2026-11-20T10:40:04.049-08:00 (Pacific time). No archived_url: the read-only CDX lookup of 6 December 2026 returned no capture of this page. The 20 November end of the window rests on this post."
+        },
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "Available today: OpenAI's GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-20",
+          "source_type": "announcement",
+          "quote": "GPT-6.2 Sol is rolling out worldwide to eligible users in Copilot Chat, Copilot Cowork, Copilot Studio, and Copilot in Excel, PowerPoint, and Word.",
+          "supports": [
+            "model",
+            "exposure"
+          ]
+        }
+      ]
+    },
+    {
       "id": "foundry-codex-mini-retired-2026-11-17",
       "kind": "availability",
       "date": {
@@ -29362,6 +29792,91 @@
           "supports": [
             "exposure"
           ]
+        }
+      ]
+    },
+    {
+      "id": "foundry-gpt6-2-astra-sol-2026-11-17",
+      "kind": "availability",
+      "date": {
+        "start": "2026-11-17",
+        "precision": "day"
+      },
+      "surface_id": "microsoft-foundry",
+      "model_ids": [
+        "gpt-6-2-astra",
+        "gpt-6-2-sol"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "ga",
+      "exposure": "catalogue",
+      "confidence": "confirmed",
+      "evidence_note": "Microsoft announced GPT-6.2 Astra and GPT-6.2 Sol generally available in Microsoft Foundry on 17 November 2026, OpenAI's release day, in Global Standard deployments across 28 supported Azure regions, Data Zone Standard deployments in the US, EU and APAC, and Global Provisioned Throughput.",
+      "caveat": "Same-day as OpenAI's release, so the lag is zero days. The post calls both models generally available and names no preview path. The catalogue watcher read GPT-6.2 Astra differently for some hours: the Foundry Models API first listed gpt-6.2-astra as Preview (portal word Preview) between its runs of 13:30 and 19:30 UTC on 17 November, while gpt-6.2-sol read GenerallyAvailable from its first listing, and gpt-6.2-astra changed from Preview to GenerallyAvailable between 19:30 UTC on 17 November and 01:30 UTC on 18 November. The post is the primary source for the stage, so ga is recorded for both; the Preview reading is kept here and in the observation sources, and whether it was a real stage or a listing still being populated is unknown. The observation is one subscription's view and dates when the watcher looked, not when Microsoft changed the listing.",
+      "relations": [
+        {
+          "type": "announced_by",
+          "target": "openai-gpt6-2-astra-sol-2026-11-17"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "GPT-6.2 Astra and GPT-6.2 Sol now generally available in Microsoft Foundry",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-2-astra-and-gpt-6-2-sol-now-generally-available-in-microsoft-foundry/4574122",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-17",
+          "source_type": "announcement",
+          "quote": "Today, OpenAI's GPT-6.2 Astra and GPT-6.2 Sol are generally available in Microsoft Foundry.",
+          "supports": [
+            "date",
+            "model",
+            "lifecycle",
+            "exposure"
+          ],
+          "note": "Read directly with a browser user agent on 6 December 2026. The date is the post's embedded postTime, 2026-11-17T10:12:07.041-08:00 (Pacific time); its lastEditTime, 10:09 the same day, precedes it, and the page's later activity stamp of 1 December is a comment, not an edit of the post. No archived_url: the read-only CDX lookup of 6 December 2026 returned no capture of this page."
+        },
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "GPT-6.2 Astra and GPT-6.2 Sol now generally available in Microsoft Foundry",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-2-astra-and-gpt-6-2-sol-now-generally-available-in-microsoft-foundry/4574122",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-17",
+          "source_type": "announcement",
+          "quote": "At launch, both models are available in three deployment types:",
+          "supports": [
+            "exposure"
+          ]
+        },
+        {
+          "publisher": "CtrlAltBen Frontier Model Tracker",
+          "title": "Catalogue observation, Foundry Models API, australiaeast, 2026-11-17T19:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/65eeb5bc8c9a93851eafd7945d75d7ca5b97fe69/observations/arm/australiaeast/2026/11/2026-11-17T19-30-00Z.json",
+          "primary": false,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-17",
+          "source_type": "other",
+          "quote": "\"model_key\": \"gpt-6.2-astra@2026-11-17\",",
+          "supports": [
+            "lifecycle"
+          ],
+          "note": "Two first_seen_present observations, for gpt-6.2-astra@2026-11-17 and gpt-6.2-sol@2026-11-17, each with window_start 2026-11-17T13:30:00Z and window_end 2026-11-17T19:30:00Z, which contains the post's publication time of 18:12 UTC. The astra entry reads lifecycle_status Preview and lifecycle_portal Preview; the sol entry reads GenerallyAvailable and Generally Available. Cited at its commit-pinned URL."
+        },
+        {
+          "publisher": "CtrlAltBen Frontier Model Tracker",
+          "title": "Catalogue observation, Foundry Models API, australiaeast, 2026-11-18T01:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/0231ebeeac8b406d0789c6e248fce2a9f0368ffd/observations/arm/australiaeast/2026/11/2026-11-18T01-30-00Z.json",
+          "primary": false,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-18",
+          "source_type": "other",
+          "quote": "\"model_key\": \"gpt-6.2-astra@2026-11-17\",",
+          "supports": [
+            "lifecycle"
+          ],
+          "note": "A lifecycle_changed observation for gpt-6.2-astra@2026-11-17 with window_start 2026-11-17T19:30:00Z and window_end 2026-11-18T01:30:00Z: lifecycle_status Preview before and GenerallyAvailable after, with the retirement date moving from 2027-02-17 to 2027-11-17; the same change appears in other regions' files, 27 in all. Cited at its commit-pinned URL."
         }
       ]
     },
@@ -29701,6 +30216,24 @@
           "supports": [
             "model"
           ]
+        },
+        {
+          "publisher": "Microsoft Command Line",
+          "title": "Microsoft-Decision-1.1 is now generally available for fast, low-cost decision making",
+          "url": "https://commandline.microsoft.com/microsoft-decision-model-ga/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-17",
+          "source_type": "announcement",
+          "archived_url": "https://web.archive.org/web/20261203184237/https://commandline.microsoft.com/microsoft-decision-model-ga/",
+          "quote": "Microsoft-Decision-1.1 is now generally available in Microsoft Foundry and through OpenRouter and Vercel.",
+          "supports": [
+            "date",
+            "model",
+            "lifecycle",
+            "exposure"
+          ],
+          "note": "Read directly with a browser user agent on 6 December 2026; the page's JSON-LD datePublished is 2026-11-17T18:10:02+00:00. The Wayback capture of 3 December 2026 (18:42 UTC) carries the same sentence."
         }
       ]
     },
@@ -29885,6 +30418,135 @@
       ]
     },
     {
+      "id": "microsoft-mai-realtime-1-2026-11-17",
+      "kind": "availability",
+      "date": {
+        "start": "2026-11-17",
+        "precision": "day"
+      },
+      "surface_id": "microsoft-ai",
+      "model_ids": [
+        "mai-realtime-1"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "limited_preview",
+      "exposure": "not_applicable",
+      "confidence": "confirmed",
+      "evidence_note": "Microsoft announced MAI Realtime 1, its first speech-to-speech model, at Ignite on 17 November 2026, for trial in MAI Labs and through a limited-access preview in Microsoft Foundry by registration, starting at $0.01 per audio minute.",
+      "caveat": "Recorded on the microsoft-ai vendor surface because the Foundry catalogue is the vendor channel for Microsoft's own MAI models. Access to the Foundry preview is by registration and preview customers are not billed until public preview begins. The live page was modified on 3 December 2026, so the stage sentence is quoted from the Wayback capture of 17 November (18:44 UTC), which carries it; the live page now reads 'Microsoft Foundry limited-access preview'. Microsoft also says MAI Realtime 1 is coming to Dynamics 365 Contact Center and to Dragon Copilot; both are statements of future availability and neither is recorded. The post states no API model id.",
+      "sources": [
+        {
+          "publisher": "Microsoft AI",
+          "title": "MAI Realtime 1: Leading voice AI at $0.01 per audio minute",
+          "url": "https://microsoft.ai/news/introducing-mai-realtime-1/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-17",
+          "source_type": "announcement",
+          "archived_url": "https://web.archive.org/web/20261117184453/https://microsoft.ai/news/introducing-mai-realtime-1/",
+          "quote": "Try out MAI Realtime 1 in MAI Labs or register for the Foundry limited-access preview.",
+          "supports": [
+            "date",
+            "model",
+            "lifecycle"
+          ],
+          "note": "The page's visible date is Nov 17, 2026. The capture of 17 November 2026 carries JSON-LD datePublished 2026-11-17T18:16:17+00:00 and dateModified 2026-11-17T18:16:18+00:00; the live page's dateModified is 2026-12-03T22:33:41+00:00."
+        },
+        {
+          "publisher": "Microsoft AI",
+          "title": "MAI Realtime 1: Leading voice AI at $0.01 per audio minute",
+          "url": "https://microsoft.ai/news/introducing-mai-realtime-1/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-17",
+          "source_type": "announcement",
+          "archived_url": "https://web.archive.org/web/20261117184453/https://microsoft.ai/news/introducing-mai-realtime-1/",
+          "quote": "MAI Realtime 1, our first speech-to-speech model, is built for naturally flowing conversations for real-world enterprise applications starting at $0.01 per audio minute",
+          "supports": [
+            "model"
+          ],
+          "note": "The sentence continues with a footnote marker, omitted from the quote."
+        }
+      ]
+    },
+    {
+      "id": "microsoft-retriever-1-2026-11-17",
+      "kind": "availability",
+      "date": {
+        "start": "2026-11-17",
+        "precision": "day"
+      },
+      "surface_id": "microsoft-ai",
+      "model_ids": [
+        "microsoft-retriever-1"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "public_preview",
+      "exposure": "not_applicable",
+      "confidence": "confirmed",
+      "evidence_note": "Microsoft introduced Microsoft Retriever 1, an agentic search model trained by Microsoft, in preview in Foundry IQ on 17 November 2026, with no provisioning or reindexing.",
+      "caveat": "Recorded on the microsoft-ai vendor surface. The model is reachable only inside Foundry IQ (Azure AI Search), by setting the query type to agentic or by adding it to a knowledge base's model list, in the 2026-11-01-preview API version. It is not in the Foundry model catalogue or in Learn's retirement schedule and cannot be deployed or selected as a model, so this is not catalogue availability. Learn's usage table shows the Azure portal and the Foundry portal as not supported at the time of reading. The stage word is 'preview' in Microsoft's post and Learn and 'public preview' in the Foundry developer blog; the developer blog is the source for the word public. The Foundry blog post carries no stage word beyond preview and no Wayback capture exists for it.",
+      "sources": [
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "Microsoft Retriever 1 brings sub-second agentic retrieval to Foundry IQ",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/microsoft-retriever-1-brings-sub-second-agentic-retrieval-to-foundry-iq/4573431",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-17",
+          "source_type": "announcement",
+          "quote": "Today, we’re introducing Microsoft Retriever 1 an agentic search model trained by Microsoft and available in Foundry IQ.",
+          "supports": [
+            "date",
+            "model"
+          ],
+          "note": "Read directly with a browser user agent on 6 December 2026. The date is the post's embedded postTime, 2026-11-17T13:30:00.123-08:00 (Pacific time). The sentence is copied as the page has it, without a comma after 'Retriever 1'. No archived_url: the read-only CDX lookup of 6 December 2026 returned no capture of this page."
+        },
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "Microsoft Retriever 1 brings sub-second agentic retrieval to Foundry IQ",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/microsoft-retriever-1-brings-sub-second-agentic-retrieval-to-foundry-iq/4573431",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-17",
+          "source_type": "announcement",
+          "quote": "It’s available in preview today, with no provisioning or reindexing.",
+          "supports": [
+            "lifecycle"
+          ]
+        },
+        {
+          "publisher": "Microsoft",
+          "title": "What's new in Microsoft Foundry | Ignite 2026",
+          "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-24",
+          "source_type": "announcement",
+          "archived_url": "https://web.archive.org/web/20261125083726/https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+          "quote": "Microsoft-Retriever-1 (public preview): A specialized model takes over query planning and repeated searches on your existing index, with no reindexing required.",
+          "supports": [
+            "lifecycle"
+          ],
+          "note": "The page's article:published_time is 2026-11-24T16:00:51+00:00. The Wayback capture of 25 November 2026 (08:37 UTC) carries the same sentence."
+        },
+        {
+          "publisher": "Microsoft Learn",
+          "title": "Use Microsoft Retriever 1 for agentic retrieval",
+          "url": "https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-how-to-use-microsoft-retriever",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "source_type": "documentation",
+          "quote": "microsoft-retriever-1 is a specialized retrieval model hosted in Foundry IQ (Azure AI Search).",
+          "supports": [
+            "model",
+            "exposure"
+          ],
+          "note": "Read live on 6 December 2026 (updated_at 2026-11-26T04:15:00Z). The page also says Microsoft Retriever 1 is in Preview. No archived_url: the read-only CDX lookup of 6 December 2026 returned no capture of this page."
+        }
+      ]
+    },
+    {
       "id": "openai-gpt6-2-astra-sol-2026-11-17",
       "kind": "availability",
       "date": {
@@ -29933,6 +30595,131 @@
             "lifecycle"
           ],
           "note": "The page shows no visible dateline; its embedded publicationDateText begins 'November 17' and OpenAI's news index lists it under 'Nov 17, 2026'. The next sentence reads: 'Developers can also access gpt-6.2-astra and gpt-6.2-sol through the OpenAI API, with Ultrafast available for both models at launch.' Read directly in a browser on 19 November 2026."
+        }
+      ]
+    },
+    {
+      "id": "github-gemini4-neon-2026-11-18",
+      "kind": "availability",
+      "date": {
+        "start": "2026-11-18",
+        "precision": "day",
+        "rollout_start": true
+      },
+      "surface_id": "github-copilot",
+      "model_ids": [
+        "gemini-4-neon"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "ga",
+      "exposure": "selectable",
+      "confidence": "confirmed",
+      "evidence_note": "Gemini 4 Neon became generally available in GitHub Copilot on 18 November 2026, the day Google released it, for Copilot Pro+, Max, Business and Enterprise, selectable in the model picker and billed at provider list pricing under usage-based billing.",
+      "caveat": "Does not include the base Copilot Pro plan, which Gemini 4 Hydrogen's launch did. Rollout is gradual, so 18 November starts the rollout window. Under default model enablement the model is on for Business and Enterprise unless an administrator has turned off the global default or disabled it. The entry reports Google's claim that Neon delivers quality close to Gemini 4 Carbon at a lower token cost per task; that is a vendor claim and is not evaluated here.",
+      "relations": [
+        {
+          "type": "announced_by",
+          "target": "google-gemini4-neon-2026-11-18"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "GitHub",
+          "title": "Gemini 4 Neon in GitHub Copilot",
+          "url": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-18",
+          "source_type": "changelog",
+          "archived_url": "https://web.archive.org/web/20261201061327/https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot/",
+          "quote": "Gemini 4 Neon is now generally available in GitHub Copilot.",
+          "supports": [
+            "date",
+            "model",
+            "lifecycle"
+          ],
+          "note": "The entry's date line reads 'November 18, 2026' and it is typed 'Release'; its article:published_time is 2026-11-18T21:49:21.000Z. The Wayback capture of 1 December 2026 (06:13 UTC) carries the same text."
+        },
+        {
+          "publisher": "GitHub",
+          "title": "Gemini 4 Neon in GitHub Copilot",
+          "url": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-18",
+          "source_type": "changelog",
+          "archived_url": "https://web.archive.org/web/20261201061327/https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot/",
+          "quote": "Gemini 4 Neon is available to Copilot Pro+, Max, Business, and Enterprise users.",
+          "supports": [
+            "exposure"
+          ]
+        },
+        {
+          "publisher": "GitHub",
+          "title": "Gemini 4 Neon in GitHub Copilot",
+          "url": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-18",
+          "source_type": "changelog",
+          "archived_url": "https://web.archive.org/web/20261201061327/https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot/",
+          "quote": "Rollout will be gradual.",
+          "supports": [
+            "date"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "google-gemini4-neon-2026-11-18",
+      "kind": "availability",
+      "date": {
+        "start": "2026-11-18",
+        "precision": "day"
+      },
+      "surface_id": "google-gemini",
+      "model_ids": [
+        "gemini-4-neon"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "ga",
+      "exposure": "not_applicable",
+      "confidence": "confirmed",
+      "evidence_note": "Google released Gemini 4 Neon on 18 November 2026, generally available in the Gemini API on the paid tier, in Gemini for business, in the Gemini app for Pro and Ultra subscribers and for paid Google AI Pro and Ultra subscribers in Google Antigravity, priced at $3.00 per million input tokens and $15.00 per million output tokens across its 1 million-token context window.",
+      "caveat": "One event on the umbrella surface because the API and the consumer products moved in one post, on the precedent of Gemini 4 Hydrogen (google-gemini4-hydrogen-2026-11-12). The words generally available are the Gemini API changelog's; Google's post says 'rolling out today' and carries no stage word. Access is not uniform: the API model is on the paid tier only (its models page says it is not available on the Free tier), and the Gemini app and Google Antigravity access is for paid plans. The rollout has no end stated, so the day dates the API release and the start of that rollout. The live post reads 'Last updated November 23, 2026'; what changed is not stated, so the quote is taken from the capture of the day of publication.",
+      "sources": [
+        {
+          "publisher": "Google",
+          "title": "Introducing Gemini 4 Neon",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-18",
+          "source_type": "announcement",
+          "archived_url": "https://web.archive.org/web/20261118213752/https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+          "quote": "Gemini 4 Neon is rolling out today in the Gemini API in Google AI Studio, Gemini for business (via API and model dropdown), for paid Google AI Pro and Ultra subscribers in Google Antigravity, and for Pro and Ultra subscribers in the Gemini app.",
+          "supports": [
+            "date",
+            "model"
+          ],
+          "note": "The page's visible date is Nov 18, 2026 and its JSON-LD datePublished is 2026-11-18T21:00:00+00:00. The sentence is present in the Wayback capture of 18 November 2026 (21:37 UTC), whose dateModified is 2026-11-18T21:36:35+00:00, and on the live page read directly on 6 December 2026, where dateModified is 2026-11-24T23:07:23+00:00."
+        },
+        {
+          "publisher": "Google",
+          "title": "Gemini API release notes",
+          "url": "https://ai.google.dev/gemini-api/docs/changelog",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-18",
+          "source_type": "release_notes",
+          "archived_url": "https://web.archive.org/web/20261205115950/https://aistudio.google.com/docs/changelog",
+          "quote": "Gemini 4 Neon (gemini-4-neon) generally available (GA): Released Gemini 4 Neon (gemini-4-neon), bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows.",
+          "supports": [
+            "date",
+            "model",
+            "lifecycle"
+          ],
+          "note": "Entry headed November 18, 2026. The URL redirects to aistudio.google.com/docs/changelog, which was read through r.jina.ai on 6 December 2026. The archived_url is the 5 December 2026 capture of the aistudio.google.com address, which carries the entry; the latest capture of the ai.google.dev address, 1 November 2026, predates it."
         }
       ]
     },
@@ -30232,6 +31019,806 @@
           "note": "Fine-tuning table, columns model, version, training retirement date, deployment retirement date; footnote 1 on the training date reads 'For existing customers only. Otherwise, training retirement occurs at base model retirement.' Read on 20 November 2026."
         }
       ]
+    },
+    {
+      "id": "openai-gpt-live-1-1-api-2026-11-19",
+      "kind": "availability",
+      "date": {
+        "start": "2026-11-19",
+        "precision": "day"
+      },
+      "surface_id": "openai-api",
+      "model_ids": [
+        "gpt-live-1-1"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "ga",
+      "exposure": "not_applicable",
+      "confidence": "supported",
+      "confidence_detail": {
+        "date": "confirmed",
+        "model": "confirmed",
+        "lifecycle": "supported"
+      },
+      "evidence_note": "OpenAI released GPT-Live-1.1, its full-duplex voice model, in the API's Live endpoint on 19 November 2026, improving pronunciation, accent consistency and transcription in multilingual voice conversations; it is used by naming gpt-live-1.1 in an existing Live session configuration.",
+      "caveat": "The changelog entry has no stage word and no preview label. The model page lists the model as Active with no preview badge, which is the basis for recording ga, so the lifecycle is supported rather than confirmed. The entry is dated by its 'Nov 19' header, which carries no year on the page; it sits between the Nov 24 and Nov 17 entries. No Microsoft surface carries the model in the dataset.",
+      "sources": [
+        {
+          "publisher": "OpenAI",
+          "title": "Changelog | OpenAI API",
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-19",
+          "source_type": "release_notes",
+          "archived_url": "https://web.archive.org/web/20261205001530/https://developers.openai.com/api/docs/changelog",
+          "quote": "GPT-Live-1.1 improves pronunciation, accent consistency, and transcription in multilingual voice conversations. Use gpt-live-1.1 in an existing Live session configuration and describe in plain language when to delegate to your backend.",
+          "supports": [
+            "date",
+            "model"
+          ],
+          "note": "Entry headed Nov 19, typed Feature, endpoint v1/live/sessions. Read through r.jina.ai on 6 December 2026; the capture of 5 December 2026 (00:15 UTC) carries the same entry."
+        },
+        {
+          "publisher": "OpenAI",
+          "title": "GPT-Live-1.1",
+          "url": "https://developers.openai.com/api/docs/models/gpt-live-1.1",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "source_type": "documentation",
+          "archived_url": "https://web.archive.org/web/20261203122034/https://developers.openai.com/api/docs/models/gpt-live-1.1",
+          "quote": "Full-duplex voice model for multilingual conversations.",
+          "supports": [
+            "model",
+            "lifecycle"
+          ],
+          "note": "Model page read through r.jina.ai on 6 December 2026: the status badge reads 'Active' and there is no preview badge. The model page states no stage word and no date. Capture of 3 December 2026 (12:20 UTC) shows the same badge."
+        }
+      ]
+    },
+    {
+      "id": "m365-gpt6-2-astra-2026-11-20",
+      "kind": "availability",
+      "date": {
+        "start": "2026-11-20",
+        "precision": "day",
+        "rollout_start": true
+      },
+      "surface_id": "m365-copilot",
+      "experience_ids": [
+        "word",
+        "excel",
+        "powerpoint",
+        "m365-copilot-chat"
+      ],
+      "model_ids": [
+        "gpt-6-2-astra"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "ga",
+      "exposure": "selectable",
+      "confidence": "supported",
+      "confidence_detail": {
+        "date": "confirmed",
+        "model": "confirmed",
+        "exposure": "confirmed",
+        "lifecycle": "supported"
+      },
+      "evidence_note": "Microsoft announced GPT-6.2 Astra for Frontier users in Microsoft 365 Copilot on 20 November 2026, three days after OpenAI's release, across Copilot Chat and Copilot in Excel, PowerPoint and Word, in the announcement that also covers Copilot Cowork and Copilot Studio.",
+      "caveat": "Recorded separately from cowork-gpt6-2-2026-11-17, studio-gpt6-2-2026-11-20, m365-gpt6-2-sol-2026-11-20 because each is a distinct surface or model; all four cite the same announcement. Delivered through the Microsoft 365 Copilot Frontier programme ('Frontier users can also access GPT-6.2 Astra in Copilot Chat and Copilot in Excel, PowerPoint, and Word'), so it is not evidence of availability to all licensed users. The announcement carries no stage word and no preview label ('rolling out'), so ga is recorded with lifecycle supported rather than confirmed. Microsoft says 'Availability may vary by region and organization.' The stage is tracked as copilot-gpt6-2-fable5-2-stage-2026-11. The Microsoft 365 Copilot release notes (updated_at 2026-12-02), read on 6 December 2026, do not name the model.",
+      "relations": [
+        {
+          "type": "announced_by",
+          "target": "openai-gpt6-2-astra-sol-2026-11-17"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "Available today: OpenAI's GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-20",
+          "source_type": "announcement",
+          "quote": "GPT-6.2 Astra is rolling out worldwide to eligible users in Copilot Cowork and Copilot Studio. Frontier users can also access GPT-6.2 Astra in Copilot Chat and Copilot in Excel, PowerPoint, and Word.",
+          "supports": [
+            "date",
+            "model",
+            "exposure"
+          ],
+          "note": "Read directly with a browser user agent on 6 December 2026. The byline reads Nov 20, 2026; the date is the post's embedded postTime, 2026-11-20T10:40:04.049-08:00 (Pacific time). No archived_url: the read-only CDX lookup of 6 December 2026 returned no capture of this page."
+        },
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "Available today: OpenAI's GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-20",
+          "source_type": "announcement",
+          "quote": "OpenAI's GPT-6.2 Sol and GPT-6.2 Astra are now joining the frontier models available in Microsoft Copilot",
+          "supports": [
+            "model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m365-gpt6-2-sol-2026-11-20",
+      "kind": "availability",
+      "date": {
+        "start": "2026-11-20",
+        "precision": "day",
+        "rollout_start": true
+      },
+      "surface_id": "m365-copilot",
+      "experience_ids": [
+        "word",
+        "excel",
+        "powerpoint",
+        "m365-copilot-chat"
+      ],
+      "model_ids": [
+        "gpt-6-2-sol"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "ga",
+      "exposure": "selectable",
+      "confidence": "supported",
+      "confidence_detail": {
+        "date": "confirmed",
+        "model": "confirmed",
+        "exposure": "confirmed",
+        "lifecycle": "supported"
+      },
+      "evidence_note": "Microsoft announced GPT-6.2 Sol rolling out worldwide to eligible users in Microsoft 365 Copilot on 20 November 2026, three days after OpenAI's release, across Copilot Chat and Copilot in Excel, PowerPoint and Word, in the announcement that also covers Copilot Cowork and Copilot Studio.",
+      "caveat": "Recorded separately from cowork-gpt6-2-2026-11-17, studio-gpt6-2-2026-11-20, m365-gpt6-2-astra-2026-11-20 because each is a distinct surface or model; all four cite the same announcement. The announcement carries no stage word and no preview label ('rolling out'), so ga is recorded with lifecycle supported rather than confirmed. Microsoft says 'Availability may vary by region and organization.' The stage is tracked as copilot-gpt6-2-fable5-2-stage-2026-11. The Microsoft 365 Copilot release notes (updated_at 2026-12-02), read on 6 December 2026, do not name the model. Rollout began that day with no published end. GPT-6.2 Astra reaches these experiences for Frontier users only, which is recorded separately.",
+      "relations": [
+        {
+          "type": "announced_by",
+          "target": "openai-gpt6-2-astra-sol-2026-11-17"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "Available today: OpenAI's GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-20",
+          "source_type": "announcement",
+          "quote": "GPT-6.2 Sol is rolling out worldwide to eligible users in Copilot Chat, Copilot Cowork, Copilot Studio, and Copilot in Excel, PowerPoint, and Word.",
+          "supports": [
+            "date",
+            "model",
+            "exposure"
+          ],
+          "note": "Read directly with a browser user agent on 6 December 2026. The byline reads Nov 20, 2026; the date is the post's embedded postTime, 2026-11-20T10:40:04.049-08:00 (Pacific time). No archived_url: the read-only CDX lookup of 6 December 2026 returned no capture of this page."
+        },
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "Available today: OpenAI's GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-20",
+          "source_type": "announcement",
+          "quote": "OpenAI's GPT-6.2 Sol and GPT-6.2 Astra are now joining the frontier models available in Microsoft Copilot",
+          "supports": [
+            "model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "studio-gpt6-2-2026-11-20",
+      "kind": "availability",
+      "date": {
+        "start": "2026-11-20",
+        "precision": "day",
+        "rollout_start": true
+      },
+      "surface_id": "copilot-studio",
+      "model_ids": [
+        "gpt-6-2-sol",
+        "gpt-6-2-astra"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "ga",
+      "exposure": "selectable",
+      "confidence": "supported",
+      "confidence_detail": {
+        "date": "confirmed",
+        "model": "confirmed",
+        "exposure": "confirmed",
+        "lifecycle": "supported"
+      },
+      "evidence_note": "Microsoft announced GPT-6.2 Sol and GPT-6.2 Astra rolling out worldwide to eligible users in Copilot Studio on 20 November 2026, three days after OpenAI's release, in the announcement that also covers Copilot Chat, Copilot Cowork and the Microsoft 365 apps.",
+      "caveat": "Recorded separately from cowork-gpt6-2-2026-11-17, m365-gpt6-2-sol-2026-11-20, m365-gpt6-2-astra-2026-11-20 because Copilot Studio is a distinct surface; all four cite the same announcement. The announcement carries no stage word and no preview label ('rolling out'), so ga is recorded with lifecycle supported rather than confirmed. Microsoft says 'Availability may vary by region and organization.' The stage is tracked as copilot-gpt6-2-fable5-2-stage-2026-11. The Copilot Studio what's-new page (updated_at 2026-12-04), read on 6 December 2026, names neither model, so no documentation corroborates the stage or the picker. Rollout began that day with no published end.",
+      "relations": [
+        {
+          "type": "announced_by",
+          "target": "openai-gpt6-2-astra-sol-2026-11-17"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "Available today: OpenAI's GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-20",
+          "source_type": "announcement",
+          "quote": "GPT-6.2 Astra is rolling out worldwide to eligible users in Copilot Cowork and Copilot Studio.",
+          "supports": [
+            "date",
+            "model",
+            "exposure"
+          ],
+          "note": "Read directly with a browser user agent on 6 December 2026. The byline reads Nov 20, 2026; the date is the post's embedded postTime, 2026-11-20T10:40:04.049-08:00 (Pacific time). No archived_url: the read-only CDX lookup of 6 December 2026 returned no capture of this page."
+        },
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "Available today: OpenAI's GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-20",
+          "source_type": "announcement",
+          "quote": "GPT-6.2 Sol is rolling out worldwide to eligible users in Copilot Chat, Copilot Cowork, Copilot Studio, and Copilot in Excel, PowerPoint, and Word.",
+          "supports": [
+            "model",
+            "exposure"
+          ]
+        },
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "Available today: OpenAI's GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-20",
+          "source_type": "announcement",
+          "quote": "OpenAI's GPT-6.2 Sol and GPT-6.2 Astra are now joining the frontier models available in Microsoft Copilot",
+          "supports": [
+            "model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "microsoft-mai-image-2-5-retired-2026-11-24",
+      "kind": "availability",
+      "date": {
+        "start": "2026-11-24",
+        "precision": "day"
+      },
+      "surface_id": "microsoft-ai",
+      "model_ids": [
+        "mai-image-2-5",
+        "mai-image-2-5-flash",
+        "mai-image-2-5-pro"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "retired",
+      "exposure": "catalogue",
+      "confidence": "supported",
+      "confidence_detail": {
+        "date": "supported",
+        "model": "confirmed",
+        "lifecycle": "supported"
+      },
+      "evidence_note": "MAI-Image-2.5, MAI-Image-2.5-Flash and MAI-Image-2.5-Pro reached their scheduled retirement in Microsoft Foundry on 24 November 2026, the date Microsoft's retirement schedule gives for all three. The catalogue watcher saw the Foundry Models API portal stage change from Preview to Retired for all three between its runs of 19:30 UTC on 23 November and 01:30 UTC on 24 November, in 7 regions.",
+      "caveat": "The date is the scheduled one. The stage words disagree and both are shown: Learn's schedule still words all three Preview, on 6 December as at its capture of 3 December, while the portal word moved to Retired because the retirement date, 2026-11-24T00:00:00Z, had passed; the API's own lifecycle_status stayed Preview until 1 December, when it changed to Deprecated while the portal word stayed Retired. The schedule's retirement date read 2026-10-01 up to the capture of 15 November and 2026-11-24 from the capture of 19 November, and a moved retirement date is not an event, so the date recorded is the one the schedule now gives. The observations are one subscription's view and date when the watcher looked. No replacement is named on the three rows. The version strings are build identifiers and date nothing.",
+      "sources": [
+        {
+          "publisher": "Microsoft Learn",
+          "title": "Model retirement schedule - Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "source_type": "documentation",
+          "archived_url": "https://web.archive.org/web/20261203060848/https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "quote": "MAI-Image-2.5 | 2026-06-02 | Preview | 2026-11-24 | —",
+          "supports": [
+            "date",
+            "model",
+            "lifecycle"
+          ],
+          "note": "Table row under the Microsoft models heading, columns model, version, lifecycle, retirement date, replacement; cell separators are rendered as ' | '. Read live on 6 December 2026 (updated_at 2026-11-24T15:07:00Z), where it is byte-identical in its table text to the Wayback capture of 3 December 2026 that is cited."
+        },
+        {
+          "publisher": "Microsoft Learn",
+          "title": "Model retirement schedule - Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "source_type": "documentation",
+          "archived_url": "https://web.archive.org/web/20261203060848/https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "quote": "MAI-Image-2.5-Flash | 2026-06-02 | Preview | 2026-11-24 | —",
+          "supports": [
+            "date",
+            "model",
+            "lifecycle"
+          ],
+          "note": "Table row under the Microsoft models heading, columns model, version, lifecycle, retirement date, replacement; cell separators are rendered as ' | '. Read live on 6 December 2026 (updated_at 2026-11-24T15:07:00Z), where it is byte-identical in its table text to the Wayback capture of 3 December 2026 that is cited."
+        },
+        {
+          "publisher": "Microsoft Learn",
+          "title": "Model retirement schedule - Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "source_type": "documentation",
+          "archived_url": "https://web.archive.org/web/20261203060848/https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "quote": "MAI-Image-2.5-Pro | 2026-06-19 | Preview | 2026-11-24 | —",
+          "supports": [
+            "date",
+            "model",
+            "lifecycle"
+          ],
+          "note": "Table row under the Microsoft models heading, columns model, version, lifecycle, retirement date, replacement; cell separators are rendered as ' | '. Read live on 6 December 2026 (updated_at 2026-11-24T15:07:00Z), where it is byte-identical in its table text to the Wayback capture of 3 December 2026 that is cited."
+        },
+        {
+          "publisher": "Microsoft Learn",
+          "title": "Model retirement schedule - Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "source_type": "documentation",
+          "archived_url": "https://web.archive.org/web/20261115070217/https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "quote": "MAI-Image-2.5 | 2026-06-02 | Preview | 2026-10-01 | —",
+          "supports": [
+            "date"
+          ],
+          "note": "Capture of 15 November 2026 (07:02 UTC): the retirement date still reads 2026-10-01 for MAI-Image-2.5 and for the -Flash and -Pro rows. The capture of 19 November 2026 (08:23 UTC) reads 2026-11-24, so the move happened between the two and no capture lies between them."
+        },
+        {
+          "publisher": "CtrlAltBen Frontier Model Tracker",
+          "title": "Catalogue observation, Foundry Models API, eastus, 2026-11-24T01:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/aa00c1e0da55a4f6b525ce0adefac3b2950a1dd3/observations/arm/eastus/2026/11/2026-11-24T01-30-00Z.json",
+          "primary": false,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-24",
+          "source_type": "other",
+          "quote": "\"lifecycle_portal\": \"Retired\",",
+          "supports": [
+            "lifecycle"
+          ],
+          "note": "Three lifecycle_changed observations, for MAI-Image-2.5@2026-06-02, MAI-Image-2.5-Flash@2026-06-02 and MAI-Image-2.5-Pro@2026-06-19, each with window_start 2026-11-23T19:30:00Z and window_end 2026-11-24T01:30:00Z; the one changed field is lifecycle_portal, Preview before and Retired after, with lifecycle_status Preview in both and deprecation_inference 2026-11-24T00:00:00Z. The same change appears in 6 other regions' files. Cited at its commit-pinned URL."
+        },
+        {
+          "publisher": "CtrlAltBen Frontier Model Tracker",
+          "title": "Catalogue observation, Foundry Models API, eastus, 2026-12-01T19:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/de34fad807af5f79d245d2aa5a75f576b0f94aed/observations/arm/eastus/2026/12/2026-12-01T19-30-00Z.json",
+          "primary": false,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-01",
+          "source_type": "other",
+          "quote": "\"lifecycle_status\": \"Deprecated\",",
+          "supports": [
+            "lifecycle"
+          ],
+          "note": "Lifecycle_changed observations for the three models with window_start 2026-12-01T13:30:00Z and window_end 2026-12-01T19:30:00Z: lifecycle_status Preview before and Deprecated after, with lifecycle_portal Retired in both. The same change appears in 6 regions for MAI-Image-2.5 and 7 for the -Flash and -Pro rows; MAI-Image-2.5 read Deprecated one run earlier in swedencentral (window 07:30 to 13:30 UTC, commit 6d9769a278db0db37f5ad0fe62b9600d5e6313ea). Cited at its commit-pinned URL."
+        }
+      ]
+    },
+    {
+      "id": "foundry-sonnet4-5-retired-2026-11-30",
+      "kind": "availability",
+      "date": {
+        "start": "2026-11-30",
+        "precision": "day"
+      },
+      "surface_id": "microsoft-foundry",
+      "model_ids": [
+        "claude-sonnet-4-5"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "retired",
+      "exposure": "catalogue",
+      "confidence": "supported",
+      "confidence_detail": {
+        "date": "supported",
+        "model": "confirmed",
+        "lifecycle": "supported"
+      },
+      "evidence_note": "Claude Sonnet 4.5 (version 20250929) reached its scheduled retirement in Microsoft Foundry on 30 November 2026, as announced on 30 September (foundry-sonnet4-5-retirement-announced-2026-09-30), with claude-sonnet-5-5 as the listed replacement. The catalogue watcher saw the Foundry Models API portal stage change from Deprecated to Retired between its runs of 19:30 UTC on 30 November and 01:30 UTC on 1 December, in 9 regions.",
+      "caveat": "The date is the scheduled one. The stage words disagree and both are shown: Learn's schedule row still reads GA on 6 December, as at its capture of 3 December, while the API lifecycleStatus read Deprecating (portal word Deprecated) in both runs and lifecycle_portal moved to Retired because deprecation_inference, 2026-12-01T00:00:00Z, had passed. That API date is midnight UTC on 1 December, the end of 30 November. Anthropic's deprecations page, whose dates it says apply to Microsoft Foundry, now lists the model as Retired on the same date. The observation dates when the watcher looked and is one subscription's view. The stage conflict is held in foundry-claude-sonnet-4-5-stage. The version string 20250929 is a build identifier and dates nothing.",
+      "sources": [
+        {
+          "publisher": "Microsoft Learn",
+          "title": "Model retirement schedule - Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "source_type": "documentation",
+          "archived_url": "https://web.archive.org/web/20261203060848/https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "quote": "claude-sonnet-4-5 | 1 | GA | 2026-11-30 | claude-sonnet-5-5",
+          "supports": [
+            "date",
+            "model",
+            "lifecycle"
+          ],
+          "note": "Table row under the Anthropic heading, columns model, version, lifecycle, retirement date, replacement; cell separators are rendered as ' | '. Read live on 6 December 2026 (updated_at 2026-11-24T15:07:00Z), where it is byte-identical in its table text to the Wayback capture of 3 December 2026 that is cited. The row reads the same in the captures of 13 November and 19 November."
+        },
+        {
+          "publisher": "Anthropic",
+          "title": "Model deprecations",
+          "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "source_type": "documentation",
+          "archived_url": "https://web.archive.org/web/20261203212836/https://platform.claude.com/docs/en/about-claude/model-deprecations",
+          "quote": "claude-sonnet-4-5-20250929 | Retired | September 30, 2026 | November 30, 2026",
+          "supports": [
+            "date",
+            "model",
+            "lifecycle"
+          ],
+          "note": "Row of the page's model status table, columns model, current state, deprecated, retirement date, with cell separators rendered as ' | '. The section dated 2026-09-30 gives the retirement date as November 30, 2026 with claude-sonnet-5-5 as the replacement. Read through r.jina.ai on 6 December 2026; the capture of 3 December 2026 (21:28 UTC) carries the same row."
+        },
+        {
+          "publisher": "Anthropic",
+          "title": "Model deprecations",
+          "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "source_type": "documentation",
+          "archived_url": "https://web.archive.org/web/20261203212836/https://platform.claude.com/docs/en/about-claude/model-deprecations",
+          "quote": "The dates on this page apply to Anthropic-operated platforms: the Claude API, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), and Microsoft Foundry.",
+          "supports": [
+            "exposure"
+          ]
+        },
+        {
+          "publisher": "CtrlAltBen Frontier Model Tracker",
+          "title": "Catalogue observation, Foundry Models API, centralus, 2026-12-01T01:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/eed139f6d84901ca004ca6b77fa5426e1f631582/observations/arm/centralus/2026/12/2026-12-01T01-30-00Z.json",
+          "primary": false,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-01",
+          "source_type": "other",
+          "quote": "\"lifecycle_portal\": \"Retired\",",
+          "supports": [
+            "lifecycle"
+          ],
+          "note": "A lifecycle_changed observation for claude-sonnet-4-5@20250929 with window_start 2026-11-30T19:30:00Z and window_end 2026-12-01T01:30:00Z; the one changed field is lifecycle_portal, Deprecated before and Retired after, with lifecycle_status Deprecating in both and deprecation_inference 2026-12-01T00:00:00Z. The same change appears in 8 other regions' files, 9 in all. Cited at its commit-pinned URL."
+        }
+      ]
+    },
+    {
+      "id": "foundry-cohere-embed-v5-ga-2026-12-02",
+      "kind": "availability",
+      "date": {
+        "start": "2026-12-02",
+        "end": "2026-12-03",
+        "precision": "day",
+        "basis": "observed"
+      },
+      "surface_id": "microsoft-foundry",
+      "model_ids": [
+        "cohere-embed-v5"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "ga",
+      "exposure": "catalogue",
+      "confidence": "supported",
+      "confidence_detail": {
+        "date": "supported",
+        "lifecycle": "supported"
+      },
+      "evidence_note": "The Foundry Models API showed the Cohere Embed V5 variants as API lifecycleStatus Preview / portal Preview, then GenerallyAvailable / Generally Available: first in westcentralus between 2026-12-02T13:30:00Z and 19:30:00Z, then in 21 more regions between 2026-12-02T19:30:00Z and 2026-12-03T01:30:00Z; the retirement dates moved in the same change from 2027-01-23 to 2027-08-10. The lifecycle mapping pairs GenerallyAvailable with Generally Available and dataset ga.",
+      "caveat": "Bounded by catalogue observation: the run times delimit when the API stage changed, not a Microsoft-published GA date. The observation is one subscription's listing and does not establish access in every region or tenant. No Microsoft or Cohere post announces the move, and Learn's retirement schedule, read on 6 December, still words the variants Preview with the earlier retirement dates, so it had not caught up. The variants moved together and are recorded on the family id cohere-embed-v5, as the arrival event is. Cohere's own post of 30 September said Embed 5 was generally available on Microsoft Foundry; the arrival event foundry-cohere-embed-v5-2026-09-30 records Microsoft's catalogue word, public preview, and this event records the move to general availability.",
+      "sources": [
+        {
+          "publisher": "CtrlAltBen Frontier Model Tracker",
+          "title": "Catalogue observation, Foundry Models API, westcentralus, 2026-12-02T19:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/2312518b17200ad904df5a4be00f1e63199c6c1f/observations/arm/westcentralus/2026/12/2026-12-02T19-30-00Z.json",
+          "primary": false,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-02",
+          "source_type": "other",
+          "quote": "\"model_key\": \"Cohere-Embed-V5-Pro@1\",",
+          "supports": [
+            "date",
+            "model"
+          ],
+          "note": "The first region to change: lifecycle_changed observations for the Cohere Embed V5 variants with window_start 2026-12-02T13:30:00Z and window_end 2026-12-02T19:30:00Z, lifecycle_status Preview before and GenerallyAvailable after. Westcentralus is one subscription's view and does not establish access for every region or tenant. Cited at its commit-pinned URL."
+        },
+        {
+          "publisher": "CtrlAltBen Frontier Model Tracker",
+          "title": "Catalogue observation, Foundry Models API, australiaeast, 2026-12-03T01:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/6821cee1981d67dfaecf22e935cb6ee665769331/observations/arm/australiaeast/2026/12/2026-12-03T01-30-00Z.json",
+          "primary": false,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-03",
+          "source_type": "other",
+          "quote": "\"model_key\": \"Cohere-Embed-V5-Pro@1\",",
+          "supports": [
+            "date",
+            "model",
+            "exposure"
+          ],
+          "note": "One of 21 further regions to change between 2026-12-02T19:30:00Z and 2026-12-03T01:30:00Z (window_start and window_end of the record); australiaeast is one subscription's view and does not establish access for every region or tenant. Cited at its commit-pinned URL."
+        },
+        {
+          "publisher": "CtrlAltBen Frontier Model Tracker",
+          "title": "Catalogue observation, Foundry Models API, australiaeast, 2026-12-03T01:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/6821cee1981d67dfaecf22e935cb6ee665769331/observations/arm/australiaeast/2026/12/2026-12-03T01-30-00Z.json",
+          "primary": false,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-03",
+          "source_type": "other",
+          "quote": "\"lifecycle_status\": \"GenerallyAvailable\",",
+          "supports": [
+            "lifecycle"
+          ],
+          "note": "The after block of the lifecycle_changed record, which also reads lifecycle_portal Generally Available. The project's lifecycle mapping maps GenerallyAvailable to dataset ga. The same change's record for the retirement date reads 2027-01-23 before and 2027-08-10 after. Source type other because the URL is commit-pinned and immutable."
+        },
+        {
+          "publisher": "CtrlAltBen Frontier Model Tracker",
+          "title": "Catalogue observation, Foundry Models API, australiaeast, 2026-12-03T01:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/6821cee1981d67dfaecf22e935cb6ee665769331/observations/arm/australiaeast/2026/12/2026-12-03T01-30-00Z.json",
+          "primary": false,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-03",
+          "source_type": "other",
+          "quote": "\"lifecycle_status\": \"Preview\",",
+          "supports": [
+            "lifecycle"
+          ],
+          "note": "The before block of the lifecycle_changed record, which also reads lifecycle_portal Preview. Source type other because the URL is commit-pinned and immutable."
+        },
+        {
+          "publisher": "Microsoft Learn",
+          "title": "Model retirement schedule - Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "source_type": "documentation",
+          "archived_url": "https://web.archive.org/web/20261203060848/https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "quote": "Cohere-Embed-V5-Fast | 1 | Preview | 2027-01-23 | —",
+          "supports": [
+            "lifecycle"
+          ],
+          "note": "Table row, columns model, version, lifecycle, retirement date, replacement; cell separators are rendered as ' | '. The contrary reading: Learn's schedule still words the model Preview with the earlier retirement date on the live page of 6 December 2026 and in the Wayback capture of 3 December 2026 (06:08 UTC), where the table text is identical, so it had not caught up with the catalogue."
+        }
+      ]
+    },
+    {
+      "id": "foundry-cohere-rerank-v5-ga-2026-12-02",
+      "kind": "availability",
+      "date": {
+        "start": "2026-12-02",
+        "end": "2026-12-03",
+        "precision": "day",
+        "basis": "observed"
+      },
+      "surface_id": "microsoft-foundry",
+      "model_ids": [
+        "cohere-rerank-v5"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "ga",
+      "exposure": "catalogue",
+      "confidence": "supported",
+      "confidence_detail": {
+        "date": "supported",
+        "lifecycle": "supported"
+      },
+      "evidence_note": "The Foundry Models API showed the Cohere Rerank v5 variants as API lifecycleStatus Preview / portal Preview, then GenerallyAvailable / Generally Available: first in westcentralus between 2026-12-02T13:30:00Z and 19:30:00Z, then in 21 more regions between 2026-12-02T19:30:00Z and 2026-12-03T01:30:00Z; the retirement dates moved in the same change from 2027-02-12 to 2027-08-10. The lifecycle mapping pairs GenerallyAvailable with Generally Available and dataset ga.",
+      "caveat": "Bounded by catalogue observation: the run times delimit when the API stage changed, not a Microsoft-published GA date. The observation is one subscription's listing and does not establish access in every region or tenant. No Microsoft or Cohere post announces the move, and Learn's retirement schedule, read on 6 December, still words the variants Preview with the earlier retirement dates, so it had not caught up. The variants moved together and are recorded on the family id cohere-rerank-v5, as the arrival event is. Cohere's own post of 21 October said Rerank 5 was generally available on Microsoft Foundry; the arrival event foundry-cohere-rerank-v5-2026-10-21 records Microsoft's catalogue word, public preview, and this event records the move to general availability.",
+      "sources": [
+        {
+          "publisher": "CtrlAltBen Frontier Model Tracker",
+          "title": "Catalogue observation, Foundry Models API, westcentralus, 2026-12-02T19:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/2312518b17200ad904df5a4be00f1e63199c6c1f/observations/arm/westcentralus/2026/12/2026-12-02T19-30-00Z.json",
+          "primary": false,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-02",
+          "source_type": "other",
+          "quote": "\"model_key\": \"Cohere-rerank-v5-pro@1\",",
+          "supports": [
+            "date",
+            "model"
+          ],
+          "note": "The first region to change: lifecycle_changed observations for the Cohere Rerank v5 variants with window_start 2026-12-02T13:30:00Z and window_end 2026-12-02T19:30:00Z, lifecycle_status Preview before and GenerallyAvailable after. Westcentralus is one subscription's view and does not establish access for every region or tenant. Cited at its commit-pinned URL."
+        },
+        {
+          "publisher": "CtrlAltBen Frontier Model Tracker",
+          "title": "Catalogue observation, Foundry Models API, australiaeast, 2026-12-03T01:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/6821cee1981d67dfaecf22e935cb6ee665769331/observations/arm/australiaeast/2026/12/2026-12-03T01-30-00Z.json",
+          "primary": false,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-03",
+          "source_type": "other",
+          "quote": "\"model_key\": \"Cohere-rerank-v5-pro@1\",",
+          "supports": [
+            "date",
+            "model",
+            "exposure"
+          ],
+          "note": "One of 21 further regions to change between 2026-12-02T19:30:00Z and 2026-12-03T01:30:00Z (window_start and window_end of the record); australiaeast is one subscription's view and does not establish access for every region or tenant. Cited at its commit-pinned URL."
+        },
+        {
+          "publisher": "CtrlAltBen Frontier Model Tracker",
+          "title": "Catalogue observation, Foundry Models API, australiaeast, 2026-12-03T01:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/6821cee1981d67dfaecf22e935cb6ee665769331/observations/arm/australiaeast/2026/12/2026-12-03T01-30-00Z.json",
+          "primary": false,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-03",
+          "source_type": "other",
+          "quote": "\"lifecycle_status\": \"GenerallyAvailable\",",
+          "supports": [
+            "lifecycle"
+          ],
+          "note": "The after block of the lifecycle_changed record, which also reads lifecycle_portal Generally Available. The project's lifecycle mapping maps GenerallyAvailable to dataset ga. The same change's record for the retirement date reads 2027-02-12 before and 2027-08-10 after. Source type other because the URL is commit-pinned and immutable."
+        },
+        {
+          "publisher": "CtrlAltBen Frontier Model Tracker",
+          "title": "Catalogue observation, Foundry Models API, australiaeast, 2026-12-03T01:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/6821cee1981d67dfaecf22e935cb6ee665769331/observations/arm/australiaeast/2026/12/2026-12-03T01-30-00Z.json",
+          "primary": false,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-03",
+          "source_type": "other",
+          "quote": "\"lifecycle_status\": \"Preview\",",
+          "supports": [
+            "lifecycle"
+          ],
+          "note": "The before block of the lifecycle_changed record, which also reads lifecycle_portal Preview. Source type other because the URL is commit-pinned and immutable."
+        },
+        {
+          "publisher": "Microsoft Learn",
+          "title": "Model retirement schedule - Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "source_type": "documentation",
+          "archived_url": "https://web.archive.org/web/20261203060848/https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "quote": "Cohere-rerank-v5-fast | 1 | Preview | 2027-02-12 | —",
+          "supports": [
+            "lifecycle"
+          ],
+          "note": "Table row, columns model, version, lifecycle, retirement date, replacement; cell separators are rendered as ' | '. The contrary reading: Learn's schedule still words the model Preview with the earlier retirement date on the live page of 6 December 2026 and in the Wayback capture of 3 December 2026 (06:08 UTC), where the table text is identical, so it had not caught up with the catalogue."
+        }
+      ]
+    },
+    {
+      "id": "google-gemini4-live-2026-12-02",
+      "kind": "availability",
+      "date": {
+        "start": "2026-12-02",
+        "precision": "day"
+      },
+      "surface_id": "google-gemini-api",
+      "model_ids": [
+        "gemini-4-live"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "public_preview",
+      "exposure": "not_applicable",
+      "confidence": "confirmed",
+      "evidence_note": "Google released Gemini 4 Live, its real-time voice model, on 2 December 2026, in preview for developers in Google Antigravity, Google AI Studio and the Gemini Live API, cutting time to first audio by over 3x against Gemini 3.8 Live.",
+      "caveat": "The stage is the developer one: Google's blog says developers have it 'in preview', while the Gemini API changelog entry has no stage word. The consumer rollout (Gemini Live in the Gemini app, Search Live and intelligent eyewear) began the same day and is not recorded; Gemini for business via API is 'coming soon'. Gemini 4 Live Translate was released the same day with no stage word and is not registered. No Microsoft surface carries the model in the dataset.",
+      "sources": [
+        {
+          "publisher": "Google",
+          "title": "Gemini 4 Live and Gemini 4 Live Translate",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-02",
+          "source_type": "announcement",
+          "archived_url": "https://web.archive.org/web/20261202171528/https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "quote": "Today we're announcing Gemini 4 Live and Gemini 4 Live Translate.",
+          "supports": [
+            "date",
+            "model"
+          ],
+          "note": "The page's dateline is Dec 02, 2026 and its JSON-LD datePublished is 2026-12-02T17:00:00+00:00. The capture of 2 December 2026 (17:15 UTC) carries the quoted text."
+        },
+        {
+          "publisher": "Google",
+          "title": "Gemini 4 Live and Gemini 4 Live Translate",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-02",
+          "source_type": "announcement",
+          "archived_url": "https://web.archive.org/web/20261202171528/https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "quote": "For developers: In preview in Antigravity, Google AI Studio, and the Gemini Live API.",
+          "supports": [
+            "lifecycle"
+          ],
+          "note": "Appears under 'Gemini 4 Live is rolling out starting today:', beside 'For everyone: In Gemini Live in the Gemini app, Search Live, and intelligent eyewear' and 'For enterprises: Coming soon in Gemini for business via API.'"
+        },
+        {
+          "publisher": "Google",
+          "title": "Gemini API release notes",
+          "url": "https://ai.google.dev/gemini-api/docs/changelog",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-02",
+          "source_type": "release_notes",
+          "archived_url": "https://web.archive.org/web/20261205115950/https://aistudio.google.com/docs/changelog",
+          "quote": "Gemini 4 Live (gemini-4-live): Released Gemini 4 Live (gemini-4-live) on the Gemini Live API.",
+          "supports": [
+            "date",
+            "model"
+          ],
+          "note": "Entry headed December 2, 2026, with no stage word. The URL redirects to aistudio.google.com/docs/changelog, read through r.jina.ai on 6 December 2026; the archived_url is the 5 December 2026 capture of that address."
+        }
+      ]
+    },
+    {
+      "id": "microsoft-mai-transcribe-2-5-2026-12-03",
+      "kind": "availability",
+      "date": {
+        "start": "2026-12-03",
+        "precision": "day"
+      },
+      "surface_id": "microsoft-ai",
+      "model_ids": [
+        "mai-transcribe-2-5"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "public_preview",
+      "exposure": "not_applicable",
+      "confidence": "confirmed",
+      "evidence_note": "Microsoft released MAI-Transcribe-2.5, its speech-to-text model from Microsoft AI, in public preview on 3 December 2026 through Azure Speech in Microsoft Foundry, OpenRouter and Vercel, covering 65 languages at $0.10 per hour of audio.",
+      "caveat": "Recorded on the microsoft-ai vendor surface because the Foundry catalogue is the vendor channel for Microsoft's own MAI models, so no adoption lag exists by construction. The stage is the Foundry blog's: microsoft.ai's own post says 'Today we’re releasing' and 'available now' and carries no stage word. MAI-Transcribe-2 stays registered as a separate model; Microsoft says the new model outperforms it, and no replacement or retirement is stated.",
+      "sources": [
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "MAI-Transcribe-2.5: #1 on multilingual accuracy and speed, at $0.10 per hour of audio",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-03",
+          "source_type": "announcement",
+          "quote": "Today, we're announcing MAI-Transcribe-2.5 is now in public preview.",
+          "supports": [
+            "date",
+            "model",
+            "lifecycle"
+          ],
+          "note": "Read directly with a browser user agent on 6 December 2026. The date is the post's embedded postTime, 2026-12-03T09:00:00.106-08:00 (Pacific time). No archived_url: the read-only CDX lookup of 6 December 2026 returned no capture of this page."
+        },
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "MAI-Transcribe-2.5: #1 on multilingual accuracy and speed, at $0.10 per hour of audio",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-03",
+          "source_type": "announcement",
+          "quote": "MAI-Transcribe-2.5 costs $0.10 per hour of audio and is available in public preview through Azure Speech in Microsoft Foundry, OpenRouter and Vercel.",
+          "supports": [
+            "exposure",
+            "lifecycle"
+          ]
+        },
+        {
+          "publisher": "Microsoft AI",
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-03",
+          "source_type": "announcement",
+          "quote": "Today we’re releasing MAI Transcribe 2.5.",
+          "supports": [
+            "date",
+            "model"
+          ],
+          "note": "The page's visible date is Dec 3, 2026 and its JSON-LD datePublished is 2026-12-03T17:02:08+00:00. It also reads 'MAI Transcribe 2.5 is available now through Microsoft Foundry, OpenRouter, Microsoft Labs, and Vercel.' and has no stage word. No archived_url: the read-only CDX lookup of 6 December 2026 returned no capture of this page."
+        }
+      ]
     }
   ],
   "validation_backlog": [
@@ -30388,10 +31975,13 @@
     },
     {
       "id": "mai-realtime-voice-unreleased",
-      "state": "open",
+      "state": "promoted",
       "working_claim": "Microsoft is preparing a first-party real-time voice model, MAI Realtime, seen as a hidden early-access entry in the MAI Playground.",
       "reason": "Deliberately not a canonical event. The only evidence is a TestingCatalog scoop of 2 August 2026 built on playground screenshots and a debug panel, with no Microsoft statement, no release stage and no timeline. It fails both confidence thresholds: nothing primary supports it, and it is not merely undated availability but availability that has not happened. It is not an announcement either, since Microsoft has announced nothing — a third party found an unreleased listing. Recording it on the timeline would turn a leak into a rollout.",
       "target": "Watch for a Microsoft artefact: a Foundry retrospective entry, an Azure Speech or MAI Playground release note, a microsoft.ai listing, or a Foundry retirement-schedule row. Register mai-realtime in the model registry and record a vendor-surface arrival only when one of those dates it. If it ships under a different name, close this item and link to whatever replaces it.",
+      "resolution": "Microsoft announced MAI Realtime 1 at Ignite on 17 November 2026 as a limited-access preview in Microsoft Foundry and a trial in MAI Labs, so the model is registered as mai-realtime-1 under a new mai-realtime model line and recorded as a vendor-surface arrival.",
+      "resolved_on": "2026-12-06",
+      "promoted_to": "microsoft-mai-realtime-1-2026-11-17",
       "model_ids": [],
       "surface_ids": [
         "microsoft-ai"
@@ -32720,10 +34310,13 @@
     },
     {
       "id": "foundry-cohere-embed-v5-stage",
-      "state": "open",
+      "state": "promoted",
       "working_claim": "Cohere Embed v5 Pro and Fast's stage in Microsoft Foundry is unresolved: Cohere says generally available, Microsoft's catalogue says Preview.",
-      "reason": "foundry-cohere-embed-v5-2026-09-30 records ga at supported confidence from Cohere's own stage word. Cohere's blog says 'Embed 5 is generally available today on the Cohere API and Model Vault, Microsoft Foundry, and Amazon SageMaker'. Microsoft's post of 30 September has no stage word. The Foundry catalogue pages for Cohere-Embed-V5-Pro and -Fast read 'Lifecycle: Preview' on 28 October 2026, the Foundry Models API lists Preview at the 27 October checkpoint, and Learn has no row for either. The catalogue names now belong to the two variants Cohere-Embed-V5-Pro and Cohere-Embed-V5-Fast. Both sides are recorded and neither is picked; the existing event is not changed.",
+      "reason": "Until 6 December 2026, foundry-cohere-embed-v5-2026-09-30 recorded ga at supported confidence from Cohere's own stage word. Cohere's blog says 'Embed 5 is generally available today on the Cohere API and Model Vault, Microsoft Foundry, and Amazon SageMaker'. Microsoft's post of 30 September has no stage word. The Foundry catalogue pages for Cohere-Embed-V5-Pro and -Fast read 'Lifecycle: Preview' on 28 October 2026, the Foundry Models API lists Preview at the 27 October checkpoint, and Learn has no row for either. The catalogue names now belong to the two variants Cohere-Embed-V5-Pro and Cohere-Embed-V5-Fast. The Foundry Models API has since moved all four variants from Preview to GenerallyAvailable (portal word Generally Available), first in westcentralus between 2026-12-02T13:30Z and 19:30Z and in 21 more regions between 19:30Z and 2026-12-03T01:30Z, with retirement dates moving to 2027-08-10 (from 2027-01-23 for Embed and 2027-02-12 for Rerank). Learn's schedule still read Preview at its capture of 3 December 2026, and no Microsoft or Cohere post announces the move.",
       "target": "A Microsoft statement of the stage, or a catalogue move to GA. Already read: Cohere's blog and changelog, Microsoft's post, the catalogue pages and the API checkpoint. Decide whether the vendor's stage word may stand when Microsoft's own catalogue says otherwise.",
+      "resolution": "Decided on 6 December 2026: on a Microsoft surface the Microsoft catalogue's stage stands over the vendor's wording. The arrival event now records public preview, and the move to general availability observed on 2 to 3 December 2026 is recorded as foundry-cohere-embed-v5-ga-2026-12-02.",
+      "resolved_on": "2026-12-06",
+      "promoted_to": "foundry-cohere-embed-v5-ga-2026-12-02",
       "model_ids": [
         "cohere-embed-v5"
       ],
@@ -32763,26 +34356,29 @@
         },
         {
           "publisher": "CtrlAltBen Frontier Model Tracker",
-          "title": "Seed checkpoint, Foundry Models API, eastus2, 2026-10-27T19:30:00Z",
-          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/9e97f6274e6c6d6ada5f71530865c85a46b634cf/checkpoints/arm/eastus2/2026-10-27T19-30-00Z.json",
+          "title": "Catalogue observation, Foundry Models API, australiaeast, 2026-12-03T01:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/6821cee1981d67dfaecf22e935cb6ee665769331/observations/arm/australiaeast/2026/12/2026-12-03T01-30-00Z.json",
           "primary": false,
-          "retrieved_at": "2026-10-28",
-          "published_at": "2026-10-27",
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-03",
           "source_type": "other",
-          "quote": "\"watched\":{\"name\":\"Cohere-Embed-V5-Pro\",\"version\":\"1\",\"format\":\"Cohere\",\"lifecycle_status\":\"Preview\",\"lifecycle_portal\":\"Preview\"",
+          "quote": "\"model_key\": \"Cohere-Embed-V5-Pro@1\",",
           "supports": [
             "lifecycle"
           ],
-          "note": "The seed of the catalogue watcher, cited at its commit-pinned URL; the same entry appears in other regions' checkpoints. Its first_seen is the watcher's first run, not an arrival date. API lifecycle_status is the Foundry Models API word; lifecycle_portal is the portal word."
+          "note": "Lifecycle_changed observations for the Cohere Embed V5 variants with window_start 2026-12-02T19:30:00Z and window_end 2026-12-03T01:30:00Z: lifecycle_status Preview before and GenerallyAvailable after, the portal word Generally Available, and the retirement date moving from 2027-01-23 to 2027-08-10. The same change appears in 21 other regions' files, 22 in all, with westcentralus the first, in the window before. Cited at its commit-pinned URL."
         }
       ]
     },
     {
       "id": "foundry-cohere-rerank-v5-stage",
-      "state": "open",
+      "state": "promoted",
       "working_claim": "Cohere Rerank v5 Pro and Fast's stage in Microsoft Foundry is unresolved: Cohere says generally available, Microsoft's catalogue says Preview.",
-      "reason": "foundry-cohere-rerank-v5-2026-10-21 records ga at supported confidence from Cohere's own stage word. Cohere's blog says 'Rerank 5 Pro and Rerank 5 Fast are generally available through the Cohere API, Model Vault, Microsoft Foundry (Fast, Pro), and Amazon SageMaker'. Microsoft's post of 21 October, 'Cohere Rerank V5 is now available in Microsoft Foundry', has no stage word. The catalogue page for Cohere-rerank-v5-pro reads 'Lifecycle: Preview' on 28 October 2026 and the Foundry Models API lists Preview at the 27 October checkpoint. Both sides are recorded and neither is picked; the existing event is not changed.",
+      "reason": "Until 6 December 2026, foundry-cohere-rerank-v5-2026-10-21 recorded ga at supported confidence from Cohere's own stage word. Cohere's blog says 'Rerank 5 Pro and Rerank 5 Fast are generally available through the Cohere API, Model Vault, Microsoft Foundry (Fast, Pro), and Amazon SageMaker'. Microsoft's post of 21 October, 'Cohere Rerank V5 is now available in Microsoft Foundry', has no stage word. The catalogue page for Cohere-rerank-v5-pro reads 'Lifecycle: Preview' on 28 October 2026 and the Foundry Models API lists Preview at the 27 October checkpoint. The Foundry Models API has since moved all four variants from Preview to GenerallyAvailable (portal word Generally Available), first in westcentralus between 2026-12-02T13:30Z and 19:30Z and in 21 more regions between 19:30Z and 2026-12-03T01:30Z, with retirement dates moving to 2027-08-10 (from 2027-01-23 for Embed and 2027-02-12 for Rerank). Learn's schedule still read Preview at its capture of 3 December 2026, and no Microsoft or Cohere post announces the move.",
       "target": "A Microsoft statement of the stage, or a catalogue move to GA. Already read: Cohere's blog and changelog, Microsoft's post, the catalogue page and the API checkpoint.",
+      "resolution": "Decided on 6 December 2026: on a Microsoft surface the Microsoft catalogue's stage stands over the vendor's wording. The arrival event now records public preview, and the move to general availability observed on 2 to 3 December 2026 is recorded as foundry-cohere-rerank-v5-ga-2026-12-02.",
+      "resolved_on": "2026-12-06",
+      "promoted_to": "foundry-cohere-rerank-v5-ga-2026-12-02",
       "model_ids": [
         "cohere-rerank-v5"
       ],
@@ -32822,17 +34418,17 @@
         },
         {
           "publisher": "CtrlAltBen Frontier Model Tracker",
-          "title": "Seed checkpoint, Foundry Models API, eastus2, 2026-10-27T19:30:00Z",
-          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/9e97f6274e6c6d6ada5f71530865c85a46b634cf/checkpoints/arm/eastus2/2026-10-27T19-30-00Z.json",
+          "title": "Catalogue observation, Foundry Models API, australiaeast, 2026-12-03T01:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/6821cee1981d67dfaecf22e935cb6ee665769331/observations/arm/australiaeast/2026/12/2026-12-03T01-30-00Z.json",
           "primary": false,
-          "retrieved_at": "2026-10-28",
-          "published_at": "2026-10-27",
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-03",
           "source_type": "other",
-          "quote": "\"watched\":{\"name\":\"Cohere-rerank-v5-pro\",\"version\":\"1\",\"format\":\"Cohere\",\"lifecycle_status\":\"Preview\",\"lifecycle_portal\":\"Preview\"",
+          "quote": "\"model_key\": \"Cohere-rerank-v5-pro@1\",",
           "supports": [
             "lifecycle"
           ],
-          "note": "The seed of the catalogue watcher, cited at its commit-pinned URL; the same entry appears in other regions' checkpoints. Its first_seen is the watcher's first run, not an arrival date. API lifecycle_status is the Foundry Models API word; lifecycle_portal is the portal word."
+          "note": "Lifecycle_changed observations for the Cohere rerank v5 variants with window_start 2026-12-02T19:30:00Z and window_end 2026-12-03T01:30:00Z: lifecycle_status Preview before and GenerallyAvailable after, the portal word Generally Available, and the retirement date moving from 2027-02-12 to 2027-08-10. The same change appears in 21 other regions' files, 22 in all, with westcentralus the first, in the window before. Cited at its commit-pinned URL."
         }
       ]
     },
@@ -33030,7 +34626,7 @@
       "id": "foundry-claude-sonnet-4-5-stage",
       "state": "open",
       "working_claim": "Claude Sonnet 4.5's Foundry stage is unresolved: Learn says generally available, the Foundry Models API says Deprecating, and retirement is set for 30 November 2026.",
-      "reason": "Anthropic's notice of 30 September 2026 sets the retirement of Claude Sonnet 4.5 on 30 November 2026 and says its dates apply to Microsoft Foundry (recorded as the announcement foundry-sonnet4-5-retirement-announced-2026-09-30). The retirement schedule rows read 'claude-sonnet-4-5 | 1 | GA | 2026-11-30 | claude-sonnet-5-5' at the capture of 12 October 2026 and still GA on the live page, while the Foundry Models API lists lifecycle_status Deprecating (portal word Deprecated) at the 27 October checkpoint. Learn's retirement date was 2026-10-19 through the 20 September capture and 2026-11-30 from 12 October. Both stage words are recorded and neither is picked, and no deprecated event is recorded.",
+      "reason": "Anthropic's notice of 30 September 2026 sets the retirement of Claude Sonnet 4.5 on 30 November 2026 and says its dates apply to Microsoft Foundry (recorded as the announcement foundry-sonnet4-5-retirement-announced-2026-09-30). The retirement schedule rows read 'claude-sonnet-4-5 | 1 | GA | 2026-11-30 | claude-sonnet-5-5' at the capture of 12 October 2026 and still GA on the live page, while the Foundry Models API lists lifecycle_status Deprecating (portal word Deprecated) at the 27 October checkpoint. Learn's retirement date was 2026-10-19 through the 20 September capture and 2026-11-30 from 12 October. Both stage words are recorded and neither is picked, and no deprecated event is recorded. Claude Sonnet 4.5's retirement on 30 November 2026 is now recorded as foundry-sonnet4-5-retired-2026-11-30; the stage words still disagree, with Learn's row reading GA on 6 December and the Foundry Models API's portal word moving to Retired on its own date.",
       "target": "A Microsoft statement of the Foundry stage, or a Learn revision that changes GA to Deprecated. Already read: the schedule captures from 25 April to 12 October, the Anthropic deprecations page and the API checkpoint. Record a retired event only after 30 November 2026 and only from a Retired row.",
       "model_ids": [
         "claude-sonnet-4-5"
@@ -33493,7 +35089,7 @@
       "id": "foundry-muse-spark-1-3-listing-2026-10",
       "state": "open",
       "working_claim": "Meta's Muse Spark 1.3 was listed in the Microsoft Foundry Models API in preview for about a week from 30-31 October 2026 and then withdrawn.",
-      "reason": "The catalogue watcher saw muse-spark-1.3 (format Meta, API lifecycleStatus Preview, portal word Preview, GlobalStandard, no retirement date set) appear in 32 regions between 2026-10-30T19:30Z and 2026-10-31T01:30Z, and disappear from 30 of them between 2026-11-06T19:30Z and 2026-11-07T01:30Z, from centralus by 07:30Z and from westcentralus between 2026-11-07T19:30Z and 2026-11-08T01:30Z, each confirmed over four absent runs. Absence is weak: the listing is two subscriptions' view. No Microsoft post, Learn page or schedule row mentions the model, and Meta's posts name no Microsoft surface. Neither an arrival nor a retirement is recorded. On 17 November 2026 Microsoft's Ignite post named the model for the first time, saying Muse Wonder, Muse Spark 1.3 and Muse Ember are 'coming soon to Microsoft Foundry' (foundry-muse-announced-2026-11-17). That is a statement of future availability, which fits a listing that appeared early and was pulled but does not say so; the item stays open for the arrival.",
+      "reason": "The catalogue watcher saw muse-spark-1.3 (format Meta, API lifecycleStatus Preview, portal word Preview, GlobalStandard, no retirement date set) appear in 32 regions between 2026-10-30T19:30Z and 2026-10-31T01:30Z, and disappear from 30 of them between 2026-11-06T19:30Z and 2026-11-07T01:30Z, from centralus by 07:30Z and from westcentralus between 2026-11-07T19:30Z and 2026-11-08T01:30Z, each confirmed over four absent runs. Absence is weak: the listing is two subscriptions' view. No Microsoft post, Learn page or schedule row mentions the model, and Meta's posts name no Microsoft surface. Neither an arrival nor a retirement is recorded. On 17 November 2026 Microsoft's Ignite post named the model for the first time, saying Muse Wonder, Muse Spark 1.3 and Muse Ember are 'coming soon to Microsoft Foundry' (foundry-muse-announced-2026-11-17). That is a statement of future availability, which fits a listing that appeared early and was pulled but does not say so; the item stays open for the arrival. The catalogue watcher saw muse-spark-1.3 return in one region, malaysiawest, between 2026-11-29T19:30Z and 2026-11-30T01:30Z (Preview, GlobalStandard); in the per-region files up to its run of 07:30 UTC on 5 December it is still listed in that one region only and absent from the others. Microsoft still says only 'coming soon'.",
       "target": "A Microsoft page dating Muse Spark 1.3's arrival in Foundry or explaining the October listing; if it returns to the listing, the next observation.",
       "model_ids": [
         "muse-spark-1-3"
@@ -33546,6 +35142,21 @@
             "model"
           ],
           "note": "A last_seen_absent observation with window_start 2026-11-07T19:30:00Z and window_end 2026-11-08T01:30:00Z. Cited at its commit-pinned URL."
+        },
+        {
+          "publisher": "CtrlAltBen Frontier Model Tracker",
+          "title": "Catalogue observation, Foundry Models API, malaysiawest, 2026-11-30T01:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/3e819fd48f409da26dce0831017dad7294fc77ba/observations/arm/malaysiawest/2026/11/2026-11-30T01-30-00Z.json",
+          "primary": false,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-30",
+          "source_type": "other",
+          "quote": "\"model_key\": \"muse-spark-1.3@1\",",
+          "supports": [
+            "date",
+            "model"
+          ],
+          "note": "A first_seen_present observation with window_start 2026-11-29T19:30:00Z and window_end 2026-11-30T01:30:00Z; the entry reads lifecycle_status Preview, lifecycle_portal Preview, GlobalStandard and a 2099-06-03 deprecation date. Cited at its commit-pinned URL."
         }
       ]
     },
@@ -33664,7 +35275,7 @@
       "id": "foundry-claude-4-5-retirement-dates-2026-11",
       "state": "open",
       "working_claim": "The Foundry retirement dates of Claude Haiku 4.5, Claude Opus 4.5 and Claude Sonnet 4.5 moved in early November 2026, and Microsoft's two sources now disagree.",
-      "reason": "Learn's retirement schedule, in its capture of 5 November 2026 and live on 11 November, reads 'claude-haiku-4-5 | 1 | GA | 2026-11-15' (and version 2 the same), 'claude-opus-4-5 | 1 | GA | 2026-11-24' and 'claude-sonnet-4-5 | 1 | GA | 2026-11-30 | claude-sonnet-5-5'. The Foundry Models API moved its dates between the watcher's runs of 2026-11-05T19:30Z and 2026-11-06T07:30Z: Haiku 4.5 from 2026-11-15 to 2027-03-16, Opus 4.5 from 2026-11-24 to 2027-03-16, and Sonnet 4.5 from 2026-11-30 to 2026-12-01. Anthropic's deprecations page has no entry after 30 September 2026. A retirement recorded from the Learn date on 15 or 24 November would contradict the API. Sonnet 4.5's announced retirement stays foundry-sonnet4-5-retirement-announced-2026-09-30; its stage conflict stays foundry-claude-sonnet-4-5-stage.",
+      "reason": "Learn's retirement schedule, in its capture of 5 November 2026 and live on 11 November, reads 'claude-haiku-4-5 | 1 | GA | 2026-11-15' (and version 2 the same), 'claude-opus-4-5 | 1 | GA | 2026-11-24' and 'claude-sonnet-4-5 | 1 | GA | 2026-11-30 | claude-sonnet-5-5'. The Foundry Models API moved its dates between the watcher's runs of 2026-11-05T19:30Z and 2026-11-06T07:30Z: Haiku 4.5 from 2026-11-15 to 2027-03-16, Opus 4.5 from 2026-11-24 to 2027-03-16, and Sonnet 4.5 from 2026-11-30 to 2026-12-01. Anthropic's deprecations page has no entry after 30 September 2026. A retirement recorded from the Learn date on 15 or 24 November would contradict the API. Sonnet 4.5's announced retirement stays foundry-sonnet4-5-retirement-announced-2026-09-30; its stage conflict stays foundry-claude-sonnet-4-5-stage. Learn's schedule rows for Claude Haiku 4.5 (versions 1 and 2) and Claude Opus 4.5 now read 2027-02-22, with claude-haiku-5-5 and claude-opus-5-5 as the replacements, in its capture of 15 November 2026 (07:02 UTC) and on the live page and the capture of 3 December; the capture of 13 November read 2026-11-15 for Haiku 4.5 and 2026-11-24 for Opus 4.5. The API dates were not re-read for this item.",
       "target": "After each Learn date passes, check whether the model is still deployable and still listed by the API; record a retirement only when a source shows it gone.",
       "model_ids": [
         "claude-haiku-4-5",
@@ -34019,10 +35630,13 @@
     },
     {
       "id": "foundry-gpt6-2-arrival-2026-11",
-      "state": "open",
+      "state": "promoted",
       "working_claim": "GPT-6.2 Astra and GPT-6.2 Sol reached Microsoft Foundry on 17 November 2026, OpenAI's release day, with GPT-6.2 Sol generally available and GPT-6.2 Astra listed as Preview for some hours before it became generally available.",
       "reason": "The only dated evidence is the catalogue watcher, and a listing is not documentation of a first date. In australiaeast the watcher first saw gpt-6.2-astra@2026-11-17 (API lifecycleStatus Preview, portal Preview) and gpt-6.2-sol@2026-11-17 (API GenerallyAvailable, portal Generally Available) between its runs of 13:30 and 19:30 UTC on 17 November; in 27 regions gpt-6.2-astra then changed from Preview to GenerallyAvailable between 19:30 UTC on 17 November and 01:30 UTC on 18 November, its retirement date moving from 2027-02-17 to 2027-11-17 in the same window. Microsoft's Learn page for models sold by Azure lists both as new, with the version string 2026-11-17, which is a build identifier and dates nothing. No Microsoft launch post was found. Whether the Preview reading of GPT-6.2 Astra was a real stage or a listing still being populated is unknown; both readings are kept.",
       "target": "A dated Microsoft post, Learn revision or Foundry what's-new entry for GPT-6.2 in Foundry, which would promote this to an event with the observation as corroboration. Searched on 19 November 2026 and found nothing: the Microsoft Foundry blog on Community Hub (front page and a search for GPT-6.2, newest first), the Azure blog search for GPT-6.2, and the Foundry docs what's-new page, which still covers August. The retirement schedule read the same day has no gpt-6.2 row. OpenAI's release (openai-gpt6-2-astra-sol-2026-11-17) and the GitHub Copilot arrival (github-gpt6-2-astra-sol-2026-11-17) are recorded.",
+      "resolution": "Microsoft's announcement of 17 November 2026 was found and read on 6 December (post 4574122, 'GPT-6.2 Astra and GPT-6.2 Sol now generally available in Microsoft Foundry'), and is recorded with the catalogue watcher's Preview reading of GPT-6.2 Astra kept in its caveat and sources.",
+      "resolved_on": "2026-12-06",
+      "promoted_to": "foundry-gpt6-2-astra-sol-2026-11-17",
       "model_ids": [
         "gpt-6-2-astra",
         "gpt-6-2-sol"
@@ -34058,7 +35672,7 @@
       "id": "sweep-2026-11-11-to-11-17",
       "state": "open",
       "working_claim": "The window from 11 to 17 November 2026 was read only as far as the open candidate and observation issues of 19 November required; research_cutoff moved to 17 November for that batch.",
-      "reason": "Events and backlog items were added from Microsoft's Ignite post of 17 November, candidate issues #197, #199 and #201 and the catalogue observation issues #195 to #210, with the sibling entries those led to in the GitHub Copilot changelog's November archive, the OpenAI news index and API changelog, the Gemini API release notes and Microsoft's retirement schedule. research_cutoff moved from 2026-11-10 to 2026-11-17. This was triage of what had been filed, not a sweep: absence of other events in the window is not evidence.",
+      "reason": "Events and backlog items were added from Microsoft's Ignite post of 17 November, candidate issues #197, #199 and #201 and the catalogue observation issues #195 to #210, with the sibling entries those led to in the GitHub Copilot changelog's November archive, the OpenAI news index and API changelog, the Gemini API release notes and Microsoft's retirement schedule. research_cutoff moved from 2026-11-10 to 2026-11-17. This was triage of what had been filed, not a sweep: absence of other events in the window is not evidence. The batch of 6 December 2026 read this window again (see sweep-2026-11-20-to-12-04) and recorded Gemini 4 Neon, the GitHub Copilot retirements of 16 November, Claude Fable 5.2 in Copilot Cowork and Copilot Studio, GPT-6.2 in Microsoft Foundry and Microsoft Copilot, and MAI Realtime 1; GPT-image-2.6 in Microsoft Foundry became foundry-gpt-image-2-6-arrival-2026-11.",
       "target": "A full pass over 11 to 17 November. Seen and deliberately not recorded: Google's Gemini Decision 1 (11 November, the Gemini Decisions API, no Microsoft surface; candidate #200); GitHub's 'models deprecated on November 16, 2026' changelog entry, which was not read, so the retirements announced in October are unconfirmed here; GitHub Copilot Fusion's 17 November update (a router, not a model); Azure Content Understanding's support for GPT-5.6, GPT-6 and GPT-6.1 and its agentic mode (features of a Foundry tool, not a tracked surface; candidates #203 and #205); retirement dates moving by a day or two in the Foundry Models API for DeepSeek-V4-Flash, DeepSeek-V4-Pro, Cohere Embed v3 and Cohere Command A; and the retirement of gpt-chat-latest versions 2026-05-05 and 2026-06-24, noted on foundry-gpt-chat-latest-gpt5-6-sol-2026-08. Dated after the cutoff and left for the next batch: Gemini 4 Neon in GitHub Copilot (18 November) and GPT-image-2.6 Flare and Sunburst in Microsoft Foundry (18 November). Not looked for at all: Fable 5.2, Mythos 5.2, Gemini 4 Hydrogen, Gemini 4 Carbon or GPT-6.2 in Microsoft 365 Copilot, Copilot Cowork or Copilot Studio; Anthropic, Mistral, DeepSeek, xAI, Cohere and Moonshot release pages; and the rest of the Ignite announcements. No Wayback lookups were run for any source added in this batch.",
       "model_ids": [],
       "surface_ids": []
@@ -34067,8 +35681,198 @@
       "id": "sweep-2026-11-18-to-11-19",
       "state": "open",
       "working_claim": "The window from 18 to 19 November 2026 was read only as far as catalogue observation issue #214 and the o-series retirements it led to required; research_cutoff moved to 19 November for that batch.",
-      "reason": "Events were added from issue #214 and from the catalogue observations of 19 November, which recorded the Microsoft Foundry retirements of o1, o3, o3-mini, o3-deep-research and o4-mini; Microsoft's retirement schedule was read on 20 November. research_cutoff moved from 2026-11-17 to 2026-11-19. This was triage of one issue, not a sweep: absence of other events in the window is not evidence.",
+      "reason": "Events were added from issue #214 and from the catalogue observations of 19 November, which recorded the Microsoft Foundry retirements of o1, o3, o3-mini, o3-deep-research and o4-mini; Microsoft's retirement schedule was read on 20 November. research_cutoff moved from 2026-11-17 to 2026-11-19. This was triage of one issue, not a sweep: absence of other events in the window is not evidence. The batch of 6 December 2026 read this window again (see sweep-2026-11-20-to-12-04) and recorded Gemini 4 Neon, the GitHub Copilot retirements of 16 November, Claude Fable 5.2 in Copilot Cowork and Copilot Studio, GPT-6.2 in Microsoft Foundry and Microsoft Copilot, and MAI Realtime 1; GPT-image-2.6 in Microsoft Foundry became foundry-gpt-image-2-6-arrival-2026-11.",
       "target": "A full pass over 18 and 19 November. Seen and left for their own candidates: Gemini 4 Neon in GitHub Copilot (18 November) and GPT-image-2.6 Flare and Sunburst in Microsoft Foundry (18 November). Not looked for: the same models' retirements on other surfaces, the OpenAI API shutdowns themselves (the 22 April shutdown announcements are recorded), and anything else announced in the window. o3-pro carries the same 19 November row on the schedule but is not in the registry and is not listed by the watcher, so it is not recorded. No Wayback lookups were run for sources added in this batch.",
+      "model_ids": [],
+      "surface_ids": []
+    },
+    {
+      "id": "foundry-gpt-image-2-6-arrival-2026-11",
+      "state": "open",
+      "working_claim": "GPT-image-2.6 Flare and GPT-image-2.6 Sunburst reached Microsoft Foundry in mid-November 2026.",
+      "reason": "The candidate is a Microsoft Foundry blog post on Community Hub (post id 4573002) that could not be read: every route to it redirects to sign-in, the Foundry blog feed does not list it, and there is no Wayback capture, so there is no page text, no date and no quote. Learn's Foundry Models page and its retirement schedule, read on 5 and 6 December 2026, list GPT-image-2.5 Flare and Sunburst and no row for GPT-image-2.6. The catalogue watcher does not list a gpt-image-2.6 model in any observation or checkpoint file up to its run of 07:30 UTC on 5 December, so the Foundry Models API shows no arrival either. The vendor releases are recorded (openai-gpt-image-2-6-flare-2026-11-04 and openai-gpt-image-2-6-sunburst-2026-11-04).",
+      "target": "Read the post signed out or in an archive, or find a Learn row, a Foundry what's-new entry or a catalogue listing for gpt-image-2.6. Until one dates it, no Foundry arrival is recorded.",
+      "model_ids": [
+        "gpt-image-2-6-flare",
+        "gpt-image-2-6-sunburst"
+      ],
+      "surface_ids": [
+        "microsoft-foundry"
+      ],
+      "sources": [
+        {
+          "publisher": "Microsoft Learn",
+          "title": "Model retirement schedule - Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "source_type": "documentation",
+          "archived_url": "https://web.archive.org/web/20261203060848/https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "quote": "gpt-image-2.5-flare | 2026-09-09 | GA | 2027-09-09 | —",
+          "supports": [
+            "model"
+          ],
+          "note": "Table row, cell separators rendered as ' | '. The schedule has the row for gpt-image-2.5-flare and the equivalent for sunburst and none for gpt-image-2.6, on the live page of 6 December 2026 and in the Wayback capture of 3 December 2026 (06:08 UTC). An absence is weak evidence that no row exists."
+        }
+      ]
+    },
+    {
+      "id": "copilot-gpt6-2-fable5-2-stage-2026-11",
+      "state": "open",
+      "working_claim": "Claude Fable 5.2 (11 November 2026) and GPT-6.2 Sol and Astra (17 to 20 November) reached Copilot Cowork, Copilot Studio and Microsoft 365 Copilot at stages Microsoft has not labelled, and the day GPT-6.2 reached Copilot Cowork is stated two ways.",
+      "reason": "The events cowork-fable5-2-2026-11-11, studio-fable5-2-2026-11-11, studio-gpt6-2-2026-11-20, m365-gpt6-2-sol-2026-11-20, m365-gpt6-2-astra-2026-11-20 and cowork-gpt6-2-2026-11-17 record ga at supported confidence because Microsoft's posts say only 'rolling out' and carry no stage word or preview label. For GPT-6.2 in Copilot Cowork, the Cowork Ignite post of 17 November says both models had been added in the past week, while the Copilot-wide post of 20 November says they are rolling out to eligible users, so the event dates it as the window between the two. GPT-6.2 Astra reaches Copilot Chat and the Microsoft 365 apps for Frontier users only. The Microsoft 365 Copilot release notes (updated_at 2026-12-02) and the Copilot Studio what's-new page (updated_at 2026-12-04), read on 6 December 2026, name neither model.",
+      "target": "A Learn model-picker page or release-notes row naming these models with a stage, or a Message Center notice; either would settle the stage and could date the Copilot Cowork arrival. Already read: the two posts below, the Cowork Ignite post, and the two Learn pages named above.",
+      "model_ids": [
+        "claude-fable-5-2",
+        "gpt-6-2-sol",
+        "gpt-6-2-astra"
+      ],
+      "surface_ids": [
+        "m365-cowork",
+        "copilot-studio",
+        "m365-copilot"
+      ],
+      "sources": [
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "Available today: Anthropic Claude Fable 5.2 in Microsoft Copilot",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropic-claude-fable-5-2-in-microsoft-copilot/4571829",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-11",
+          "source_type": "announcement",
+          "quote": "Fable 5.2 is now rolling out to eligible users in Copilot Cowork and Copilot Studio.",
+          "supports": [
+            "exposure",
+            "lifecycle"
+          ],
+          "note": "Read directly with a browser user agent on 6 December 2026. The date is the post's embedded postTime, 2026-11-11T11:03:35.481-08:00 (Pacific time). The post has no stage word. No archived_url: the read-only CDX lookup of 6 December 2026 returned no capture of this page."
+        },
+        {
+          "publisher": "Microsoft Community Hub",
+          "title": "Available today: OpenAI's GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-11-20",
+          "source_type": "announcement",
+          "quote": "GPT-6.2 Sol is rolling out worldwide to eligible users in Copilot Chat, Copilot Cowork, Copilot Studio, and Copilot in Excel, PowerPoint, and Word.",
+          "supports": [
+            "exposure",
+            "lifecycle"
+          ],
+          "note": "Read directly with a browser user agent on 6 December 2026. The date is the post's embedded postTime, 2026-11-20T10:40:04.049-08:00 (Pacific time). The post has no stage word. No archived_url: the read-only CDX lookup of 6 December 2026 returned no capture of this page."
+        }
+      ]
+    },
+    {
+      "id": "foundry-retirement-date-moves-2026-12",
+      "state": "open",
+      "working_claim": "Several Foundry retirement dates moved in the Foundry Models API in early December 2026 while Learn's retirement schedule still showed the earlier dates.",
+      "reason": "DeepSeek-V4-Flash-0731: Learn's schedule gives 2026-12-03 and the Foundry Models API's inference deprecation date was 2026-12-03T00:00:00Z until the catalogue watcher's run between 19:30 UTC on 2 December and 01:30 UTC on 3 December, when it read 2027-03-06 in 21 regions (westcentralus had moved in the window before, 13:30 to 19:30 UTC, so 22 in all); the portal word read Retired for the date that had passed in 11 other regions in that window (canadaeast, francecentral, germanywestcentral, japanwest, southcentralus, southindia, switzerlandwest, uaenorth, westeurope, westus and westus3) with the date unchanged, and no later change was observed. DeepSeek-V4.1-Flash: Learn gives 2026-12-15; the API date moved to 2027-03-06 in the same windows. Cohere-parse-v5: Learn gives 2026-12-15; the API date moved to 2027-01-15 in the same windows. gpt-chat-latest versions 2026-05-05, 2026-05-28 and 2026-06-24 are not in the registry: Learn gives 2026-11-17, 2026-12-08 and 2026-11-17 and all three read Preview; the API date for each is 2027-01-05, and the portal word for 2026-05-05 and 2026-06-24 went back from Retired to Preview between 4 and 5 December (for 2026-05-05 first in uksouth between 07:30 and 13:30 UTC on 4 December, then centralus and australiaeast by 01:30 UTC on 5 December, 27 regions in all; for 2026-06-24 in 5 regions between 19:30 UTC on 4 December and 01:30 UTC on 5 December), while the date for 2026-05-28 moved from 2026-12-08 to 2027-01-05 in 5 regions with the portal word staying Preview. A moved date is not a lifecycle event, and no retirement is recorded for any of them.",
+      "target": "After each date passes, check the listing and the schedule before recording a retirement, and check Learn's schedule for the new dates; a Microsoft statement of why the dates moved would say whether the earlier ones were extended on purpose. Already read: Learn's schedule (live and the capture of 3 December 2026) and the catalogue watcher's observations to 5 December.",
+      "model_ids": [
+        "deepseek-v4-flash-0731",
+        "deepseek-v4-1-flash",
+        "cohere-parse-v5"
+      ],
+      "surface_ids": [
+        "microsoft-foundry"
+      ],
+      "sources": [
+        {
+          "publisher": "Microsoft Learn",
+          "title": "Model retirement schedule - Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "source_type": "documentation",
+          "archived_url": "https://web.archive.org/web/20261203060848/https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "quote": "DeepSeek-V4-Flash-0731 | 2026-07-31 | Preview | 2026-12-03 | —",
+          "supports": [
+            "date"
+          ],
+          "note": "Table row, cell separators rendered as ' | '. Read live on 6 December 2026 and in the Wayback capture of 3 December 2026 (06:08 UTC), where the table text is identical."
+        },
+        {
+          "publisher": "Microsoft Learn",
+          "title": "Model retirement schedule - Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "source_type": "documentation",
+          "archived_url": "https://web.archive.org/web/20261203060848/https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "quote": "DeepSeek-V4.1-Flash | 2026-09-10 | Preview | 2026-12-15 | —",
+          "supports": [
+            "date"
+          ],
+          "note": "Table row, cell separators rendered as ' | '. Read live on 6 December 2026 and in the Wayback capture of 3 December 2026 (06:08 UTC), where the table text is identical."
+        },
+        {
+          "publisher": "Microsoft Learn",
+          "title": "Model retirement schedule - Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "source_type": "documentation",
+          "archived_url": "https://web.archive.org/web/20261203060848/https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "quote": "Cohere-parse-v5 | 1 | Preview | 2026-12-15 | —",
+          "supports": [
+            "date"
+          ],
+          "note": "Table row, cell separators rendered as ' | '. Read live on 6 December 2026 and in the Wayback capture of 3 December 2026 (06:08 UTC), where the table text is identical."
+        },
+        {
+          "publisher": "Microsoft Learn",
+          "title": "Model retirement schedule - Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "primary": true,
+          "retrieved_at": "2026-12-06",
+          "source_type": "documentation",
+          "archived_url": "https://web.archive.org/web/20261203060848/https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+          "quote": "gpt-chat-latest | 2026-05-05 | Preview | 2026-11-17 | —",
+          "supports": [
+            "date"
+          ],
+          "note": "Table row, cell separators rendered as ' | '. Read live on 6 December 2026 and in the Wayback capture of 3 December 2026 (06:08 UTC), where the table text is identical."
+        },
+        {
+          "publisher": "CtrlAltBen Frontier Model Tracker",
+          "title": "Catalogue observation, Foundry Models API, australiaeast, 2026-12-03T01:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/6821cee1981d67dfaecf22e935cb6ee665769331/observations/arm/australiaeast/2026/12/2026-12-03T01-30-00Z.json",
+          "primary": false,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-03",
+          "source_type": "other",
+          "quote": "\"model_key\": \"DeepSeek-V4-Flash-0731@2026-07-31\",",
+          "supports": [
+            "date"
+          ],
+          "note": "Deprecation_moved observations with window_start 2026-12-02T19:30:00Z and window_end 2026-12-03T01:30:00Z for DeepSeek-V4-Flash-0731@2026-07-31 (deprecation_inference 2026-12-03T00:00:00Z before), DeepSeek-V4.1-Flash@2026-09-10 (2026-12-15T00:00:00Z before) and Cohere-parse-v5@1 (2026-12-15T00:00:00Z before). Cited at its commit-pinned URL."
+        },
+        {
+          "publisher": "CtrlAltBen Frontier Model Tracker",
+          "title": "Catalogue observation, Foundry Models API, australiaeast, 2026-12-05T01:30:00Z",
+          "url": "https://raw.githubusercontent.com/Bibbleq/frontier-model-tracker/b489860ae0ef789b58c9ef4354ec92a8a0b5120d/observations/arm/australiaeast/2026/12/2026-12-05T01-30-00Z.json",
+          "primary": false,
+          "retrieved_at": "2026-12-06",
+          "published_at": "2026-12-05",
+          "source_type": "other",
+          "quote": "\"model_key\": \"gpt-chat-latest@2026-05-05\",",
+          "supports": [
+            "date",
+            "lifecycle"
+          ],
+          "note": "A deprecation_moved observation and a lifecycle_changed observation for gpt-chat-latest@2026-05-05 with window_start 2026-12-04T19:30:00Z and window_end 2026-12-05T01:30:00Z: deprecation_inference 2026-11-17T00:00:00Z before, lifecycle_portal Retired before and Preview after. Cited at its commit-pinned URL."
+        }
+      ]
+    },
+    {
+      "id": "sweep-2026-11-20-to-12-04",
+      "state": "open",
+      "working_claim": "The window from 20 November to 4 December 2026 was swept, and 11 November to 4 December was read again; research_cutoff moved to 4 December 2026.",
+      "reason": "Read for the batch of 6 December 2026: vendor blogs, changelogs and deprecation pages (OpenAI, Anthropic, Google, Microsoft AI, Meta, Mistral, Cohere, xAI, DeepSeek, Black Forest Labs, and a third-party model listing); the Microsoft Foundry and Microsoft Copilot blogs on Community Hub; the Foundry developer blog; the GitHub changelog; Learn's lifecycle schedule and its Wayback captures; and the catalogue watcher's observations of 21 November to 5 December. Recorded in this batch: Gemini 4 Neon (Google, and GitHub Copilot), GPT-6.2 Astra and Sol in Microsoft Foundry, MAI Realtime 1, MAI-Transcribe-2.5, GPT-Live-1.1, Gemini 4 Live, the three GitHub Copilot retirements of 16 November, Claude Fable 5.2 in Copilot Cowork and Copilot Studio, GPT-6.2 in Copilot Studio, Microsoft 365 Copilot and Copilot Cowork, the retirement of MAI-Image-2.5, MAI-Image-2.5-Flash and MAI-Image-2.5-Pro on 24 November, the retirement of Claude Sonnet 4.5 in Microsoft Foundry on 30 November, Microsoft Retriever 1 in preview in Foundry IQ (17 November), and the Cohere Embed 5 and Rerank 5 moves to general availability in Microsoft Foundry on 2 to 3 December. research_cutoff moved from 2026-11-19 to 2026-12-04. A sweep reads a fixed list of places, so absence of other events in the window is not evidence.",
+      "target": "The items seen and left for their own candidates: Gemini 4 Live Translate (2 December, no stage word); FLUX 3.1 Image (3 December); Qwen4-Max, whose blog metadata says 3 August while an archive and OpenRouter say 16 November, and Qwen4-35B-A3B, whose weights repository was created on 3 December; GLM-5.4 (blog of 23 November against day-zero signals of 2 December); MiniMax M4 (3 December); Mistral Multimodal Embed (30 November), Voxtral Transcribe 3 (1 December) and Crash Dynamics (3 December); Claude Opus 4.8 (fast) leaving GitHub Copilot (30 November, no registry id); Anthropic's Claude Opus 4.5 notice (23 November) and its Claude Sonnet 4.5 API retirement (30 November); OpenAI's notices of 1 December; Google's deprecations of 1 December; Copilot Fusion tier additions (17 November); Genie 4 (19 November) and grok-build-0.1 reaching end of life (19 November); the gpt-oss-120b versions 2, 3 and 4 first listed by the Foundry Models API on 3 December with no documentation; Muse Spark 1.3's return to the listing (see foundry-muse-spark-1-3-listing-2026-10); and Microsoft-Decision-1's stage in the Foundry Models API moving from Preview to Deprecating (portal word Deprecated) in 32 regions between the watcher's runs of 01:30 and 07:30 UTC on 21 November, four days after Microsoft-Decision-1.1 became generally available, while Learn's schedule row still reads Preview with retirement on 2027-02-04 and no Microsoft notice of deprecation was found. Corroboration of retirements already recorded was not recorded again: the o-series lifecycle_status changes of 23 to 27 November and MAI-Image-2e leaving the listing on 27 and 28 November. Not looked for at all: Foundry Local, and changes to the models behind Researcher and Analyst.",
       "model_ids": [],
       "surface_ids": []
     }
