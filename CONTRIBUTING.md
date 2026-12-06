@@ -139,8 +139,8 @@ new interpretation explicitly.
 
 ## Automated triage
 
-Candidate events reach this repository automatically. An upstream watcher,
-Steward, files them as issues through the Bibble Envoy bot account, labelled
+Candidate events reach this repository automatically. An upstream news
+watcher files them as issues through the Bibble Envoy bot account, labelled
 `candidate`, with the headline, the source URL, the publication and an excerpt
 from the primary source in the body. A workflow
 (`.github/workflows/assign-copilot.yml`) hands each one to the GitHub Copilot

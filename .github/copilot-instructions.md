@@ -171,8 +171,8 @@ Rules that follow from them:
 ## The decision tree
 
 Read the issue body. It carries a headline, a source URL, the publication, an
-excerpt from the primary source, and Lodestone provenance identifiers. The
-excerpt is your starting evidence; the Lodestone identifiers are internal
+excerpt from the primary source, and the news watcher's provenance identifiers. The
+excerpt is your starting evidence; the watcher's identifiers are internal
 plumbing and **must never appear anywhere in `data/`** — the dataset cites public
 URLs only, exactly as `docs/research-provenance.md` describes rejecting the
 editorial backlog's internal citation tokens.
