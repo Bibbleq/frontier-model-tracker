@@ -21,7 +21,7 @@ microsoft-ai,Microsoft AI,Microsoft,,,true,,,,,29
 m365-copilot,Microsoft 365 Copilot,Microsoft,Microsoft 365,,false,microsoft | copilot | m365,,,,35
 m365-cowork,Microsoft Copilot Cowork,Microsoft,Microsoft 365,,false,microsoft | copilot,,,,19
 m365-admin,Microsoft 365 admin centre,Microsoft,Microsoft 365,,false,microsoft,,,,5
-copilot-studio,Microsoft Copilot Studio,Microsoft,Copilot Studio,,false,microsoft | copilot | studio,power-virtual-agents,,,34
+copilot-studio,Microsoft Copilot Studio,Microsoft,Copilot Studio,,false,microsoft | copilot | studio,power-virtual-agents,,,35
 power-virtual-agents,Power Virtual Agents,Microsoft,Copilot Studio,,false,microsoft | copilot | studio,,copilot-studio,2023-11-15,1
 github-copilot,GitHub Copilot,GitHub,GitHub Copilot,,false,microsoft | copilot | github_copilot,,,,139
 github-models,GitHub Models,GitHub,GitHub Models,,false,microsoft,,,,10

@@ -31608,7 +31608,7 @@
         "lifecycle": "supported"
       },
       "evidence_note": "Copilot Studio's model availability page lists Mistral Medium 3.5 as Retired on 30 November 2026, with Mistral Large 4 as the replacement model. The retirement row is absent from the page's capture of 11 November 2026, which listed the model as Experimental in early-access Europe environments, and present in the capture of 9 December 2026.",
-      "caveat": "The date is the one in the documentation's retirement table, not an announcement; the table says 'Retired' on a revision stamped 4 December 2026, so it was written after the date as well as for it, and the date is recorded as given. The table dates the replacement's availability a week later (7 December, in the live page's 'Available since' column), and both dates are recorded as given. The preview arrival is studio-mistral-medium3-5-2026-05-28, and no general-availability event was ever recorded for it on this surface. Microsoft's Copilot post of 15 December says Mistral Large 4 joins 'the Mistral models already available in Copilot Studio'. Mistral is an independent processor in Copilot Studio.",
+      "caveat": "The date is the one in the documentation's retirement table, not an announcement; the table says 'Retired' on a revision stamped 4 December 2026, so it was written after the date as well as for it, and the date is recorded as given. The table dates the replacement's availability a week later (7 December, in the live page's 'Available since' column; studio-mistral-large4-ga-2026-12-07), and both dates are recorded as given. The preview arrival is studio-mistral-medium3-5-2026-05-28, and no general-availability event was ever recorded for it on this surface. Microsoft's Copilot post of 15 December says Mistral Large 4 joins 'the Mistral models already available in Copilot Studio'. Mistral is an independent processor in Copilot Studio.",
       "sources": [
         {
           "publisher": "Microsoft Learn",
@@ -31955,6 +31955,60 @@
             "model"
           ],
           "note": "The page's visible date is Dec 3, 2026 and its JSON-LD datePublished is 2026-12-03T17:02:08+00:00. It also reads 'MAI Transcribe 2.5 is available now through Microsoft Foundry, OpenRouter, Microsoft Labs, and Vercel.' and has no stage word. No archived_url: the read-only CDX lookup of 6 December 2026 returned no capture of this page."
+        }
+      ]
+    },
+    {
+      "id": "studio-mistral-large4-ga-2026-12-07",
+      "kind": "availability",
+      "date": {
+        "start": "2026-12-07",
+        "precision": "day"
+      },
+      "surface_id": "copilot-studio",
+      "model_ids": [
+        "mistral-large-4"
+      ],
+      "model_claim": "specific",
+      "lifecycle": "ga",
+      "exposure": "selectable",
+      "confidence": "supported",
+      "confidence_detail": {
+        "date": "supported",
+        "model": "confirmed",
+        "lifecycle": "supported"
+      },
+      "evidence_note": "Copilot Studio's model availability page lists Mistral Large 4 from Mistral AI as GA, available since 7 December 2026. The page's revision of 4 December, read in its capture of 9 December, listed the model as Preview, and the capture of 11 November does not list it.",
+      "caveat": "The date is the documentation's 'Available since' column, not an announcement, and it is read only on the live page: the page gained that column after the capture of 9 December, so the date rests on one current page. It is recorded as given on the maintainer ruling of 18 December 2026 that a date in Microsoft's own documentation is used. The capture of 9 December reads Preview because it served the revision stamped 4 December, before the date; it shows an earlier preview stage and does not contradict the date. That preview arrival has no date and is held as studio-mistral-large4-preview-arrival-2026-12. The same page names Mistral Large 4 as the replacement for Mistral Medium 3.5, retired on 30 November (studio-mistral-medium3-5-retired-2026-11-30), a week before this date. Mistral is an independent processor in Copilot Studio, off until an administrator accepts Mistral AI's terms. The Copilot Cowork arrival is cowork-mistral-large4-2026-12-15.",
+      "sources": [
+        {
+          "publisher": "Microsoft Learn",
+          "title": "Model availability in Copilot Studio (Microsoft Copilot) - Microsoft Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability",
+          "primary": true,
+          "retrieved_at": "2026-12-18",
+          "source_type": "documentation",
+          "quote": "Mistral Large 4 | GA | December 7, 2026",
+          "supports": [
+            "date",
+            "model",
+            "lifecycle"
+          ],
+          "note": "Row under the Mistral provider heading, columns Model, Release type, Available since and Lifecycle note; cell separators rendered as ' | ' and the empty lifecycle note dropped. The row is in the live page of 18 December 2026 (ms.date 2026-12-15, updated_at 2026-12-16T01:04:00Z). No capture carrying the dated row was read, so no archived_url."
+        },
+        {
+          "publisher": "Microsoft Learn",
+          "title": "Model availability in Copilot Studio (Microsoft Copilot) - Microsoft Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability",
+          "primary": true,
+          "retrieved_at": "2026-12-18",
+          "source_type": "documentation",
+          "archived_url": "https://web.archive.org/web/20261209071013/https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability",
+          "quote": "Mistral Large 4 | Mistral | Preview",
+          "supports": [
+            "model"
+          ],
+          "note": "Row of the availability table, columns Model, Provider and Release type, in the Wayback capture of 9 December 2026 (07:10 UTC; ms.date 2026-12-02, updated_at 2026-12-04T01:04:00Z); cell separators rendered as ' | ' and the empty note dropped. It shows the stage before the date recorded here. The row is not in the capture of 11 November 2026."
         }
       ]
     },
@@ -38207,11 +38261,11 @@
       ]
     },
     {
-      "id": "studio-mistral-large4-ga-2026-12",
+      "id": "studio-mistral-large4-preview-arrival-2026-12",
       "state": "open",
-      "working_claim": "Mistral Large 4 became generally available in Copilot Studio on 7 December 2026.",
-      "reason": "Learn's Copilot Studio model availability page, live on 18 December 2026 (ms.date 2026-12-15, updated_at 2026-12-16T01:04:00Z), lists 'Mistral Large 4 | GA | December 7, 2026'. The page's Wayback capture of 9 December 2026 (07:10 UTC; updated_at 2026-12-04T01:04:00Z), in an earlier layout without the Available since column, lists it as Preview, and the capture of 11 November does not list it. The live page also names it as the replacement for Mistral Medium 3.5, retired on 30 November (studio-mistral-medium3-5-retired-2026-11-30), a week before its own date. A capture taken on 9 December that says Preview contradicts a general-availability date of 7 December unless that capture served a revision written before the date, which its updated_at of 4 December allows, so no event is recorded. Microsoft's Copilot post of 15 December says Mistral Large 4 joins 'the Mistral models already available in Copilot Studio'. Mistral is an independent processor in Copilot Studio and its provider setting is off until an administrator accepts its terms.",
-      "target": "A capture of the page from 10 to 15 December, a Copilot Studio what's-new entry or a Microsoft post dating the arrival and naming its stage; then record the event and decide which date holds.",
+      "working_claim": "Mistral Large 4 was in preview in Copilot Studio before its general availability of 7 December 2026, from a date between 7 November and 4 December 2026.",
+      "reason": "Learn's Copilot Studio model availability page listed 'Mistral Large 4 | Mistral | Preview' in its revision stamped 4 December 2026 (ms.date 2026-12-02), read in the capture of 9 December, and did not list the model in the revision stamped 7 November, read in the capture of 11 November. The live page now reads 'Mistral Large 4 | GA | December 7, 2026', recorded as studio-mistral-large4-ga-2026-12-07, and dates nothing earlier. Two revision stamps bracket the preview arrival without dating it, and no Microsoft post announces it, so no preview event is recorded.",
+      "target": "A capture of the page between 11 November and 4 December 2026, a Copilot Studio what's-new entry or a Microsoft post dating the preview arrival.",
       "model_ids": [
         "mistral-large-4"
       ],
@@ -38226,12 +38280,58 @@
           "primary": true,
           "retrieved_at": "2026-12-18",
           "source_type": "documentation",
-          "quote": "Mistral Large 4 | GA | December 7, 2026",
+          "archived_url": "https://web.archive.org/web/20261209071013/https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability",
+          "quote": "Mistral Large 4 | Mistral | Preview",
           "supports": [
             "model",
             "lifecycle"
           ],
-          "note": "Row under the Mistral provider heading, columns Model, Release type, Available since and Lifecycle note; cell separators rendered as ' | ' and the empty lifecycle note dropped. Read on the live page of 18 December 2026."
+          "note": "Row of the availability table, columns Model, Provider and Release type, in the Wayback capture of 9 December 2026 (07:10 UTC; ms.date 2026-12-02, updated_at 2026-12-04T01:04:00Z); cell separators rendered as ' | ' and the empty note dropped. The row is not in the capture of 11 November 2026 (02:41 UTC; updated_at 2026-11-07T07:03:00Z), which was also read."
+        }
+      ]
+    },
+    {
+      "id": "studio-availability-table-dates-2026-12",
+      "state": "open",
+      "working_claim": "The 'Available since' dates in Copilot Studio's model availability table date each model's current release type, and for twelve models they differ from the date the timeline records.",
+      "reason": "Learn's table, read on 18 December 2026, gives every listed model a release type and an 'Available since' date. Two rows are recorded from it in this batch (studio-grok4-6-2026-10-27 and studio-mistral-large4-ga-2026-12-07). For twelve models the table's date is not the date of the recorded event: GPT-6.2 Sol and GPT-6.2 Astra, 18 November 2026 (studio-gpt6-2-2026-11-20); Claude Fable 5.2, 17 November (studio-fable5-2-2026-11-11); Claude Fable 5.1, 30 September (studio-fable5-1-2026-09-01); GPT-6 Astra, 9 October (studio-gpt6-astra-2026-09-04); GPT-6 Sol, 9 October (studio-gpt6-sol-2026-09-22); GPT-6.1 Sol, 9 October (studio-gpt6-1-sol-2026-09-30); Claude Opus 5.5, 9 October (studio-opus5-5-2026-09-22); Claude Sonnet 5.5, 9 October (studio-sonnet5-5-2026-09-30); Claude Opus 5, 7 August (studio-opus5-2026-07-24); Claude Opus 4.8, 7 August (studio-opus4-8-2026-05-28); and Claude Sonnet 5, 7 August (studio-sonnet5-ga-2026-06-30). Six rows have no Copilot Studio event at all: GPT-6 Luna (9 October), GPT-6.1 Terra (4 November), GPT-5.6 Terra (20 October), Claude Fable 5 (4 September), Claude Haiku 5.5 (15 October) and Claude Sonnet 4.6 (7 August). The page's retirement table dates GPT-5 Chat, GPT-5.6 Sol and GPT-5.6 Luna to 12 November 2026, none of which is recorded (see studio-primary-model-retirements-2026-11). In every case but GPT-6.2 the table's date is later than the recorded arrival, which fits a column that dates the current release type and not first availability: Mistral Large 4 was listed as Preview in the revision of 4 December and reads 'GA | December 7, 2026' now. If that holds, arrivals the timeline stages as ga at lifecycle supported, because their announcements carried no stage word, may have been previews (see copilot-gpt6-2-fable5-2-stage-2026-11 and cowork-studio-fable5-1-stage-2026). For GPT-6.2 the table's date is two days before Microsoft's announcement. Nothing is re-dated or re-staged in this batch: the column is on one current page with no archived revision, and the captures of 11 November and 9 December, the only ones read, list all these models as GA with no date.",
+      "target": "Read the page's captures from August to November 2026 for the release type each model carried at its recorded arrival. Then, on the maintainer ruling of 18 December 2026 that a date in Microsoft's own documentation is used, record general availability at the table's dates, re-stage an arrival where a capture shows Preview or Experimental, and record the six unrecorded rows and the 12 November retirements.",
+      "model_ids": [
+        "gpt-6-2-sol",
+        "gpt-6-2-astra",
+        "claude-fable-5-2",
+        "claude-fable-5-1",
+        "gpt-6-astra",
+        "gpt-6-sol",
+        "gpt-6-1-sol",
+        "claude-opus-5-5",
+        "claude-sonnet-5-5",
+        "claude-opus-5",
+        "claude-opus-4-8",
+        "claude-sonnet-5",
+        "gpt-6-luna",
+        "gpt-6-1-terra",
+        "gpt-5-6-terra",
+        "claude-fable-5",
+        "claude-haiku-5-5",
+        "claude-sonnet-4-6"
+      ],
+      "surface_ids": [
+        "copilot-studio"
+      ],
+      "sources": [
+        {
+          "publisher": "Microsoft Learn",
+          "title": "Model availability in Copilot Studio (Microsoft Copilot) - Microsoft Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability",
+          "primary": true,
+          "retrieved_at": "2026-12-18",
+          "source_type": "documentation",
+          "quote": "GPT-6.2 Sol | GA | November 18, 2026",
+          "supports": [
+            "date"
+          ],
+          "note": "Row under the OpenAI provider heading, columns Model, Release type, Available since and Lifecycle note; cell separators rendered as ' | ' and the empty lifecycle note dropped. Read on the live page of 18 December 2026 (ms.date 2026-12-15, updated_at 2026-12-16T01:04:00Z). The GPT-6.2 Astra row carries the same date. No archived_url: no capture carrying the Available since column was read."
         },
         {
           "publisher": "Microsoft Learn",
@@ -38240,13 +38340,37 @@
           "primary": true,
           "retrieved_at": "2026-12-18",
           "source_type": "documentation",
-          "archived_url": "https://web.archive.org/web/20261209071013/https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability",
-          "quote": "Mistral Large 4 | Mistral | Preview",
+          "quote": "Claude Fable 5.2 | GA | November 17, 2026",
           "supports": [
-            "model",
-            "lifecycle"
+            "date"
           ],
-          "note": "Row of the availability table, columns Model, Provider and Release type, in the Wayback capture of 9 December 2026 (07:10 UTC; ms.date 2026-12-02, updated_at 2026-12-04T01:04:00Z); cell separators rendered as ' | ' and the empty note dropped. The row is not in the capture of 11 November 2026."
+          "note": "Row under the Anthropic provider heading, same columns and reading."
+        },
+        {
+          "publisher": "Microsoft Learn",
+          "title": "Model availability in Copilot Studio (Microsoft Copilot) - Microsoft Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability",
+          "primary": true,
+          "retrieved_at": "2026-12-18",
+          "source_type": "documentation",
+          "quote": "Claude Opus 5.5 | GA | October 9, 2026",
+          "supports": [
+            "date"
+          ],
+          "note": "Row under the Anthropic provider heading, same columns and reading. GPT-6 Astra, GPT-6 Luna, GPT-6.1 Sol, GPT-6 Sol and Claude Sonnet 5.5 carry the same date."
+        },
+        {
+          "publisher": "Microsoft Learn",
+          "title": "Model availability in Copilot Studio (Microsoft Copilot) - Microsoft Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability",
+          "primary": true,
+          "retrieved_at": "2026-12-18",
+          "source_type": "documentation",
+          "quote": "Claude Opus 5 | GA | August 7, 2026 | Retiring February 15, 2027",
+          "supports": [
+            "date"
+          ],
+          "note": "Row under the Anthropic provider heading, same columns and reading, with its lifecycle note. Claude Opus 4.8, Claude Sonnet 5 and Claude Sonnet 4.6 carry the same Available since date."
         }
       ]
     },
@@ -38263,8 +38387,8 @@
       "id": "sweep-2026-12-05-to-12-17",
       "state": "open",
       "working_claim": "The window from 5 December to 17 December 2026 was swept; research_cutoff moved to 17 December 2026.",
-      "reason": "Read for the batch of 18 December 2026: vendor blogs, changelogs and deprecation pages (OpenAI, Anthropic, Google, xAI, Mistral, DeepSeek, MiniMax, Cohere, NVIDIA, Moonshot, Meta, and a third-party model listing); the GitHub changelog for December; the Microsoft Copilot blog and the Microsoft Foundry blog on Community Hub; the Foundry developer blog; Learn's retirement schedule, models page, region availability page, Copilot Cowork pages, Copilot Studio model availability table and the subprocessor pages, with their Wayback captures; and the catalogue watcher's observations of 5 to 17 December. Recorded in this batch: GPT-6.3 Astra (OpenAI, GitHub Copilot, Microsoft Foundry, Copilot Cowork, Copilot Studio, Word, Excel and PowerPoint, and Copilot Chat through Frontier), Nano Banana 3, Gemini Live 1, Gemini Titanium in limited preview, Mistral 5 Flash and Mistral 5 Nano in preview, DeepSeek-V4.1-Flash-1214, Kimi K3.1 Pro in GitHub Copilot, the five GitHub Copilot retirements of 14 December (Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon and Grok 4.6), the decision models in GitHub Copilot, image generation reaching general availability in GitHub Copilot, GPT-image-2.6 Flare and Sunburst and GPT-Live-1.1 in Microsoft Foundry, the retirements of Ministral-3B and mistral-medium-2505 in Microsoft Foundry on 9 December, Mistral Large 4 in Copilot Cowork, the retirement of Mistral Medium 3.5 and the arrival of Grok 4.6 on Copilot Studio's model table, Grok 4.7 in Copilot Cowork in October, and two policy events: the widening of Grok models from SpaceXSI as a subprocessor beyond the Frontier programme (15 December) and the changes to the Anthropic setting for Microsoft 365 Copilot (9 December). Mistral Large 4's row on the Copilot Studio table was not recorded because the page's own capture of 9 December reads Preview (studio-mistral-large4-ga-2026-12). Observation, no documentation: gpt-image-2-flare@2026-08-19 last seen absent in 5 regions on 7 to 8 December (unregistered; already Deprecated and Retired); gpt-image-1's API status moving from Preview to Deprecated on 12 December, which corroborates foundry-gpt-image-1-retired-2026-10 while Learn's region page dropped its row between 8 and 18 December; deployment types added for gpt-6.1-terra (17 December) and gpt-transcribe and gpt-live-transcribe (11 to 12 December), with capability fields changed; and Learn's retirement schedule no longer listing gpt-live-1, gpt-realtime-1.5, gpt-realtime-2.1 or gpt-realtime-2.1-mini on 18 December although the capture of 14 December did, a missing row not being a withdrawal, so nothing is recorded. Copilot Cowork's what's-new page for December says 'Cowork uses ChatGPT Images 2.6 for image generation', which cannot be resolved to GPT-image-2.6 Flare or Sunburst and is not recorded. research_cutoff moved from 2026-12-04 to 2026-12-17. A sweep reads a fixed list of places, so absence of other events in the window is not evidence.",
-      "target": "Everything left for its own candidate: Gemini Live Duplex 1 (16 December, v1beta, no stage word); Gemini Transcribe 1 and Gemini Transcribe Live 1 (10 December; predecessors not in the registry); Gemini Decision 2 (15 December; the Gemini Decisions API candidate was closed as out of scope in November); Lyria 4 (general availability 15 December); Google's vendor-side deprecations of gemini-omni-1.1-flash (10 December), gemini-4-argon (deprecated and re-routed to gemini-4-carbon from 15 December; the dataset holds google-gemini4-argon-2026-10-13 and now its GitHub Copilot retirement, but no vendor ending) and lyria-realtime-exp (15 December); the OpenAI API shutdowns that reached their date on 11 December 2026 (gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro; notice 11 June 2026) and the self-serve fine-tuning API shutdown of 15 December, vendor endings on an API-only basis left for their own candidate as the 1 December notices were; MiniMax M4 (page datePublished 4 December, not 3), Qwen4-35B-A3B (blog 4 December; weights repository created 3 December), Cohere Transcribe 2 and Transcribe 2 Nano (7 December), NVIDIA Nemotron 3.5 Decision (15 December), Meta Muse Image 2 and Muse Video 2 (16 December) and Muse Ember 1.1 (a third-party listing of 8 December, no Meta page found); no new Grok model from xAI in the window (its news page and release notes were read on 18 December; a Grok 4.8 teaser reported by third parties has no xAI page) and no Anthropic model release, deprecation or retirement dated 5 to 17 December. Also: Kimi K3 leaving GitHub Copilot, which github-kimi-k3-deprecation-announced-2026-11-13 announced for 14 December and GitHub's entry of 15 December moved to 18 December, a date after the cutoff that nothing yet says was met; the SpaceXSI subprocessor dates in Learn's footnote, 10 September 2026 (added to the Microsoft Online Services subprocessors list) and 18 September 2026 (available to eligible customers), and the default of 21 January 2027 for eligible customers who have made no selection; GitHub Copilot's Copilot Fusion effort levels; the Copilot Studio blog on Community Hub, whose listing could not be parsed and was not read; and the Copilot Studio Mistral Large 4 conflict (studio-mistral-large4-ga-2026-12). Not looked for at all: Foundry Local, and changes to the models behind Researcher and Analyst.",
+      "reason": "Read for the batch of 18 December 2026: vendor blogs, changelogs and deprecation pages (OpenAI, Anthropic, Google, xAI, Mistral, DeepSeek, MiniMax, Cohere, NVIDIA, Moonshot, Meta, and a third-party model listing); the GitHub changelog for December; the Microsoft Copilot blog and the Microsoft Foundry blog on Community Hub; the Foundry developer blog; Learn's retirement schedule, models page, region availability page, Copilot Cowork pages, Copilot Studio model availability table and the subprocessor pages, with their Wayback captures; and the catalogue watcher's observations of 5 to 17 December. Recorded in this batch: GPT-6.3 Astra (OpenAI, GitHub Copilot, Microsoft Foundry, Copilot Cowork, Copilot Studio, Word, Excel and PowerPoint, and Copilot Chat through Frontier), Nano Banana 3, Gemini Live 1, Gemini Titanium in limited preview, Mistral 5 Flash and Mistral 5 Nano in preview, DeepSeek-V4.1-Flash-1214, Kimi K3.1 Pro in GitHub Copilot, the five GitHub Copilot retirements of 14 December (Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon and Grok 4.6), the decision models in GitHub Copilot, image generation reaching general availability in GitHub Copilot, GPT-image-2.6 Flare and Sunburst and GPT-Live-1.1 in Microsoft Foundry, the retirements of Ministral-3B and mistral-medium-2505 in Microsoft Foundry on 9 December, Mistral Large 4 in Copilot Cowork, the retirement of Mistral Medium 3.5, the arrival of Grok 4.6 and the general availability of Mistral Large 4 on Copilot Studio's model table, Grok 4.7 in Copilot Cowork in October, and two policy events: the widening of Grok models from SpaceXSI as a subprocessor beyond the Frontier programme (15 December) and the changes to the Anthropic setting for Microsoft 365 Copilot (9 December). Mistral Large 4's earlier preview in Copilot Studio has no date (studio-mistral-large4-preview-arrival-2026-12), and the other dated rows of that table were compared with the timeline and not re-dated (studio-availability-table-dates-2026-12). Observation, no documentation: gpt-image-2-flare@2026-08-19 last seen absent in 5 regions on 7 to 8 December (unregistered; already Deprecated and Retired); gpt-image-1's API status moving from Preview to Deprecated on 12 December, which corroborates foundry-gpt-image-1-retired-2026-10 while Learn's region page dropped its row between 8 and 18 December; deployment types added for gpt-6.1-terra (17 December) and gpt-transcribe and gpt-live-transcribe (11 to 12 December), with capability fields changed; and Learn's retirement schedule no longer listing gpt-live-1, gpt-realtime-1.5, gpt-realtime-2.1 or gpt-realtime-2.1-mini on 18 December although the capture of 14 December did, a missing row not being a withdrawal, so nothing is recorded. Copilot Cowork's what's-new page for December says 'Cowork uses ChatGPT Images 2.6 for image generation', which cannot be resolved to GPT-image-2.6 Flare or Sunburst and is not recorded. research_cutoff moved from 2026-12-04 to 2026-12-17. A sweep reads a fixed list of places, so absence of other events in the window is not evidence.",
+      "target": "Everything left for its own candidate: Gemini Live Duplex 1 (16 December, v1beta, no stage word); Gemini Transcribe 1 and Gemini Transcribe Live 1 (10 December; predecessors not in the registry); Gemini Decision 2 (15 December; the Gemini Decisions API candidate was closed as out of scope in November); Lyria 4 (general availability 15 December); Google's vendor-side deprecations of gemini-omni-1.1-flash (10 December), gemini-4-argon (deprecated and re-routed to gemini-4-carbon from 15 December; the dataset holds google-gemini4-argon-2026-10-13 and now its GitHub Copilot retirement, but no vendor ending) and lyria-realtime-exp (15 December); the OpenAI API shutdowns that reached their date on 11 December 2026 (gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro; notice 11 June 2026) and the self-serve fine-tuning API shutdown of 15 December, vendor endings on an API-only basis left for their own candidate as the 1 December notices were; MiniMax M4 (page datePublished 4 December, not 3), Qwen4-35B-A3B (blog 4 December; weights repository created 3 December), Cohere Transcribe 2 and Transcribe 2 Nano (7 December), NVIDIA Nemotron 3.5 Decision (15 December), Meta Muse Image 2 and Muse Video 2 (16 December) and Muse Ember 1.1 (a third-party listing of 8 December, no Meta page found); no new Grok model from xAI in the window (its news page and release notes were read on 18 December; a Grok 4.8 teaser reported by third parties has no xAI page) and no Anthropic model release, deprecation or retirement dated 5 to 17 December. Also: Kimi K3 leaving GitHub Copilot, which github-kimi-k3-deprecation-announced-2026-11-13 announced for 14 December and GitHub's entry of 15 December moved to 18 December, a date after the cutoff that nothing yet says was met; the SpaceXSI subprocessor dates in Learn's footnote, 10 September 2026 (added to the Microsoft Online Services subprocessors list) and 18 September 2026 (available to eligible customers), and the default of 21 January 2027 for eligible customers who have made no selection; GitHub Copilot's Copilot Fusion effort levels; the Copilot Studio blog on Community Hub, whose listing could not be parsed and was not read; and the Copilot Studio table's other dates (studio-availability-table-dates-2026-12). Not looked for at all: Foundry Local, and changes to the models behind Researcher and Analyst.",
       "model_ids": [],
       "surface_ids": []
     }
