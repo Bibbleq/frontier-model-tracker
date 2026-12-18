@@ -1,8 +1,8 @@
 {
   "contract_version": 3,
   "dataset_version": 3,
-  "updated": "2026-12-06",
-  "research_cutoff": "2026-12-04",
+  "updated": "2026-12-18",
+  "research_cutoff": "2026-12-17",
   "base_url": "https://bibbleq.github.io/frontier-model-tracker/",
   "snapshot_url": "https://bibbleq.github.io/frontier-model-tracker/c3/v3/",
   "documentation": "https://github.com/Bibbleq/frontier-model-tracker/blob/main/docs/data-contract.md",
@@ -17,50 +17,50 @@
       "path": "data/events.json",
       "media_type": "application/json",
       "description": "The whole dataset: metadata, canonical events and the validation backlog",
-      "bytes": 1887098,
-      "sha256": "3824fc446dceee0dd50d6eed7f9e31cd3a48d19ff2776ca5682dadf62c8495ca"
+      "bytes": 2074917,
+      "sha256": "f846a34fecaaa9b1dc2db42ec353d2dda0c15e129b794d01fb904ecde3bb4d06"
     },
     {
       "path": "data/status.json",
       "media_type": "application/json",
       "description": "Totals, warning counts, coverage gaps and lag certainty distribution",
-      "bytes": 32727,
-      "sha256": "d9b0edc8ec1dcbe1b7b5a0e6a5c0a0e991fece72554be1f8d1363cd22d96aac3"
+      "bytes": 35889,
+      "sha256": "f66ec99294f43c36d4a0df078eaa0c88488a7311eb4fcd09ed8c5605917b3a26"
     },
     {
       "path": "data/events.csv",
       "media_type": "text/csv",
       "description": "Flattened canonical timeline, identifiers resolved to display names",
-      "bytes": 571717,
-      "sha256": "03c9c2cf9a847adfb461651e596a0f1dc5c826e88d7ea775adb90db3eef192f6"
+      "bytes": 628509,
+      "sha256": "0a0e0751f8389cf1633c5009b4ebad78ed5257c628d7fd7f4791351c119a6010"
     },
     {
       "path": "data/validation-backlog.csv",
       "media_type": "text/csv",
       "description": "Open research questions with states and targets, not confirmed history",
-      "bytes": 201978,
-      "sha256": "80dcacd2dc2a1c6c83ff38978318bab260741052a55306ad5a6e404b01f4d97d"
+      "bytes": 223717,
+      "sha256": "bb286b1e836cf84d00cdbc6fc78cce77a66b60768d13d04c6ff43120eb08e1ce"
     },
     {
       "path": "data/lag.csv",
       "media_type": "text/csv",
       "description": "Derived adoption lag; read certainty before any number",
-      "bytes": 454934,
-      "sha256": "d0d1eaee8fe121950cb508f624b831be33b34dbb29d98c72e0664ad8352a1bd2"
+      "bytes": 470608,
+      "sha256": "e98b7006d5ec8ec86f50565ce206cbcac783d7a073096adde1a5ad180435d37b"
     },
     {
       "path": "data/current-state.csv",
       "media_type": "text/csv",
       "description": "Last known lifecycle per model and surface; read state_is_terminal before presenting it as current",
-      "bytes": 85684,
-      "sha256": "2575f2bcde7c4529affa0694f5170f0379353454dcfa7b8aa8ecdb7075f75eae"
+      "bytes": 90543,
+      "sha256": "08c1e0a586259c070da5f149bcb8749fb9bbc6545d24062ad42a28dc823cba22"
     },
     {
       "path": "data/models.csv",
       "media_type": "text/csv",
       "description": "Model registry with modality, scope, generation, model-line, family, variant and event-count references",
-      "bytes": 25836,
-      "sha256": "4be683a42a76758e9864af2908b76cd93238278dc82fa16a1412b0ca67c5dc18"
+      "bytes": 26610,
+      "sha256": "3a52b3efe433f174c0ee767614e07ea8d4ca1174e55593cdb99f05513d5a191f"
     },
     {
       "path": "data/series.csv",
@@ -73,8 +73,8 @@
       "path": "data/generations.csv",
       "media_type": "text/csv",
       "description": "Broad named or numbered model generations; membership does not imply supersession",
-      "bytes": 1327,
-      "sha256": "d5d2352a0b4a9dbab0eec6aa57509d83d1045efd1c9d0a7b9366a50ebf6a59cd"
+      "bytes": 1366,
+      "sha256": "614fa69b8557f904a94b3bc7570156f0bec74f6dd7b22fc427b4cd6cc06dfae9"
     },
     {
       "path": "data/model-lines.csv",
@@ -88,7 +88,7 @@
       "media_type": "text/csv",
       "description": "Surface registry with rename lineage, analytical tiers and event counts",
       "bytes": 2341,
-      "sha256": "d34c797a8b073e877cedbfad55c2a5dcf76a532a226b1d0f797818614d1b439a"
+      "sha256": "a206edcda738a61c4837129bd3ad526f0055d91c35688ef12c7d44f8abceb017"
     },
     {
       "path": "schema/events.schema.json",

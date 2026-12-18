@@ -1,23 +1,23 @@
 {
   "totals": {
-    "events": 677,
-    "backlog": 140,
-    "sources": 1326,
-    "models": 257,
+    "events": 712,
+    "backlog": 146,
+    "sources": 1444,
+    "models": 264,
     "surfaces": 33,
-    "confirmed": 478,
-    "supported": 199
+    "confirmed": 495,
+    "supported": 217
   },
   "kinds": {
     "announcement": 53,
-    "availability": 609,
+    "availability": 642,
     "milestone": 9,
-    "policy": 6
+    "policy": 8
   },
   "backlog_states": {
     "blocked": 2,
-    "open": 89,
-    "promoted": 45,
+    "open": 93,
+    "promoted": 47,
     "rejected": 4
   },
   "warnings": [
@@ -89,6 +89,11 @@
     {
       "code": "backlog_without_surface",
       "subject": "sweep-2026-11-20-to-12-04",
+      "message": "open item names no surface, so it cannot suppress a lag answer"
+    },
+    {
+      "code": "backlog_without_surface",
+      "subject": "sweep-2026-12-05-to-12-17",
       "message": "open item names no surface, so it cannot suppress a lag answer"
     },
     {
@@ -233,6 +238,11 @@
     },
     {
       "code": "missing_archive",
+      "subject": "foundry-gpt-live-1-1-preview-2026-12-08",
+      "message": "documentation source has no archived_url and may be edited in place: https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability"
+    },
+    {
+      "code": "missing_archive",
       "subject": "foundry-gpt6-1-sol-2026-09-29",
       "message": "documentation source has no archived_url and may be edited in place: https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure"
     },
@@ -323,6 +333,11 @@
     },
     {
       "code": "missing_archive",
+      "subject": "google-gemini-live-1-2026-12-16",
+      "message": "documentation source has no archived_url and may be edited in place: https://ai.google.dev/gemini-api/docs/changelog"
+    },
+    {
+      "code": "missing_archive",
       "subject": "google-gemini2-0-pro-experimental-2025-02-05",
       "message": "documentation source has no archived_url and may be edited in place: https://ai.google.dev/gemini-api/docs/changelog"
     },
@@ -389,6 +404,11 @@
     {
       "code": "missing_archive",
       "subject": "google-nano-banana-2-1-2026-10-06",
+      "message": "documentation source has no archived_url and may be edited in place: https://ai.google.dev/gemini-api/docs/changelog"
+    },
+    {
+      "code": "missing_archive",
+      "subject": "google-nano-banana-3-2026-12-08",
       "message": "documentation source has no archived_url and may be edited in place: https://ai.google.dev/gemini-api/docs/changelog"
     },
     {
@@ -470,6 +490,41 @@
       "code": "missing_archive",
       "subject": "studio-fable5-1-2026-09-01",
       "message": "documentation source has no archived_url and may be edited in place: https://pupuweb.com/mc1465748-claude-fable-5-1-is-now-available-in-copilot-cowork-and-copilot-studio-with-microsofts-enterprise-data-protection/"
+    },
+    {
+      "code": "missing_archive",
+      "subject": "studio-fable5-2026-09-04",
+      "message": "documentation source has no archived_url and may be edited in place: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
+    },
+    {
+      "code": "missing_archive",
+      "subject": "studio-gpt5-6-terra-2026-10-20",
+      "message": "documentation source has no archived_url and may be edited in place: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
+    },
+    {
+      "code": "missing_archive",
+      "subject": "studio-gpt6-1-terra-2026-11-04",
+      "message": "documentation source has no archived_url and may be edited in place: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
+    },
+    {
+      "code": "missing_archive",
+      "subject": "studio-gpt6-luna-2026-10-09",
+      "message": "documentation source has no archived_url and may be edited in place: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
+    },
+    {
+      "code": "missing_archive",
+      "subject": "studio-grok4-6-2026-10-27",
+      "message": "documentation source has no archived_url and may be edited in place: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
+    },
+    {
+      "code": "missing_archive",
+      "subject": "studio-haiku5-5-2026-10-15",
+      "message": "documentation source has no archived_url and may be edited in place: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
+    },
+    {
+      "code": "missing_archive",
+      "subject": "studio-mistral-large4-ga-2026-12-07",
+      "message": "documentation source has no archived_url and may be edited in place: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
     },
     {
       "code": "missing_archive",
@@ -603,8 +658,8 @@
     }
   ],
   "warning_counts": {
-    "backlog_without_surface": 14,
-    "missing_archive": 78,
+    "backlog_without_surface": 15,
+    "missing_archive": 88,
     "no_vendor_baseline": 10,
     "no_vendor_baseline_extended": 13,
     "pre_release_access": 1
@@ -651,6 +706,8 @@
       "flux-1-kontext-pro",
       "flux-2-flex",
       "flux-2-pro",
+      "gemini-live-1",
+      "gemini-titanium",
       "glm-5-3",
       "glm-5-3-flash",
       "grok-code-fast-1",
@@ -720,6 +777,8 @@
       "flux-1-kontext-pro",
       "flux-2-flex",
       "flux-2-pro",
+      "gemini-live-1",
+      "gemini-titanium",
       "glm-5-3",
       "glm-5-3-flash",
       "grok-code-fast-1",
@@ -760,6 +819,7 @@
       "cohere-rerank-v5-fast",
       "cohere-rerank-v5-pro",
       "deepseek-v4-1-flash-1017",
+      "deepseek-v4-1-flash-1214",
       "flux-1-1-pro",
       "flux-1-kontext-pro",
       "flux-2-flex",
@@ -807,11 +867,11 @@
     ]
   },
   "lag_certainty": {
-    "exact": 433,
-    "not_recorded": 1740,
+    "exact": 466,
+    "not_recorded": 1784,
     "range": 59,
-    "rollout_start": 222,
-    "unknown_no_baseline": 442,
-    "unknown_open_research": 188
+    "rollout_start": 237,
+    "unknown_no_baseline": 440,
+    "unknown_open_research": 182
   }
 }
