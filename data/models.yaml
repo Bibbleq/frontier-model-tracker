@@ -202,6 +202,10 @@ generations:
     display_name: "Mistral 4"
     vendor: Mistral AI
     series: mistral
+  - id: mistral-5
+    display_name: "Mistral 5"
+    vendor: Mistral AI
+    series: mistral
   - id: deepseek-r1
     display_name: "DeepSeek R1"
     vendor: DeepSeek
@@ -796,6 +800,12 @@ models:
     generation: gpt-6
     aliases: ["gpt-6.2-sol", "GPT 6.2 Sol"]
     note: "Released 17 November 2026 with GPT-6.2 Astra, at GPT-6.1 Sol's API prices. No family is declared, matching gpt-6-sol."
+  - id: gpt-6-3-astra
+    display_name: "GPT-6.3 Astra"
+    vendor: OpenAI
+    generation: gpt-6
+    aliases: ["gpt-6.3-astra", "GPT 6.3 Astra"]
+    note: "Released 11 December 2026. OpenAI calls it its new flagship model; API prices unchanged from GPT-6.2 Astra. No family is declared, matching gpt-6-sol."
   - id: gpt-6-luna
     display_name: "GPT-6 Luna"
     vendor: OpenAI
@@ -1119,6 +1129,12 @@ models:
     generation: gemini-4
     aliases: ["gemini-4-live"]
     note: "Google's real-time voice model on the Gemini Live API, in preview for developers from 2 December 2026; Google says it cuts time to first audio by over 3x compared with Gemini 3.8 Live but states no supersedes relation, so none is recorded."
+  - id: gemini-live-1
+    display_name: "Gemini Live 1"
+    vendor: Google
+    modality: voice
+    aliases: ["gemini-live-1"]
+    note: "Google's production real-time conversational audio and video model on the Gemini Live API, generally available from 16 December 2026 on the Free and Paid tiers. Google's pages name Gemini 4 Live, Gemini 3.8 Live and Gemini 3.8 Live Extended Thinking as the models it is the recommended upgrade from, but none places it in a Gemini generation, so none is set and no supersedes link is recorded. Gemini 4 Live remains available."
   - id: gemini-4-argon
     display_name: "Gemini 4 Argon"
     vendor: Google
@@ -1143,6 +1159,11 @@ models:
     generation: gemini-4
     aliases: ["gemini-4-neon"]
     note: "Google's fourth Gemini 4 model recorded here; generally available in the Gemini API from 18 November 2026 on the paid tier, priced at $3.00 per million input tokens and $15.00 per million output tokens with a 1 million-token context window. No supersedes link is recorded because Google does not state one."
+  - id: gemini-titanium
+    display_name: "Gemini Titanium"
+    vendor: Google
+    aliases: ["Gemini Titanium"]
+    note: "Google's frontier cybersecurity model, introduced 16 December 2026 to approved partners through the Fairwind Beacon tier of its Fairwind Program. Google gives no generation number and no API model id. Its blog says Titanium builds on the safety and security stack of the Gemini 4 models and measures it against Gemini 4 Neon, which does not make it a Gemini 4 model, so no generation is set."
   - id: nano-banana-2-1
     display_name: "Nano Banana 2.1"
     vendor: Google
@@ -1151,6 +1172,13 @@ models:
     scope: extended
     aliases: ["gemini-nano-banana-2.1", "Gemini Nano Banana 2.1"]
     note: "Google's model card says it is a member of the Gemini 3 series based on Gemini 3.6 Flash and an update to Nano Banana 2 (gemini-3.1-flash-image), which is not registered; recorded under extended scope because it is a point release in an image line whose earlier members are unrecorded."
+  - id: nano-banana-3
+    display_name: "Nano Banana 3"
+    vendor: Google
+    generation: gemini-3
+    modality: image
+    aliases: ["gemini-nano-banana-3", "Gemini Nano Banana 3"]
+    note: "Google's image generation and editing model in the Gemini API, generally available from 8 December 2026 on the paid tier with no Free tier. Registered as frontier, with no scope field, as a new major version of Google's image flagship; Nano Banana 2.1 was a point release. It is classified with Nano Banana 2.1 in the gemini-3 generation so that the line stays together: no Google page read says which Gemini series Nano Banana 3 belongs to."
   - id: grok-3
     display_name: "Grok 3"
     vendor: xAI
@@ -1312,6 +1340,18 @@ models:
     generation: mistral-4
     aliases: ["ML4", "Mistral Large 4 Preview", "mistral-large-4-latest", "Le Chonk"]
     note: "A 1-trillion-parameter mixture-of-experts model with 52 billion active parameters per Mistral's launch page; public preview API on Mistral Studio from 6 October 2026, with open weights released on 29 October 2026."
+  - id: mistral-5-flash
+    display_name: "Mistral 5 Flash"
+    vendor: Mistral AI
+    generation: mistral-5
+    aliases: ["mistral-5-flash"]
+    note: "An open-weight mixture-of-experts model of 422 billion parameters with 24 billion active, in preview from 17 December 2026 beside Mistral 5 Nano; Mistral calls the pair the NemoChonks and says they were developed with NVIDIA and the Nemotron Coalition. The first model of the Mistral 5 generation."
+  - id: mistral-5-nano
+    display_name: "Mistral 5 Nano"
+    vendor: Mistral AI
+    generation: mistral-5
+    aliases: ["mistral-5-nano"]
+    note: "An open-weight mixture-of-experts model of 95 billion parameters with 7 billion active, in preview from 17 December 2026 beside Mistral 5 Flash. Mistral says it runs on a single NVIDIA Hopper GPU."
   - id: mistral-ocr-4-0
     display_name: "Mistral OCR 4"
     vendor: Mistral AI
@@ -1406,8 +1446,17 @@ models:
     generation: deepseek-v4
     scope: extended
     supersedes: deepseek-v4-1-flash
+    superseded_by: deepseek-v4-1-flash-1214
     aliases: ["DeepSeek V4.1 Flash 1017", "DeepSeek-V4.1-Flash-1017"]
     note: "The dated October 2026 revision of V4.1 Flash, on the pattern of deepseek-v4-flash-0731: DeepSeek ships it as its own weights repository. DeepSeek's API now serves deepseek-flash with it."
+  - id: deepseek-v4-1-flash-1214
+    display_name: "DeepSeek-V4.1-Flash-1214"
+    vendor: DeepSeek
+    generation: deepseek-v4
+    scope: extended
+    supersedes: deepseek-v4-1-flash-1017
+    aliases: ["DeepSeek V4.1 Flash 1214", "DeepSeek-V4.1-Flash-1214"]
+    note: "The dated December 2026 revision of V4.1 Flash, on the pattern of deepseek-v4-1-flash-1017: DeepSeek ships it as its own weights repository, and its model card says it builds on V4.1 Flash and the 1017 revision. DeepSeek's API now serves deepseek-flash with it."
   - id: kimi-k2-5
     display_name: "Kimi K2.5"
     vendor: Moonshot AI
