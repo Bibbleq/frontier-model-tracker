@@ -1,16 +1,16 @@
 {
   "totals": {
-    "events": 707,
+    "events": 712,
     "backlog": 146,
-    "sources": 1439,
+    "sources": 1444,
     "models": 264,
     "surfaces": 33,
     "confirmed": 495,
-    "supported": 212
+    "supported": 217
   },
   "kinds": {
     "announcement": 53,
-    "availability": 637,
+    "availability": 642,
     "milestone": 9,
     "policy": 8
   },
@@ -493,7 +493,32 @@
     },
     {
       "code": "missing_archive",
+      "subject": "studio-fable5-2026-09-04",
+      "message": "documentation source has no archived_url and may be edited in place: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
+    },
+    {
+      "code": "missing_archive",
+      "subject": "studio-gpt5-6-terra-2026-10-20",
+      "message": "documentation source has no archived_url and may be edited in place: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
+    },
+    {
+      "code": "missing_archive",
+      "subject": "studio-gpt6-1-terra-2026-11-04",
+      "message": "documentation source has no archived_url and may be edited in place: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
+    },
+    {
+      "code": "missing_archive",
+      "subject": "studio-gpt6-luna-2026-10-09",
+      "message": "documentation source has no archived_url and may be edited in place: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
+    },
+    {
+      "code": "missing_archive",
       "subject": "studio-grok4-6-2026-10-27",
+      "message": "documentation source has no archived_url and may be edited in place: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
+    },
+    {
+      "code": "missing_archive",
+      "subject": "studio-haiku5-5-2026-10-15",
       "message": "documentation source has no archived_url and may be edited in place: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
     },
     {
@@ -634,7 +659,7 @@
   ],
   "warning_counts": {
     "backlog_without_surface": 15,
-    "missing_archive": 83,
+    "missing_archive": 88,
     "no_vendor_baseline": 10,
     "no_vendor_baseline_extended": 13,
     "pre_release_access": 1
@@ -842,11 +867,11 @@
     ]
   },
   "lag_certainty": {
-    "exact": 456,
+    "exact": 466,
     "not_recorded": 1784,
     "range": 59,
     "rollout_start": 237,
     "unknown_no_baseline": 440,
-    "unknown_open_research": 192
+    "unknown_open_research": 182
   }
 }

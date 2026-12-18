@@ -17,50 +17,50 @@
       "path": "data/events.json",
       "media_type": "application/json",
       "description": "The whole dataset: metadata, canonical events and the validation backlog",
-      "bytes": 2059492,
-      "sha256": "c179cef8b04a5f66507a707641ccce24fca8e2ae24186fd8152055397294fe71"
+      "bytes": 2074917,
+      "sha256": "f846a34fecaaa9b1dc2db42ec353d2dda0c15e129b794d01fb904ecde3bb4d06"
     },
     {
       "path": "data/status.json",
       "media_type": "application/json",
       "description": "Totals, warning counts, coverage gaps and lag certainty distribution",
-      "bytes": 34417,
-      "sha256": "4578dd4a233f64ea2aae404c28ddc29a0529dbe628fd8bcfb106144a6da23ee7"
+      "bytes": 35889,
+      "sha256": "f66ec99294f43c36d4a0df078eaa0c88488a7311eb4fcd09ed8c5605917b3a26"
     },
     {
       "path": "data/events.csv",
       "media_type": "text/csv",
       "description": "Flattened canonical timeline, identifiers resolved to display names",
-      "bytes": 620806,
-      "sha256": "ff78264a7fc5e8a1fa71d98c8e9693ffc1c8c218385773770a4f1a59144a76c7"
+      "bytes": 628509,
+      "sha256": "0a0e0751f8389cf1633c5009b4ebad78ed5257c628d7fd7f4791351c119a6010"
     },
     {
       "path": "data/validation-backlog.csv",
       "media_type": "text/csv",
       "description": "Open research questions with states and targets, not confirmed history",
-      "bytes": 222783,
-      "sha256": "5e4bf60a32cb3b2bcb7d5ac3a3c5551bed99f7fef6f16939ee2a2d732f4c26af"
+      "bytes": 223717,
+      "sha256": "bb286b1e836cf84d00cdbc6fc78cce77a66b60768d13d04c6ff43120eb08e1ce"
     },
     {
       "path": "data/lag.csv",
       "media_type": "text/csv",
       "description": "Derived adoption lag; read certainty before any number",
-      "bytes": 470008,
-      "sha256": "603e20932d441eca09691d8a5d0bf017b1394598e92cac21a5132cc45177e19b"
+      "bytes": 470608,
+      "sha256": "e98b7006d5ec8ec86f50565ce206cbcac783d7a073096adde1a5ad180435d37b"
     },
     {
       "path": "data/current-state.csv",
       "media_type": "text/csv",
       "description": "Last known lifecycle per model and surface; read state_is_terminal before presenting it as current",
-      "bytes": 89612,
-      "sha256": "c1364a042a7a95f6dab89ccf7ed31a627ea099ec50ad263c714e256b909a6cb3"
+      "bytes": 90543,
+      "sha256": "08c1e0a586259c070da5f149bcb8749fb9bbc6545d24062ad42a28dc823cba22"
     },
     {
       "path": "data/models.csv",
       "media_type": "text/csv",
       "description": "Model registry with modality, scope, generation, model-line, family, variant and event-count references",
       "bytes": 26610,
-      "sha256": "71c330a38df5960acc21ca4621dc1be49762877735a3d7e9bed93b989cb1ea6b"
+      "sha256": "3a52b3efe433f174c0ee767614e07ea8d4ca1174e55593cdb99f05513d5a191f"
     },
     {
       "path": "data/series.csv",
@@ -88,7 +88,7 @@
       "media_type": "text/csv",
       "description": "Surface registry with rename lineage, analytical tiers and event counts",
       "bytes": 2341,
-      "sha256": "6a006504ef9bc8620e020ff23085e322a5030086b40b6f7111ddb929c1c88bdc"
+      "sha256": "a206edcda738a61c4837129bd3ad526f0055d91c35688ef12c7d44f8abceb017"
     },
     {
       "path": "schema/events.schema.json",

@@ -15,6 +15,7 @@ claude-fable-5,Claude Fable 5,Anthropic,github-copilot,GitHub Copilot,microsoft 
 claude-fable-5,Claude Fable 5,Anthropic,m365-copilot,Microsoft 365 Copilot,microsoft | copilot | m365,public_preview,selectable,false,m365-fable5-preview-2026-06-10,2026-06-10,day,2026-12-17,claude-fable-5-1,1
 claude-fable-5,Claude Fable 5,Anthropic,m365-cowork,Microsoft Copilot Cowork,microsoft | copilot,restored,selectable,false,cowork-fable5-restoration-2026-07,2026-07-01,day,2026-12-17,claude-fable-5-1,0
 claude-fable-5,Claude Fable 5,Anthropic,microsoft-foundry,Microsoft Foundry,microsoft | foundry,suspended,catalogue,false,foundry-fable5-suspension-2026-06-12,2026-06-12,day,2026-12-17,claude-fable-5-1,1
+claude-fable-5,Claude Fable 5,Anthropic,copilot-studio,Microsoft Copilot Studio,microsoft | copilot | studio,ga,selectable,false,studio-fable5-2026-09-04,2026-09-04,day,2026-12-17,claude-fable-5-1,0
 claude-fable-5-1,Claude Fable 5.1,Anthropic,anthropic-claude,Claude,,ga,not_applicable,false,anthropic-fable5-1-2026-09-01,2026-09-01,day,2026-12-17,,0
 claude-fable-5-1,Claude Fable 5.1,Anthropic,github-copilot,GitHub Copilot,microsoft | copilot | github_copilot,ga,selectable,false,github-fable5-1-ga-2026-09-01,2026-09-01,day,2026-12-17,,0
 claude-fable-5-1,Claude Fable 5.1,Anthropic,m365-cowork,Microsoft Copilot Cowork,microsoft | copilot,ga,selectable,false,cowork-fable5-1-2026-09-01,2026-09-01,day,2026-12-17,,1
@@ -33,6 +34,7 @@ claude-haiku-4-5,Claude Haiku 4.5,Anthropic,microsoft-foundry,Microsoft Foundry,
 claude-haiku-5-5,Claude Haiku 5.5,Anthropic,anthropic-claude,Claude,,ga,not_applicable,false,anthropic-haiku5-5-2026-10-07,2026-10-07,day,2026-12-17,,0
 claude-haiku-5-5,Claude Haiku 5.5,Anthropic,github-copilot,GitHub Copilot,microsoft | copilot | github_copilot,ga,selectable,false,github-haiku5-5-2026-10-07,2026-10-07,day,2026-12-17,,0
 claude-haiku-5-5,Claude Haiku 5.5,Anthropic,microsoft-foundry,Microsoft Foundry,microsoft | foundry,ga,catalogue,false,foundry-haiku5-5-2026-10-07,2026-10-07,day,2026-12-17,,0
+claude-haiku-5-5,Claude Haiku 5.5,Anthropic,copilot-studio,Microsoft Copilot Studio,microsoft | copilot | studio,ga,selectable,false,studio-haiku5-5-2026-10-15,2026-10-15,day,2026-12-17,,0
 claude-instant-1-2,Claude Instant 1.2,Anthropic,anthropic-claude,Claude,,retired,not_applicable,true,anthropic-claude-instant-1-2-retired-2024-11-06,2024-11-06,day,2026-12-17,,0
 claude-mythos-5,Claude Mythos 5,Anthropic,anthropic-claude,Claude,,restored,catalogue,false,anthropic-fable5-restoration-2026-07-01,2026-07-01,day,2026-12-17,claude-mythos-5-1,0
 claude-mythos-5-1,Claude Mythos 5.1,Anthropic,anthropic-claude,Claude,,limited_preview,not_applicable,false,anthropic-mythos5-1-2026-09-01,2026-09-01,day,2026-12-17,,0
@@ -284,6 +286,7 @@ gpt-5-6-terra,GPT-5.6 Terra,OpenAI,m365-copilot,Microsoft 365 Copilot,microsoft 
 gpt-5-6-terra,GPT-5.6 Terra,OpenAI,m365-cowork,Microsoft Copilot Cowork,microsoft | copilot,ga,selectable,false,cowork-gpt5-6-2026-07-09,2026-07-09,day,2026-12-17,,0
 gpt-5-6-terra,GPT-5.6 Terra,OpenAI,microsoft-foundry,Microsoft Foundry,microsoft | foundry,ga,catalogue,false,foundry-gpt5-6-2026-07-09,2026-07-09,day,2026-12-17,,0
 gpt-5-6-terra,GPT-5.6 Terra,OpenAI,openai,OpenAI,,ga,not_applicable,false,openai-gpt5-6-2026-07-09,2026-07-09,day,2026-12-17,,0
+gpt-5-6-terra,GPT-5.6 Terra,OpenAI,copilot-studio,Microsoft Copilot Studio,microsoft | copilot | studio,ga,selectable,false,studio-gpt5-6-terra-2026-10-20,2026-10-20,day,2026-12-17,,1
 gpt-5-codex,GPT-5-Codex,OpenAI,azure-ai-foundry,Azure AI Foundry,microsoft | foundry,ga,catalogue,false,foundry-gpt5-codex-2025-09-23,2025-09-23,day,2026-12-17,,0
 gpt-5-codex,GPT-5-Codex,OpenAI,openai,OpenAI,,ga,not_applicable,false,openai-gpt5-codex-2025-09-15,2025-09-15,day,2026-12-17,,0
 gpt-5-codex,GPT-5-Codex,OpenAI,openai-api,OpenAI API,,ga,not_applicable,false,openai-api-gpt5-codex-2025-09-23,2025-09-23,day,2026-12-17,,0
@@ -303,6 +306,7 @@ gpt-6-1-sol,GPT-6.1 Sol,OpenAI,copilot-studio,Microsoft Copilot Studio,microsoft
 gpt-6-1-terra,GPT-6.1 Terra,OpenAI,github-copilot,GitHub Copilot,microsoft | copilot | github_copilot,ga,selectable,false,github-gpt6-1-terra-2026-10-26,2026-10-26,day,2026-12-17,,0
 gpt-6-1-terra,GPT-6.1 Terra,OpenAI,microsoft-foundry,Microsoft Foundry,microsoft | foundry,ga,catalogue,false,foundry-gpt6-1-terra-2026-10-26,2026-10-26,day,2026-12-17,,0
 gpt-6-1-terra,GPT-6.1 Terra,OpenAI,openai,OpenAI,,ga,not_applicable,false,openai-gpt6-1-terra-2026-10-26,2026-10-26,day,2026-12-17,,0
+gpt-6-1-terra,GPT-6.1 Terra,OpenAI,copilot-studio,Microsoft Copilot Studio,microsoft | copilot | studio,ga,selectable,false,studio-gpt6-1-terra-2026-11-04,2026-11-04,day,2026-12-17,,0
 gpt-6-2-astra,GPT-6.2 Astra,OpenAI,github-copilot,GitHub Copilot,microsoft | copilot | github_copilot,ga,selectable,false,github-gpt6-2-astra-sol-2026-11-17,2026-11-17,day,2026-12-17,,0
 gpt-6-2-astra,GPT-6.2 Astra,OpenAI,m365-copilot,Microsoft 365 Copilot,microsoft | copilot | m365,ga,selectable,false,m365-gpt6-2-astra-2026-11-20,2026-11-20,day,2026-12-17,,1
 gpt-6-2-astra,GPT-6.2 Astra,OpenAI,m365-cowork,Microsoft Copilot Cowork,microsoft | copilot,ga,selectable,false,cowork-gpt6-2-2026-11-17,2026-11-17,day,2026-12-17,,1
@@ -330,6 +334,7 @@ gpt-6-cyber,GPT-6 Cyber,OpenAI,openai,OpenAI,,limited_preview,not_applicable,fal
 gpt-6-luna,GPT-6 Luna,OpenAI,github-copilot,GitHub Copilot,microsoft | copilot | github_copilot,ga,selectable,false,github-gpt6-luna-2026-09-22,2026-09-22,day,2026-12-17,,0
 gpt-6-luna,GPT-6 Luna,OpenAI,microsoft-foundry,Microsoft Foundry,microsoft | foundry,ga,catalogue,false,foundry-gpt6-sol-luna-2026-09-22,2026-09-22,day,2026-12-17,,0
 gpt-6-luna,GPT-6 Luna,OpenAI,openai,OpenAI,,ga,not_applicable,false,openai-gpt6-sol-luna-2026-09-22,2026-09-22,day,2026-12-17,,0
+gpt-6-luna,GPT-6 Luna,OpenAI,copilot-studio,Microsoft Copilot Studio,microsoft | copilot | studio,ga,selectable,false,studio-gpt6-luna-2026-10-09,2026-10-09,day,2026-12-17,,0
 gpt-6-sol,GPT-6 Sol,OpenAI,github-copilot,GitHub Copilot,microsoft | copilot | github_copilot,ga,selectable,false,github-gpt6-sol-2026-09-22,2026-09-22,day,2026-12-17,,0
 gpt-6-sol,GPT-6 Sol,OpenAI,m365-copilot,Microsoft 365 Copilot,microsoft | copilot | m365,ga,selectable,false,m365-gpt6-sol-2026-09-22,2026-09-22,day,2026-12-17,,0
 gpt-6-sol,GPT-6 Sol,OpenAI,m365-cowork,Microsoft Copilot Cowork,microsoft | copilot,ga,selectable,false,cowork-gpt6-sol-2026-09-22,2026-09-22,day,2026-12-17,,0
