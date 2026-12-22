@@ -615,6 +615,13 @@ models:
     generation: gpt-audio
     aliases: ["gpt-live-1.1"]
     note: "OpenAI's update to its full-duplex voice model for the Live API, released on 19 November 2026 with improved pronunciation, accent consistency and transcription in multilingual voice conversations. No supersedes link is recorded because the sources read do not state one."
+  - id: gpt-live-1-2
+    display_name: "GPT-Live-1.2"
+    vendor: OpenAI
+    modality: voice
+    generation: gpt-audio
+    aliases: ["gpt-live-1.2"]
+    note: "OpenAI's update to its full-duplex voice model that adds live video input, released on 18 December 2026. No supersedes link is recorded because the sources read do not state one."
   - id: gpt-5
     display_name: "GPT-5"
     vendor: OpenAI
@@ -818,6 +825,17 @@ models:
     generation: gpt-6
     aliases: ["gpt-6-cyber"]
     note: "OpenAI's purpose-trained cybersecurity model, successor to GPT-5.6-Cyber; available only to approved Daybreak Red customers."
+  - id: gpt-6-2-cyber
+    display_name: "GPT-6.2 Cyber"
+    vendor: OpenAI
+    generation: gpt-6
+    aliases: ["gpt-6.2-cyber"]
+    note: "OpenAI's cybersecurity model released on 21 December 2026; available only to approved Daybreak Red customers."
+  - id: gpt-ada
+    display_name: "GPT-Ada"
+    vendor: OpenAI
+    aliases: ["GPT-Ada"]
+    note: "OpenAI gives it no number, so no generation is set. Its system card is published as an addendum to the GPT-6.3 Astra system card, and no API id or model page was published on 21 December 2026. The first model offered through the OpenAI Voyager programme."
 
   # ------------------------------------------------------------- Anthropic
   - id: claude-1
@@ -980,6 +998,22 @@ models:
     model_line: claude-haiku
     aliases: ["claude-haiku-5-5"]
     note: "Released 7 October 2026 as the third member of the Claude 5.5 family and the first Haiku with effort controls."
+  - id: claude-opus-5-6
+    display_name: "Claude Opus 5.6"
+    vendor: Anthropic
+    family: claude-5-6
+    generation: claude-5
+    model_line: claude-opus
+    aliases: ["claude-opus-5-6"]
+    note: "Released 21 December 2026 with Sonnet 5.6. No separate fast id: Anthropic exposes fast mode as a speed setting, and no Microsoft listing gives it its own id, so no -fast model is registered (contrast claude-opus-5-5-fast)."
+  - id: claude-sonnet-5-6
+    display_name: "Claude Sonnet 5.6"
+    vendor: Anthropic
+    family: claude-5-6
+    generation: claude-5
+    model_line: claude-sonnet
+    aliases: ["claude-sonnet-5-6"]
+    note: "Released 21 December 2026 with Opus 5.6."
   - id: claude-fable-5
     display_name: "Claude Fable 5"
     vendor: Anthropic
@@ -1164,6 +1198,12 @@ models:
     vendor: Google
     aliases: ["Gemini Titanium"]
     note: "Google's frontier cybersecurity model, introduced 16 December 2026 to approved partners through the Fairwind Beacon tier of its Fairwind Program. Google gives no generation number and no API model id. Its blog says Titanium builds on the safety and security stack of the Gemini 4 models and measures it against Gemini 4 Neon, which does not make it a Gemini 4 model, so no generation is set."
+  - id: gemini-helium
+    display_name: "Gemini Helium"
+    vendor: Google
+    generation: gemini-4
+    aliases: ["gemini-helium"]
+    note: "Generally available in the Gemini API from 18 December 2026. The name and model id carry no generation number and Google's launch post does not say Gemini 4, but Google's own models page lists it under its Gemini 4 heading and among 'All Gemini 4 models', so it is classified under Gemini 4. No supersedes link is recorded because Google does not state one."
   - id: nano-banana-2-1
     display_name: "Nano Banana 2.1"
     vendor: Google
@@ -1511,7 +1551,7 @@ models:
     generation: muse-spark
     scope: extended
     aliases: ["muse-spark-1.3"]
-    note: "A point release of Muse Spark, released by Meta on 2 September 2026. Listed in the Microsoft Foundry models API from 30-31 October to 6-8 November 2026 with no Microsoft documentation (foundry-muse-spark-1-3-listing-2026-10)."
+    note: "A point release of Muse Spark, released by Meta on 2 September 2026. Listed in the Microsoft Foundry models API from 30-31 October to 6-8 November 2026 with no Microsoft documentation (foundry-muse-spark-1-3-listing-2026-10); Microsoft announced it in public preview in Foundry on 18 December 2026 (foundry-muse-preview-2026-12-18)."
   - id: muse-spark-open
     display_name: "Muse Spark Open"
     vendor: Meta
@@ -1539,6 +1579,12 @@ models:
     vendor: Meta
     aliases: ["muse-ember-1.0"]
     note: "Meta's smallest Muse model, which Microsoft's Ignite post of 17 November 2026 describes as the high-efficiency option beside Muse Wonder and Muse Spark 1.3. Registered so that Microsoft's announcement that it is coming to Foundry can name it (foundry-muse-announced-2026-11-17). No generation: it belongs to neither the Muse Spark nor the Muse Wonder generation. Meta's own release is meta-muse-ember-2026-11-09."
+  - id: muse-ember-1-1
+    display_name: "Muse Ember 1.1"
+    vendor: Meta
+    scope: extended
+    aliases: ["muse-ember-1.1"]
+    note: "A point release of Muse Ember, released by Meta on 8 December 2026; the version Microsoft Foundry lists from 18 December."
 
   # ------------------------------------------------------------- Z.ai
   - id: glm-5-3
@@ -2015,4 +2061,7 @@ families:
     vendor: Anthropic
   - id: claude-5-5
     display_name: "Claude 5.5 family"
+    vendor: Anthropic
+  - id: claude-5-6
+    display_name: "Claude 5.6 family"
     vendor: Anthropic
