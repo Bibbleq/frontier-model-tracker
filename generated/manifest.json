@@ -1,8 +1,8 @@
 {
   "contract_version": 3,
   "dataset_version": 3,
-  "updated": "2026-12-18",
-  "research_cutoff": "2026-12-17",
+  "updated": "2026-12-22",
+  "research_cutoff": "2026-12-22",
   "base_url": "https://bibbleq.github.io/frontier-model-tracker/",
   "snapshot_url": "https://bibbleq.github.io/frontier-model-tracker/c3/v3/",
   "documentation": "https://github.com/Bibbleq/frontier-model-tracker/blob/main/docs/data-contract.md",
@@ -17,50 +17,50 @@
       "path": "data/events.json",
       "media_type": "application/json",
       "description": "The whole dataset: metadata, canonical events and the validation backlog",
-      "bytes": 2074917,
-      "sha256": "f846a34fecaaa9b1dc2db42ec353d2dda0c15e129b794d01fb904ecde3bb4d06"
+      "bytes": 2193969,
+      "sha256": "d8a5c3b030ac1a672fd1cc456da6ed9cf8f48c6bee2738cc4da41b7cfee2f454"
     },
     {
       "path": "data/status.json",
       "media_type": "application/json",
       "description": "Totals, warning counts, coverage gaps and lag certainty distribution",
-      "bytes": 35889,
-      "sha256": "f66ec99294f43c36d4a0df078eaa0c88488a7311eb4fcd09ed8c5605917b3a26"
+      "bytes": 37475,
+      "sha256": "178e2f7e8200f41efe12fd49a58e0086c952e5dde312d7538ac5803b11c98d31"
     },
     {
       "path": "data/events.csv",
       "media_type": "text/csv",
       "description": "Flattened canonical timeline, identifiers resolved to display names",
-      "bytes": 628509,
-      "sha256": "0a0e0751f8389cf1633c5009b4ebad78ed5257c628d7fd7f4791351c119a6010"
+      "bytes": 666019,
+      "sha256": "ec9e07a34e2dbd0d438b0c8424265a0aa2655c6282e00f4e64880175e21e00fb"
     },
     {
       "path": "data/validation-backlog.csv",
       "media_type": "text/csv",
       "description": "Open research questions with states and targets, not confirmed history",
-      "bytes": 223717,
-      "sha256": "bb286b1e836cf84d00cdbc6fc78cce77a66b60768d13d04c6ff43120eb08e1ce"
+      "bytes": 230213,
+      "sha256": "552d7e653af42d2a96ae85c1e5fdefc5a2d560c67bb449347dcec04258c52c0e"
     },
     {
       "path": "data/lag.csv",
       "media_type": "text/csv",
       "description": "Derived adoption lag; read certainty before any number",
-      "bytes": 470608,
-      "sha256": "e98b7006d5ec8ec86f50565ce206cbcac783d7a073096adde1a5ad180435d37b"
+      "bytes": 484950,
+      "sha256": "b48a84e07762d2edcee051765f7d57191135dd9260a137ecb50ceec96b1729cf"
     },
     {
       "path": "data/current-state.csv",
       "media_type": "text/csv",
       "description": "Last known lifecycle per model and surface; read state_is_terminal before presenting it as current",
-      "bytes": 90543,
-      "sha256": "08c1e0a586259c070da5f149bcb8749fb9bbc6545d24062ad42a28dc823cba22"
+      "bytes": 94630,
+      "sha256": "2641b9be823a92873cf0cf4031304951deef410bd9f2a1e9f047347a9720f389"
     },
     {
       "path": "data/models.csv",
       "media_type": "text/csv",
       "description": "Model registry with modality, scope, generation, model-line, family, variant and event-count references",
-      "bytes": 26610,
-      "sha256": "3a52b3efe433f174c0ee767614e07ea8d4ca1174e55593cdb99f05513d5a191f"
+      "bytes": 27248,
+      "sha256": "8b05592aa0f8ef76cb21a37bbb0a19519e02ce4e7e16e8612b42dff674dc901f"
     },
     {
       "path": "data/series.csv",
@@ -88,7 +88,7 @@
       "media_type": "text/csv",
       "description": "Surface registry with rename lineage, analytical tiers and event counts",
       "bytes": 2341,
-      "sha256": "a206edcda738a61c4837129bd3ad526f0055d91c35688ef12c7d44f8abceb017"
+      "sha256": "cb490c5b19fda69ee613e0febcfa91a9d4f10b89e41252000221575833ddf5c0"
     },
     {
       "path": "schema/events.schema.json",

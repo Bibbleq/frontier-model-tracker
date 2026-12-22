@@ -347,6 +347,18 @@ claude-opus-5-5-fast,Claude Opus 5.5 Fast,Anthropic,github_copilot,any_exposure,
 claude-opus-5-5-fast,Claude Opus 5.5 Fast,Anthropic,github_copilot,selectable_or_default,anthropic-opus5-5-fast-preview-2026-09-22,2026-09-22,limited_preview,,,,,,,,not_recorded,
 claude-opus-5-5-fast,Claude Opus 5.5 Fast,Anthropic,foundry,any_exposure,anthropic-opus5-5-fast-preview-2026-09-22,2026-09-22,limited_preview,foundry-opus5-5-fast-2026-10-15,2026-10-15,microsoft-foundry,catalogue,ga,23,23,exact,supported
 claude-opus-5-5-fast,Claude Opus 5.5 Fast,Anthropic,foundry,selectable_or_default,anthropic-opus5-5-fast-preview-2026-09-22,2026-09-22,limited_preview,,,,,,,,not_recorded,
+claude-opus-5-6,Claude Opus 5.6,Anthropic,microsoft,any_exposure,anthropic-opus5-6-2026-12-21,2026-12-21,ga,foundry-opus5-6-2026-12-21,2026-12-21,microsoft-foundry,catalogue,ga,0,0,exact,confirmed
+claude-opus-5-6,Claude Opus 5.6,Anthropic,microsoft,selectable_or_default,anthropic-opus5-6-2026-12-21,2026-12-21,ga,github-opus5-6-2026-12-21,2026-12-21,github-copilot,selectable,ga,0,0,rollout_start,confirmed
+claude-opus-5-6,Claude Opus 5.6,Anthropic,copilot,any_exposure,anthropic-opus5-6-2026-12-21,2026-12-21,ga,github-opus5-6-2026-12-21,2026-12-21,github-copilot,selectable,ga,0,0,rollout_start,confirmed
+claude-opus-5-6,Claude Opus 5.6,Anthropic,copilot,selectable_or_default,anthropic-opus5-6-2026-12-21,2026-12-21,ga,github-opus5-6-2026-12-21,2026-12-21,github-copilot,selectable,ga,0,0,rollout_start,confirmed
+claude-opus-5-6,Claude Opus 5.6,Anthropic,m365,any_exposure,anthropic-opus5-6-2026-12-21,2026-12-21,ga,m365-opus5-6-2026-12-22,2026-12-22,m365-copilot,selectable,ga,1,1,rollout_start,confirmed
+claude-opus-5-6,Claude Opus 5.6,Anthropic,m365,selectable_or_default,anthropic-opus5-6-2026-12-21,2026-12-21,ga,m365-opus5-6-2026-12-22,2026-12-22,m365-copilot,selectable,ga,1,1,rollout_start,confirmed
+claude-opus-5-6,Claude Opus 5.6,Anthropic,studio,any_exposure,anthropic-opus5-6-2026-12-21,2026-12-21,ga,studio-opus5-6-2026-12-22,2026-12-22,copilot-studio,selectable,ga,1,1,rollout_start,confirmed
+claude-opus-5-6,Claude Opus 5.6,Anthropic,studio,selectable_or_default,anthropic-opus5-6-2026-12-21,2026-12-21,ga,studio-opus5-6-2026-12-22,2026-12-22,copilot-studio,selectable,ga,1,1,rollout_start,confirmed
+claude-opus-5-6,Claude Opus 5.6,Anthropic,github_copilot,any_exposure,anthropic-opus5-6-2026-12-21,2026-12-21,ga,github-opus5-6-2026-12-21,2026-12-21,github-copilot,selectable,ga,0,0,rollout_start,confirmed
+claude-opus-5-6,Claude Opus 5.6,Anthropic,github_copilot,selectable_or_default,anthropic-opus5-6-2026-12-21,2026-12-21,ga,github-opus5-6-2026-12-21,2026-12-21,github-copilot,selectable,ga,0,0,rollout_start,confirmed
+claude-opus-5-6,Claude Opus 5.6,Anthropic,foundry,any_exposure,anthropic-opus5-6-2026-12-21,2026-12-21,ga,foundry-opus5-6-2026-12-21,2026-12-21,microsoft-foundry,catalogue,ga,0,0,exact,confirmed
+claude-opus-5-6,Claude Opus 5.6,Anthropic,foundry,selectable_or_default,anthropic-opus5-6-2026-12-21,2026-12-21,ga,,,,,,,,not_recorded,
 claude-sonnet-4,Claude Sonnet 4,Anthropic,microsoft,any_exposure,anthropic-claude4-2025-05-22,2025-05-22,ga,github-sonnet4-preview-2025-05-22,2025-05-22,github-copilot,selectable,public_preview,0,0,exact,confirmed
 claude-sonnet-4,Claude Sonnet 4,Anthropic,microsoft,selectable_or_default,anthropic-claude4-2025-05-22,2025-05-22,ga,github-sonnet4-preview-2025-05-22,2025-05-22,github-copilot,selectable,public_preview,0,0,exact,confirmed
 claude-sonnet-4,Claude Sonnet 4,Anthropic,copilot,any_exposure,anthropic-claude4-2025-05-22,2025-05-22,ga,github-sonnet4-preview-2025-05-22,2025-05-22,github-copilot,selectable,public_preview,0,0,exact,confirmed
@@ -407,6 +419,18 @@ claude-sonnet-5-5,Claude Sonnet 5.5,Anthropic,github_copilot,any_exposure,anthro
 claude-sonnet-5-5,Claude Sonnet 5.5,Anthropic,github_copilot,selectable_or_default,anthropic-sonnet5-5-2026-09-28,2026-09-28,ga,github-sonnet5-5-2026-09-28,2026-09-28,github-copilot,selectable,ga,0,0,rollout_start,confirmed
 claude-sonnet-5-5,Claude Sonnet 5.5,Anthropic,foundry,any_exposure,anthropic-sonnet5-5-2026-09-28,2026-09-28,ga,foundry-sonnet5-5-2026-09-28,2026-09-28,microsoft-foundry,catalogue,ga,0,0,exact,confirmed
 claude-sonnet-5-5,Claude Sonnet 5.5,Anthropic,foundry,selectable_or_default,anthropic-sonnet5-5-2026-09-28,2026-09-28,ga,,,,,,,,not_recorded,
+claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,microsoft,any_exposure,anthropic-sonnet5-6-2026-12-21,2026-12-21,ga,foundry-sonnet5-6-2026-12-21,2026-12-21,microsoft-foundry,catalogue,ga,0,0,exact,confirmed
+claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,microsoft,selectable_or_default,anthropic-sonnet5-6-2026-12-21,2026-12-21,ga,github-sonnet5-6-2026-12-21,2026-12-21,github-copilot,selectable,ga,0,0,rollout_start,confirmed
+claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,copilot,any_exposure,anthropic-sonnet5-6-2026-12-21,2026-12-21,ga,github-sonnet5-6-2026-12-21,2026-12-21,github-copilot,selectable,ga,0,0,rollout_start,confirmed
+claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,copilot,selectable_or_default,anthropic-sonnet5-6-2026-12-21,2026-12-21,ga,github-sonnet5-6-2026-12-21,2026-12-21,github-copilot,selectable,ga,0,0,rollout_start,confirmed
+claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,m365,any_exposure,anthropic-sonnet5-6-2026-12-21,2026-12-21,ga,m365-sonnet5-6-2026-12-22,2026-12-22,m365-copilot,selectable,ga,1,1,rollout_start,confirmed
+claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,m365,selectable_or_default,anthropic-sonnet5-6-2026-12-21,2026-12-21,ga,m365-sonnet5-6-2026-12-22,2026-12-22,m365-copilot,selectable,ga,1,1,rollout_start,confirmed
+claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,studio,any_exposure,anthropic-sonnet5-6-2026-12-21,2026-12-21,ga,studio-sonnet5-6-2026-12-22,2026-12-22,copilot-studio,selectable,ga,1,1,rollout_start,confirmed
+claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,studio,selectable_or_default,anthropic-sonnet5-6-2026-12-21,2026-12-21,ga,studio-sonnet5-6-2026-12-22,2026-12-22,copilot-studio,selectable,ga,1,1,rollout_start,confirmed
+claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,github_copilot,any_exposure,anthropic-sonnet5-6-2026-12-21,2026-12-21,ga,github-sonnet5-6-2026-12-21,2026-12-21,github-copilot,selectable,ga,0,0,rollout_start,confirmed
+claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,github_copilot,selectable_or_default,anthropic-sonnet5-6-2026-12-21,2026-12-21,ga,github-sonnet5-6-2026-12-21,2026-12-21,github-copilot,selectable,ga,0,0,rollout_start,confirmed
+claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,foundry,any_exposure,anthropic-sonnet5-6-2026-12-21,2026-12-21,ga,foundry-sonnet5-6-2026-12-21,2026-12-21,microsoft-foundry,catalogue,ga,0,0,exact,confirmed
+claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,foundry,selectable_or_default,anthropic-sonnet5-6-2026-12-21,2026-12-21,ga,,,,,,,,not_recorded,
 codestral-25-01,Codestral 25.01,Mistral AI,microsoft,any_exposure,mistral-codestral-25-01-2025-01-13,2025-01-13,ga,foundry-codestral-25-01-2025-01-13,2025-01-13,azure-ai-foundry,catalogue,limited_preview,0,0,exact,supported
 codestral-25-01,Codestral 25.01,Mistral AI,microsoft,selectable_or_default,mistral-codestral-25-01-2025-01-13,2025-01-13,ga,,,,,,,,not_recorded,
 codestral-25-01,Codestral 25.01,Mistral AI,copilot,any_exposure,mistral-codestral-25-01-2025-01-13,2025-01-13,ga,,,,,,,,not_recorded,
@@ -1091,6 +1115,18 @@ gemini-4-neon,Gemini 4 Neon,Google,github_copilot,any_exposure,google-gemini4-ne
 gemini-4-neon,Gemini 4 Neon,Google,github_copilot,selectable_or_default,google-gemini4-neon-2026-11-18,2026-11-18,ga,github-gemini4-neon-2026-11-18,2026-11-18,github-copilot,selectable,ga,0,0,rollout_start,confirmed
 gemini-4-neon,Gemini 4 Neon,Google,foundry,any_exposure,google-gemini4-neon-2026-11-18,2026-11-18,ga,,,,,,,,not_recorded,
 gemini-4-neon,Gemini 4 Neon,Google,foundry,selectable_or_default,google-gemini4-neon-2026-11-18,2026-11-18,ga,,,,,,,,not_recorded,
+gemini-helium,Gemini Helium,Google,microsoft,any_exposure,google-gemini-helium-2026-12-18,2026-12-18,ga,github-gemini-helium-2026-12-18,2026-12-18,github-copilot,selectable,ga,0,0,rollout_start,confirmed
+gemini-helium,Gemini Helium,Google,microsoft,selectable_or_default,google-gemini-helium-2026-12-18,2026-12-18,ga,github-gemini-helium-2026-12-18,2026-12-18,github-copilot,selectable,ga,0,0,rollout_start,confirmed
+gemini-helium,Gemini Helium,Google,copilot,any_exposure,google-gemini-helium-2026-12-18,2026-12-18,ga,github-gemini-helium-2026-12-18,2026-12-18,github-copilot,selectable,ga,0,0,rollout_start,confirmed
+gemini-helium,Gemini Helium,Google,copilot,selectable_or_default,google-gemini-helium-2026-12-18,2026-12-18,ga,github-gemini-helium-2026-12-18,2026-12-18,github-copilot,selectable,ga,0,0,rollout_start,confirmed
+gemini-helium,Gemini Helium,Google,m365,any_exposure,google-gemini-helium-2026-12-18,2026-12-18,ga,,,,,,,,not_recorded,
+gemini-helium,Gemini Helium,Google,m365,selectable_or_default,google-gemini-helium-2026-12-18,2026-12-18,ga,,,,,,,,not_recorded,
+gemini-helium,Gemini Helium,Google,studio,any_exposure,google-gemini-helium-2026-12-18,2026-12-18,ga,,,,,,,,not_recorded,
+gemini-helium,Gemini Helium,Google,studio,selectable_or_default,google-gemini-helium-2026-12-18,2026-12-18,ga,,,,,,,,not_recorded,
+gemini-helium,Gemini Helium,Google,github_copilot,any_exposure,google-gemini-helium-2026-12-18,2026-12-18,ga,github-gemini-helium-2026-12-18,2026-12-18,github-copilot,selectable,ga,0,0,rollout_start,confirmed
+gemini-helium,Gemini Helium,Google,github_copilot,selectable_or_default,google-gemini-helium-2026-12-18,2026-12-18,ga,github-gemini-helium-2026-12-18,2026-12-18,github-copilot,selectable,ga,0,0,rollout_start,confirmed
+gemini-helium,Gemini Helium,Google,foundry,any_exposure,google-gemini-helium-2026-12-18,2026-12-18,ga,,,,,,,,not_recorded,
+gemini-helium,Gemini Helium,Google,foundry,selectable_or_default,google-gemini-helium-2026-12-18,2026-12-18,ga,,,,,,,,not_recorded,
 gemini-live-1,Gemini Live 1,Google,microsoft,any_exposure,google-gemini-live-1-2026-12-16,2026-12-16,ga,,,,,,,,not_recorded,
 gemini-live-1,Gemini Live 1,Google,microsoft,selectable_or_default,google-gemini-live-1-2026-12-16,2026-12-16,ga,,,,,,,,not_recorded,
 gemini-live-1,Gemini Live 1,Google,copilot,any_exposure,google-gemini-live-1-2026-12-16,2026-12-16,ga,,,,,,,,not_recorded,
@@ -1583,6 +1619,18 @@ gpt-6-2-astra,GPT-6.2 Astra,OpenAI,github_copilot,any_exposure,openai-gpt6-2-ast
 gpt-6-2-astra,GPT-6.2 Astra,OpenAI,github_copilot,selectable_or_default,openai-gpt6-2-astra-sol-2026-11-17,2026-11-17,ga,github-gpt6-2-astra-sol-2026-11-17,2026-11-17,github-copilot,selectable,ga,0,0,rollout_start,confirmed
 gpt-6-2-astra,GPT-6.2 Astra,OpenAI,foundry,any_exposure,openai-gpt6-2-astra-sol-2026-11-17,2026-11-17,ga,foundry-gpt6-2-astra-sol-2026-11-17,2026-11-17,microsoft-foundry,catalogue,ga,0,0,exact,confirmed
 gpt-6-2-astra,GPT-6.2 Astra,OpenAI,foundry,selectable_or_default,openai-gpt6-2-astra-sol-2026-11-17,2026-11-17,ga,,,,,,,,not_recorded,
+gpt-6-2-cyber,GPT-6.2 Cyber,OpenAI,microsoft,any_exposure,openai-gpt6-2-cyber-2026-12-21,2026-12-21,limited_preview,,,,,,,,not_recorded,
+gpt-6-2-cyber,GPT-6.2 Cyber,OpenAI,microsoft,selectable_or_default,openai-gpt6-2-cyber-2026-12-21,2026-12-21,limited_preview,,,,,,,,not_recorded,
+gpt-6-2-cyber,GPT-6.2 Cyber,OpenAI,copilot,any_exposure,openai-gpt6-2-cyber-2026-12-21,2026-12-21,limited_preview,,,,,,,,not_recorded,
+gpt-6-2-cyber,GPT-6.2 Cyber,OpenAI,copilot,selectable_or_default,openai-gpt6-2-cyber-2026-12-21,2026-12-21,limited_preview,,,,,,,,not_recorded,
+gpt-6-2-cyber,GPT-6.2 Cyber,OpenAI,m365,any_exposure,openai-gpt6-2-cyber-2026-12-21,2026-12-21,limited_preview,,,,,,,,not_recorded,
+gpt-6-2-cyber,GPT-6.2 Cyber,OpenAI,m365,selectable_or_default,openai-gpt6-2-cyber-2026-12-21,2026-12-21,limited_preview,,,,,,,,not_recorded,
+gpt-6-2-cyber,GPT-6.2 Cyber,OpenAI,studio,any_exposure,openai-gpt6-2-cyber-2026-12-21,2026-12-21,limited_preview,,,,,,,,not_recorded,
+gpt-6-2-cyber,GPT-6.2 Cyber,OpenAI,studio,selectable_or_default,openai-gpt6-2-cyber-2026-12-21,2026-12-21,limited_preview,,,,,,,,not_recorded,
+gpt-6-2-cyber,GPT-6.2 Cyber,OpenAI,github_copilot,any_exposure,openai-gpt6-2-cyber-2026-12-21,2026-12-21,limited_preview,,,,,,,,not_recorded,
+gpt-6-2-cyber,GPT-6.2 Cyber,OpenAI,github_copilot,selectable_or_default,openai-gpt6-2-cyber-2026-12-21,2026-12-21,limited_preview,,,,,,,,not_recorded,
+gpt-6-2-cyber,GPT-6.2 Cyber,OpenAI,foundry,any_exposure,openai-gpt6-2-cyber-2026-12-21,2026-12-21,limited_preview,,,,,,,,not_recorded,
+gpt-6-2-cyber,GPT-6.2 Cyber,OpenAI,foundry,selectable_or_default,openai-gpt6-2-cyber-2026-12-21,2026-12-21,limited_preview,,,,,,,,not_recorded,
 gpt-6-2-sol,GPT-6.2 Sol,OpenAI,microsoft,any_exposure,openai-gpt6-2-astra-sol-2026-11-17,2026-11-17,ga,cowork-gpt6-2-2026-11-17,2026-11-17,m365-cowork,selectable,ga,0,3,range,supported
 gpt-6-2-sol,GPT-6.2 Sol,OpenAI,microsoft,selectable_or_default,openai-gpt6-2-astra-sol-2026-11-17,2026-11-17,ga,cowork-gpt6-2-2026-11-17,2026-11-17,m365-cowork,selectable,ga,0,3,range,supported
 gpt-6-2-sol,GPT-6.2 Sol,OpenAI,copilot,any_exposure,openai-gpt6-2-astra-sol-2026-11-17,2026-11-17,ga,cowork-gpt6-2-2026-11-17,2026-11-17,m365-cowork,selectable,ga,0,3,range,supported
@@ -1655,6 +1703,18 @@ gpt-6-sol,GPT-6 Sol,OpenAI,github_copilot,any_exposure,openai-gpt6-sol-luna-2026
 gpt-6-sol,GPT-6 Sol,OpenAI,github_copilot,selectable_or_default,openai-gpt6-sol-luna-2026-09-22,2026-09-22,ga,github-gpt6-sol-2026-09-22,2026-09-22,github-copilot,selectable,ga,0,0,rollout_start,confirmed
 gpt-6-sol,GPT-6 Sol,OpenAI,foundry,any_exposure,openai-gpt6-sol-luna-2026-09-22,2026-09-22,ga,foundry-gpt6-sol-luna-2026-09-22,2026-09-22,microsoft-foundry,catalogue,ga,0,0,exact,confirmed
 gpt-6-sol,GPT-6 Sol,OpenAI,foundry,selectable_or_default,openai-gpt6-sol-luna-2026-09-22,2026-09-22,ga,,,,,,,,not_recorded,
+gpt-ada,GPT-Ada,OpenAI,microsoft,any_exposure,openai-gpt-ada-2026-12-21,2026-12-21,limited_preview,foundry-gpt-ada-preview-2026-12-21,2026-12-21,microsoft-foundry,catalogue,private_preview,0,0,exact,confirmed
+gpt-ada,GPT-Ada,OpenAI,microsoft,selectable_or_default,openai-gpt-ada-2026-12-21,2026-12-21,limited_preview,github-gpt-ada-preview-2026-12-21,2026-12-21,github-copilot,selectable,private_preview,0,0,exact,confirmed
+gpt-ada,GPT-Ada,OpenAI,copilot,any_exposure,openai-gpt-ada-2026-12-21,2026-12-21,limited_preview,github-gpt-ada-preview-2026-12-21,2026-12-21,github-copilot,selectable,private_preview,0,0,exact,confirmed
+gpt-ada,GPT-Ada,OpenAI,copilot,selectable_or_default,openai-gpt-ada-2026-12-21,2026-12-21,limited_preview,github-gpt-ada-preview-2026-12-21,2026-12-21,github-copilot,selectable,private_preview,0,0,exact,confirmed
+gpt-ada,GPT-Ada,OpenAI,m365,any_exposure,openai-gpt-ada-2026-12-21,2026-12-21,limited_preview,,,,,,,,not_recorded,
+gpt-ada,GPT-Ada,OpenAI,m365,selectable_or_default,openai-gpt-ada-2026-12-21,2026-12-21,limited_preview,,,,,,,,not_recorded,
+gpt-ada,GPT-Ada,OpenAI,studio,any_exposure,openai-gpt-ada-2026-12-21,2026-12-21,limited_preview,,,,,,,,not_recorded,
+gpt-ada,GPT-Ada,OpenAI,studio,selectable_or_default,openai-gpt-ada-2026-12-21,2026-12-21,limited_preview,,,,,,,,not_recorded,
+gpt-ada,GPT-Ada,OpenAI,github_copilot,any_exposure,openai-gpt-ada-2026-12-21,2026-12-21,limited_preview,github-gpt-ada-preview-2026-12-21,2026-12-21,github-copilot,selectable,private_preview,0,0,exact,confirmed
+gpt-ada,GPT-Ada,OpenAI,github_copilot,selectable_or_default,openai-gpt-ada-2026-12-21,2026-12-21,limited_preview,github-gpt-ada-preview-2026-12-21,2026-12-21,github-copilot,selectable,private_preview,0,0,exact,confirmed
+gpt-ada,GPT-Ada,OpenAI,foundry,any_exposure,openai-gpt-ada-2026-12-21,2026-12-21,limited_preview,foundry-gpt-ada-preview-2026-12-21,2026-12-21,microsoft-foundry,catalogue,private_preview,0,0,exact,confirmed
+gpt-ada,GPT-Ada,OpenAI,foundry,selectable_or_default,openai-gpt-ada-2026-12-21,2026-12-21,limited_preview,,,,,,,,not_recorded,
 gpt-audio,GPT-audio,OpenAI,microsoft,any_exposure,openai-gpt-audio-2025-08-28,2025-08-28,ga,foundry-gpt-audio-2025-08-30,2025-08-30,azure-openai,catalogue,ga,2,8,range,supported
 gpt-audio,GPT-audio,OpenAI,microsoft,selectable_or_default,openai-gpt-audio-2025-08-28,2025-08-28,ga,,,,,,,,not_recorded,
 gpt-audio,GPT-audio,OpenAI,copilot,any_exposure,openai-gpt-audio-2025-08-28,2025-08-28,ga,,,,,,,,not_recorded,
@@ -1811,6 +1871,18 @@ gpt-live-1-1,GPT-Live-1.1,OpenAI,github_copilot,any_exposure,openai-gpt-live-1-1
 gpt-live-1-1,GPT-Live-1.1,OpenAI,github_copilot,selectable_or_default,openai-gpt-live-1-1-api-2026-11-19,2026-11-19,ga,,,,,,,,not_recorded,
 gpt-live-1-1,GPT-Live-1.1,OpenAI,foundry,any_exposure,openai-gpt-live-1-1-api-2026-11-19,2026-11-19,ga,foundry-gpt-live-1-1-preview-2026-12-08,2026-12-08,microsoft-foundry,catalogue,public_preview,19,19,exact,supported
 gpt-live-1-1,GPT-Live-1.1,OpenAI,foundry,selectable_or_default,openai-gpt-live-1-1-api-2026-11-19,2026-11-19,ga,,,,,,,,not_recorded,
+gpt-live-1-2,GPT-Live-1.2,OpenAI,microsoft,any_exposure,openai-gpt-live-1-2-api-2026-12-18,2026-12-18,ga,foundry-gpt-live-1-2-2026-12-18,2026-12-18,microsoft-foundry,catalogue,ga,0,0,exact,confirmed
+gpt-live-1-2,GPT-Live-1.2,OpenAI,microsoft,selectable_or_default,openai-gpt-live-1-2-api-2026-12-18,2026-12-18,ga,,,,,,,,not_recorded,
+gpt-live-1-2,GPT-Live-1.2,OpenAI,copilot,any_exposure,openai-gpt-live-1-2-api-2026-12-18,2026-12-18,ga,,,,,,,,not_recorded,
+gpt-live-1-2,GPT-Live-1.2,OpenAI,copilot,selectable_or_default,openai-gpt-live-1-2-api-2026-12-18,2026-12-18,ga,,,,,,,,not_recorded,
+gpt-live-1-2,GPT-Live-1.2,OpenAI,m365,any_exposure,openai-gpt-live-1-2-api-2026-12-18,2026-12-18,ga,,,,,,,,not_recorded,
+gpt-live-1-2,GPT-Live-1.2,OpenAI,m365,selectable_or_default,openai-gpt-live-1-2-api-2026-12-18,2026-12-18,ga,,,,,,,,not_recorded,
+gpt-live-1-2,GPT-Live-1.2,OpenAI,studio,any_exposure,openai-gpt-live-1-2-api-2026-12-18,2026-12-18,ga,,,,,,,,not_recorded,
+gpt-live-1-2,GPT-Live-1.2,OpenAI,studio,selectable_or_default,openai-gpt-live-1-2-api-2026-12-18,2026-12-18,ga,,,,,,,,not_recorded,
+gpt-live-1-2,GPT-Live-1.2,OpenAI,github_copilot,any_exposure,openai-gpt-live-1-2-api-2026-12-18,2026-12-18,ga,,,,,,,,not_recorded,
+gpt-live-1-2,GPT-Live-1.2,OpenAI,github_copilot,selectable_or_default,openai-gpt-live-1-2-api-2026-12-18,2026-12-18,ga,,,,,,,,not_recorded,
+gpt-live-1-2,GPT-Live-1.2,OpenAI,foundry,any_exposure,openai-gpt-live-1-2-api-2026-12-18,2026-12-18,ga,foundry-gpt-live-1-2-2026-12-18,2026-12-18,microsoft-foundry,catalogue,ga,0,0,exact,confirmed
+gpt-live-1-2,GPT-Live-1.2,OpenAI,foundry,selectable_or_default,openai-gpt-live-1-2-api-2026-12-18,2026-12-18,ga,,,,,,,,not_recorded,
 gpt-live-transcribe,GPT-live-transcribe,OpenAI,microsoft,any_exposure,,,,foundry-gpt-live-transcribe-2026-07-29,2026-07-29,microsoft-foundry,catalogue,ga,,,unknown_no_baseline,
 gpt-live-transcribe,GPT-live-transcribe,OpenAI,microsoft,selectable_or_default,,,,,,,,,,,unknown_open_research,
 gpt-live-transcribe,GPT-live-transcribe,OpenAI,copilot,any_exposure,,,,,,,,,,,unknown_no_baseline,
@@ -2819,6 +2891,18 @@ muse-ember,Muse Ember,Meta,github_copilot,any_exposure,meta-muse-ember-2026-11-0
 muse-ember,Muse Ember,Meta,github_copilot,selectable_or_default,meta-muse-ember-2026-11-09,2026-11-09,ga,,,,,,,,not_recorded,
 muse-ember,Muse Ember,Meta,foundry,any_exposure,meta-muse-ember-2026-11-09,2026-11-09,ga,,,,,,,,not_recorded,
 muse-ember,Muse Ember,Meta,foundry,selectable_or_default,meta-muse-ember-2026-11-09,2026-11-09,ga,,,,,,,,not_recorded,
+muse-ember-1-1,Muse Ember 1.1,Meta,microsoft,any_exposure,meta-muse-ember-1-1-2026-12-08,2026-12-08,ga,foundry-muse-preview-2026-12-18,2026-12-18,microsoft-foundry,catalogue,public_preview,10,10,exact,confirmed
+muse-ember-1-1,Muse Ember 1.1,Meta,microsoft,selectable_or_default,meta-muse-ember-1-1-2026-12-08,2026-12-08,ga,,,,,,,,not_recorded,
+muse-ember-1-1,Muse Ember 1.1,Meta,copilot,any_exposure,meta-muse-ember-1-1-2026-12-08,2026-12-08,ga,,,,,,,,not_recorded,
+muse-ember-1-1,Muse Ember 1.1,Meta,copilot,selectable_or_default,meta-muse-ember-1-1-2026-12-08,2026-12-08,ga,,,,,,,,not_recorded,
+muse-ember-1-1,Muse Ember 1.1,Meta,m365,any_exposure,meta-muse-ember-1-1-2026-12-08,2026-12-08,ga,,,,,,,,not_recorded,
+muse-ember-1-1,Muse Ember 1.1,Meta,m365,selectable_or_default,meta-muse-ember-1-1-2026-12-08,2026-12-08,ga,,,,,,,,not_recorded,
+muse-ember-1-1,Muse Ember 1.1,Meta,studio,any_exposure,meta-muse-ember-1-1-2026-12-08,2026-12-08,ga,,,,,,,,not_recorded,
+muse-ember-1-1,Muse Ember 1.1,Meta,studio,selectable_or_default,meta-muse-ember-1-1-2026-12-08,2026-12-08,ga,,,,,,,,not_recorded,
+muse-ember-1-1,Muse Ember 1.1,Meta,github_copilot,any_exposure,meta-muse-ember-1-1-2026-12-08,2026-12-08,ga,,,,,,,,not_recorded,
+muse-ember-1-1,Muse Ember 1.1,Meta,github_copilot,selectable_or_default,meta-muse-ember-1-1-2026-12-08,2026-12-08,ga,,,,,,,,not_recorded,
+muse-ember-1-1,Muse Ember 1.1,Meta,foundry,any_exposure,meta-muse-ember-1-1-2026-12-08,2026-12-08,ga,foundry-muse-preview-2026-12-18,2026-12-18,microsoft-foundry,catalogue,public_preview,10,10,exact,confirmed
+muse-ember-1-1,Muse Ember 1.1,Meta,foundry,selectable_or_default,meta-muse-ember-1-1-2026-12-08,2026-12-08,ga,,,,,,,,not_recorded,
 muse-glimmer,Muse Glimmer,Meta,microsoft,any_exposure,meta-muse-glimmer-2026-08-10,2026-08-10,ga,,,,,,,,unknown_open_research,
 muse-glimmer,Muse Glimmer,Meta,microsoft,selectable_or_default,meta-muse-glimmer-2026-08-10,2026-08-10,ga,,,,,,,,unknown_open_research,
 muse-glimmer,Muse Glimmer,Meta,copilot,any_exposure,meta-muse-glimmer-2026-08-10,2026-08-10,ga,,,,,,,,not_recorded,
@@ -2843,8 +2927,8 @@ muse-spark,Muse Spark,Meta,github_copilot,any_exposure,meta-muse-spark-2026-04-0
 muse-spark,Muse Spark,Meta,github_copilot,selectable_or_default,meta-muse-spark-2026-04-08,2026-04-08,ga,,,,,,,,not_recorded,
 muse-spark,Muse Spark,Meta,foundry,any_exposure,meta-muse-spark-2026-04-08,2026-04-08,ga,,,,,,,,not_recorded,
 muse-spark,Muse Spark,Meta,foundry,selectable_or_default,meta-muse-spark-2026-04-08,2026-04-08,ga,,,,,,,,not_recorded,
-muse-spark-1-3,Muse Spark 1.3,Meta,microsoft,any_exposure,meta-muse-spark-1-3-2026-09-02,2026-09-02,ga,,,,,,,,unknown_open_research,
-muse-spark-1-3,Muse Spark 1.3,Meta,microsoft,selectable_or_default,meta-muse-spark-1-3-2026-09-02,2026-09-02,ga,,,,,,,,unknown_open_research,
+muse-spark-1-3,Muse Spark 1.3,Meta,microsoft,any_exposure,meta-muse-spark-1-3-2026-09-02,2026-09-02,ga,foundry-muse-preview-2026-12-18,2026-12-18,microsoft-foundry,catalogue,public_preview,107,107,exact,confirmed
+muse-spark-1-3,Muse Spark 1.3,Meta,microsoft,selectable_or_default,meta-muse-spark-1-3-2026-09-02,2026-09-02,ga,,,,,,,,not_recorded,
 muse-spark-1-3,Muse Spark 1.3,Meta,copilot,any_exposure,meta-muse-spark-1-3-2026-09-02,2026-09-02,ga,,,,,,,,not_recorded,
 muse-spark-1-3,Muse Spark 1.3,Meta,copilot,selectable_or_default,meta-muse-spark-1-3-2026-09-02,2026-09-02,ga,,,,,,,,not_recorded,
 muse-spark-1-3,Muse Spark 1.3,Meta,m365,any_exposure,meta-muse-spark-1-3-2026-09-02,2026-09-02,ga,,,,,,,,not_recorded,
@@ -2853,8 +2937,8 @@ muse-spark-1-3,Muse Spark 1.3,Meta,studio,any_exposure,meta-muse-spark-1-3-2026-
 muse-spark-1-3,Muse Spark 1.3,Meta,studio,selectable_or_default,meta-muse-spark-1-3-2026-09-02,2026-09-02,ga,,,,,,,,not_recorded,
 muse-spark-1-3,Muse Spark 1.3,Meta,github_copilot,any_exposure,meta-muse-spark-1-3-2026-09-02,2026-09-02,ga,,,,,,,,not_recorded,
 muse-spark-1-3,Muse Spark 1.3,Meta,github_copilot,selectable_or_default,meta-muse-spark-1-3-2026-09-02,2026-09-02,ga,,,,,,,,not_recorded,
-muse-spark-1-3,Muse Spark 1.3,Meta,foundry,any_exposure,meta-muse-spark-1-3-2026-09-02,2026-09-02,ga,,,,,,,,unknown_open_research,
-muse-spark-1-3,Muse Spark 1.3,Meta,foundry,selectable_or_default,meta-muse-spark-1-3-2026-09-02,2026-09-02,ga,,,,,,,,unknown_open_research,
+muse-spark-1-3,Muse Spark 1.3,Meta,foundry,any_exposure,meta-muse-spark-1-3-2026-09-02,2026-09-02,ga,foundry-muse-preview-2026-12-18,2026-12-18,microsoft-foundry,catalogue,public_preview,107,107,exact,confirmed
+muse-spark-1-3,Muse Spark 1.3,Meta,foundry,selectable_or_default,meta-muse-spark-1-3-2026-09-02,2026-09-02,ga,,,,,,,,not_recorded,
 muse-spark-open,Muse Spark Open,Meta,microsoft,any_exposure,meta-muse-spark-open-2026-10-15,2026-10-15,ga,foundry-muse-spark-open-2026-10-15,2026-10-15,microsoft-foundry,catalogue,public_preview,0,0,exact,confirmed
 muse-spark-open,Muse Spark Open,Meta,microsoft,selectable_or_default,meta-muse-spark-open-2026-10-15,2026-10-15,ga,,,,,,,,not_recorded,
 muse-spark-open,Muse Spark Open,Meta,copilot,any_exposure,meta-muse-spark-open-2026-10-15,2026-10-15,ga,,,,,,,,not_recorded,
@@ -2867,7 +2951,7 @@ muse-spark-open,Muse Spark Open,Meta,github_copilot,any_exposure,meta-muse-spark
 muse-spark-open,Muse Spark Open,Meta,github_copilot,selectable_or_default,meta-muse-spark-open-2026-10-15,2026-10-15,ga,,,,,,,,not_recorded,
 muse-spark-open,Muse Spark Open,Meta,foundry,any_exposure,meta-muse-spark-open-2026-10-15,2026-10-15,ga,foundry-muse-spark-open-2026-10-15,2026-10-15,microsoft-foundry,catalogue,public_preview,0,0,exact,confirmed
 muse-spark-open,Muse Spark Open,Meta,foundry,selectable_or_default,meta-muse-spark-open-2026-10-15,2026-10-15,ga,,,,,,,,not_recorded,
-muse-wonder,Muse Wonder,Meta,microsoft,any_exposure,meta-muse-wonder-2026-10-12,2026-10-12,ga,,,,,,,,not_recorded,
+muse-wonder,Muse Wonder,Meta,microsoft,any_exposure,meta-muse-wonder-2026-10-12,2026-10-12,ga,foundry-muse-preview-2026-12-18,2026-12-18,microsoft-foundry,catalogue,public_preview,67,67,exact,confirmed
 muse-wonder,Muse Wonder,Meta,microsoft,selectable_or_default,meta-muse-wonder-2026-10-12,2026-10-12,ga,,,,,,,,not_recorded,
 muse-wonder,Muse Wonder,Meta,copilot,any_exposure,meta-muse-wonder-2026-10-12,2026-10-12,ga,,,,,,,,not_recorded,
 muse-wonder,Muse Wonder,Meta,copilot,selectable_or_default,meta-muse-wonder-2026-10-12,2026-10-12,ga,,,,,,,,not_recorded,
@@ -2877,7 +2961,7 @@ muse-wonder,Muse Wonder,Meta,studio,any_exposure,meta-muse-wonder-2026-10-12,202
 muse-wonder,Muse Wonder,Meta,studio,selectable_or_default,meta-muse-wonder-2026-10-12,2026-10-12,ga,,,,,,,,not_recorded,
 muse-wonder,Muse Wonder,Meta,github_copilot,any_exposure,meta-muse-wonder-2026-10-12,2026-10-12,ga,,,,,,,,not_recorded,
 muse-wonder,Muse Wonder,Meta,github_copilot,selectable_or_default,meta-muse-wonder-2026-10-12,2026-10-12,ga,,,,,,,,not_recorded,
-muse-wonder,Muse Wonder,Meta,foundry,any_exposure,meta-muse-wonder-2026-10-12,2026-10-12,ga,,,,,,,,not_recorded,
+muse-wonder,Muse Wonder,Meta,foundry,any_exposure,meta-muse-wonder-2026-10-12,2026-10-12,ga,foundry-muse-preview-2026-12-18,2026-12-18,microsoft-foundry,catalogue,public_preview,67,67,exact,confirmed
 muse-wonder,Muse Wonder,Meta,foundry,selectable_or_default,meta-muse-wonder-2026-10-12,2026-10-12,ga,,,,,,,,not_recorded,
 muse-wonder-full,Muse Wonder Full,Meta,microsoft,any_exposure,meta-muse-wonder-2026-10-12,2026-10-12,ga,,,,,,,,not_recorded,
 muse-wonder-full,Muse Wonder Full,Meta,microsoft,selectable_or_default,meta-muse-wonder-2026-10-12,2026-10-12,ga,,,,,,,,not_recorded,
