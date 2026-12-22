@@ -274,6 +274,40 @@ class CatalogueBuildTests(unittest.TestCase):
         windows = [(r["seen_from"]["by"], r["seen_until"]) for r in self.rows(self.build(), "beta@1")]
         self.assertEqual(windows, [(T0, {"last_seen": T0, "absent_by": T1, "confirmed_at": T2}), (T4, None)])
 
+    def test_a_return_with_a_field_changed_while_away_replays_in_canonical_order(self) -> None:
+        a, b = watched("alpha"), watched("beta")
+        moved = watched("beta", deprecation="2099-06-03T00:00:00Z")
+        cp = self.put(cp_path("uksouth", T0), checkpoint("uksouth", T0, [a, b]))
+        f1 = self.put(obs_path("uksouth", T2), observation("uksouth", T2, T1, None, cp, [a], [
+            {"kind": "last_seen_absent", "model_key": "beta@1", "window_start": T0, "window_end": T1,
+             "confirmed_at": T2, "absence_strength": "weak", "before": b, "cells": [cell("GlobalStandard", T0)]},
+        ], silent=1))
+        # The watcher reports the return and the field that differs from what it last held as two
+        # changes for one key; sorted by kind, fields_changed is written before returned.
+        doc = observation("uksouth", T4, T3, f1, cp, [a, moved], [
+            {"kind": "returned", "model_key": "beta@1", "window_start": T3, "window_end": T4,
+             "before": b, "after": moved, "cells": [cell("GlobalStandard", T4)],
+             "note": "back after 3 absent run(s); an absence event was reported"},
+            {"kind": "fields_changed", "model_key": "beta@1", "window_start": T3, "window_end": T4,
+             "fields": ["deprecation_inference"], "before": b, "after": moved},
+        ], silent=1)
+        self.assertEqual([c["kind"] for c in doc["changes"]], ["fields_changed", "returned"])
+        self.put(obs_path("uksouth", T4), doc)
+        intervals = self.build()
+        windows = [(r["seen_from"]["by"], r["seen_until"]) for r in self.rows(intervals, "beta@1")]
+        self.assertEqual(windows, [(T0, {"last_seen": T0, "absent_by": T1, "confirmed_at": T2}), (T4, None)])
+        self.assertEqual(self.states(intervals, "beta@1")[-1]["from"], {"after": T3, "by": T4})
+
+    def test_a_field_change_on_a_key_that_never_arrived_still_fails(self) -> None:
+        a, b = watched("alpha"), watched("beta")
+        moved = watched("beta", deprecation="2099-06-03T00:00:00Z")
+        cp = self.put(cp_path("uksouth", T0), checkpoint("uksouth", T0, [a]))
+        self.put(obs_path("uksouth", T1), observation("uksouth", T1, T0, None, cp, [a, moved], [
+            {"kind": "fields_changed", "model_key": "beta@1", "window_start": T0, "window_end": T1,
+             "fields": ["deprecation_inference"], "before": b, "after": moved},
+        ]))
+        self.fails("which the replay does not hold")
+
     def test_a_flap_before_confirmation_keeps_one_window(self) -> None:
         a, b, c = watched("alpha"), watched("beta"), watched("gamma")
         cp = self.put(cp_path("uksouth", T0), checkpoint("uksouth", T0, [a, b]))

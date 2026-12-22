@@ -207,6 +207,13 @@ snapshot_sha256 = sha256( json.dumps([[model_key, fingerprint], ...] sorted by m
                                      separators=(",", ":")) )
 ```
 
+Within one file the replay applies changes in the order written, with one
+exception. A key that comes back in a run with a field changed while it was away
+is reported as both a `returned` and a field change, and the canonical order
+writes the field change first; the replay applies that key's arrival before its
+field change, because the arrival restates the whole entry. A field change on a
+key that no change in the file brings back still fails the build.
+
 It also checks the entry and cell counts, each file's `previous_file` and
 `checkpoint` links, and that every later checkpoint restates exactly the
 replayed state. A chain that does not add up fails the build, so nothing is
