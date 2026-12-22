@@ -389,7 +389,23 @@ def apply_change(state: RegionReplay, ch: dict, mapping: dict, label: str) -> No
 
 
 def apply_observation(state: RegionReplay, doc: dict, mapping: dict, label: str) -> None:
-    for ch in doc["changes"]:
+    changes = doc["changes"]
+    applied: set[int] = set()
+    for i, ch in enumerate(changes):
+        if i in applied:
+            continue
+        key = ch["model_key"]
+        if ch["kind"] in FIELD_KINDS and key not in state.entries:
+            # A key that came back in this run with a field changed while it was away is
+            # reported twice, and the canonical order (kind, then key) writes the field
+            # change before the `returned`. The arrival restates the whole entry, so it goes
+            # first; the contract says a reader must not depend on the order within a run.
+            for j in range(i + 1, len(changes)):
+                later = changes[j]
+                if j not in applied and later["model_key"] == key and later["kind"] in ARRIVAL_KINDS:
+                    apply_change(state, later, mapping, label)
+                    applied.add(j)
+                    break
         apply_change(state, ch, mapping, label)
     keys = set(doc["keys_present"])
     for key, entry in state.entries.items():
