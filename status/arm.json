@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T07:30:00Z",
+  "generated_at": "2026-12-23T13:30:00Z",
   "observed_from": "standard pay-as-you-go and Visual Studio Enterprise subscriptions",
   "source": "arm",
   "note": "Status report from the catalogue watcher; not an observation and not evidence.",
   "regions": {
     "australiaeast": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 130,
       "cell_count": 230,
@@ -15,7 +15,7 @@
       "consecutive_errors": 0
     },
     "brazilsouth": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 126,
       "cell_count": 191,
@@ -24,7 +24,7 @@
       "consecutive_errors": 0
     },
     "canadacentral": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 143,
       "cell_count": 184,
@@ -33,7 +33,7 @@
       "consecutive_errors": 0
     },
     "canadaeast": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 126,
       "cell_count": 199,
@@ -42,7 +42,7 @@
       "consecutive_errors": 0
     },
     "centralindia": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 10,
       "cell_count": 10,
@@ -51,7 +51,7 @@
       "consecutive_errors": 0
     },
     "centralus": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 176,
       "cell_count": 349,
@@ -60,7 +60,7 @@
       "consecutive_errors": 0
     },
     "eastasia": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 10,
       "cell_count": 10,
@@ -69,7 +69,7 @@
       "consecutive_errors": 0
     },
     "eastus": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 163,
       "cell_count": 356,
@@ -78,7 +78,7 @@
       "consecutive_errors": 0
     },
     "eastus2": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 190,
       "cell_count": 394,
@@ -87,7 +87,7 @@
       "consecutive_errors": 0
     },
     "francecentral": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 144,
       "cell_count": 295,
@@ -96,7 +96,7 @@
       "consecutive_errors": 0
     },
     "germanywestcentral": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 126,
       "cell_count": 271,
@@ -105,7 +105,7 @@
       "consecutive_errors": 0
     },
     "italynorth": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 126,
       "cell_count": 233,
@@ -114,7 +114,7 @@
       "consecutive_errors": 0
     },
     "japaneast": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 126,
       "cell_count": 224,
@@ -123,7 +123,7 @@
       "consecutive_errors": 0
     },
     "japanwest": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 75,
       "cell_count": 83,
@@ -132,7 +132,7 @@
       "consecutive_errors": 0
     },
     "koreacentral": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 128,
       "cell_count": 218,
@@ -141,7 +141,7 @@
       "consecutive_errors": 0
     },
     "malaysiawest": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 90,
       "cell_count": 123,
@@ -150,7 +150,7 @@
       "consecutive_errors": 0
     },
     "northcentralus": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 157,
       "cell_count": 349,
@@ -159,7 +159,7 @@
       "consecutive_errors": 0
     },
     "northeurope": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 32,
       "cell_count": 41,
@@ -168,7 +168,7 @@
       "consecutive_errors": 0
     },
     "norwayeast": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 127,
       "cell_count": 210,
@@ -177,7 +177,7 @@
       "consecutive_errors": 0
     },
     "polandcentral": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 136,
       "cell_count": 279,
@@ -186,7 +186,7 @@
       "consecutive_errors": 0
     },
     "qatarcentral": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "not_live",
       "entry_count": null,
       "cell_count": null,
@@ -195,7 +195,7 @@
       "consecutive_errors": 0
     },
     "southafricanorth": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 125,
       "cell_count": 186,
@@ -204,7 +204,7 @@
       "consecutive_errors": 0
     },
     "southcentralus": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 155,
       "cell_count": 346,
@@ -213,7 +213,7 @@
       "consecutive_errors": 0
     },
     "southeastasia": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 123,
       "cell_count": 186,
@@ -222,7 +222,7 @@
       "consecutive_errors": 0
     },
     "southindia": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 152,
       "cell_count": 248,
@@ -231,7 +231,7 @@
       "consecutive_errors": 0
     },
     "spaincentral": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 127,
       "cell_count": 248,
@@ -240,7 +240,7 @@
       "consecutive_errors": 0
     },
     "swedencentral": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 200,
       "cell_count": 373,
@@ -249,7 +249,7 @@
       "consecutive_errors": 0
     },
     "switzerlandnorth": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 129,
       "cell_count": 221,
@@ -258,7 +258,7 @@
       "consecutive_errors": 0
     },
     "switzerlandwest": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 125,
       "cell_count": 164,
@@ -267,7 +267,7 @@
       "consecutive_errors": 0
     },
     "uaenorth": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 161,
       "cell_count": 220,
@@ -276,7 +276,7 @@
       "consecutive_errors": 0
     },
     "uksouth": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 129,
       "cell_count": 208,
@@ -285,7 +285,7 @@
       "consecutive_errors": 0
     },
     "ukwest": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 75,
       "cell_count": 81,
@@ -294,7 +294,7 @@
       "consecutive_errors": 0
     },
     "westcentralus": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 108,
       "cell_count": 140,
@@ -303,7 +303,7 @@
       "consecutive_errors": 0
     },
     "westeurope": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 132,
       "cell_count": 276,
@@ -312,7 +312,7 @@
       "consecutive_errors": 0
     },
     "westus": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 160,
       "cell_count": 355,
@@ -321,7 +321,7 @@
       "consecutive_errors": 0
     },
     "westus2": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 76,
       "cell_count": 100,
@@ -330,7 +330,7 @@
       "consecutive_errors": 0
     },
     "westus3": {
-      "last_run_at": "2026-12-23T07:30:00Z",
+      "last_run_at": "2026-12-23T13:30:00Z",
       "last_outcome": "unchanged",
       "entry_count": 185,
       "cell_count": 390,
